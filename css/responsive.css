@@ -1,0 +1,335 @@
+/* ==========================================================================
+   CrazyCoding Study Hub - Responsive Breakpoints (Desktop, Tablet, Mobile)
+   ========================================================================== */
+
+@media (max-width: 1199.98px) {
+  .cc-nav-search {
+    max-width: 210px;
+  }
+
+  .cc-home-layout {
+    grid-template-columns: minmax(0, 1.8fr) minmax(290px, 1fr);
+    gap: 20px;
+  }
+
+  .cc-hero-title {
+    font-size: 2rem;
+  }
+
+  .cc-degrees-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 991.98px) {
+  .cc-container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .cc-home-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .cc-hero-card {
+    grid-template-columns: 1.1fr 0.9fr;
+  }
+
+  .cc-degrees-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767.98px) {
+  body {
+    padding-bottom: 76px;
+  }
+
+  .cc-navbar {
+    height: 58px;
+  }
+
+  .cc-brand-logo {
+    width: 32px;
+    height: 32px;
+    font-size: 0.85rem;
+    border-radius: 9px;
+  }
+
+  .cc-brand-name {
+    font-size: 1rem;
+  }
+
+  .cc-study-badge {
+    font-size: 0.58rem;
+    padding: 1px 6px;
+  }
+
+  .cc-nav-actions {
+    gap: 6px;
+  }
+
+  .cc-icon-btn {
+    width: 34px;
+    height: 34px;
+    font-size: 1rem;
+  }
+
+  .cc-avatar-btn img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .cc-online-dot {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #10B981;
+    border: 2px solid #FFFFFF;
+  }
+
+  .cc-container {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  main {
+    padding-top: 12px;
+  }
+
+  .cc-hero-card {
+    position: relative;
+    display: block;
+    min-height: auto;
+    border-radius: 20px;
+    overflow: hidden;
+  }
+
+  .cc-hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 14px 12px 14px;
+  }
+
+  .cc-hero-badge {
+    font-size: 0.68rem;
+    padding: 4px 10px;
+    margin-bottom: 8px;
+    max-width: 66%;
+  }
+
+  .cc-hero-title {
+    font-size: 1.5rem;
+    line-height: 1.12;
+    max-width: 62%;
+    margin-bottom: 6px;
+  }
+
+  .cc-hero-subtitle {
+    font-size: 0.78rem;
+    max-width: 62%;
+    margin-bottom: 14px;
+  }
+
+  .cc-hero-media {
+    position: absolute;
+    top: 8px;
+    right: 4px;
+    width: 44%;
+    height: 148px;
+    justify-content: flex-end;
+    background: transparent;
+    border-radius: 14px;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .cc-hero-media::before {
+    display: none;
+  }
+
+  .cc-hero-media img {
+    min-height: 148px;
+    max-height: 148px;
+    width: 100%;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 14px;
+    -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 70%, rgba(0, 0, 0, 0) 100%);
+    mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 70%, rgba(0, 0, 0, 0) 100%);
+  }
+
+  .cc-hero-shortcuts {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+
+  .cc-shortcut-pill {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 8px 4px;
+    gap: 4px;
+    border-radius: 12px;
+    font-size: 0.64rem;
+    line-height: 1.15;
+    box-shadow: 0 2px 8px rgba(17, 24, 39, 0.05);
+  }
+
+  .cc-shortcut-pill i {
+    font-size: 1.05rem;
+  }
+
+  .cc-hero-search {
+    padding: 4px 4px 4px 12px;
+    border-radius: 14px;
+  }
+
+  .cc-hero-search input {
+    font-size: 0.82rem;
+    padding: 6px 0;
+  }
+
+  .cc-hero-search button {
+    padding: 8px 14px;
+    font-size: 0.8rem;
+    border-radius: 10px;
+  }
+
+  .cc-degrees-grid {
+    display: flex;
+    overflow-x: auto;
+    gap: 8px;
+    padding-bottom: 6px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .cc-degree-card {
+    flex: 0 0 84px;
+    min-width: 84px;
+    padding: 10px 6px;
+    border-radius: 14px;
+    scroll-snap-align: start;
+  }
+
+  .cc-degree-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 1.05rem;
+    margin-bottom: 6px;
+  }
+
+  .cc-degree-name {
+    font-size: 0.8rem;
+  }
+
+  .cc-degree-sub {
+    font-size: 0.66rem;
+  }
+
+  .cc-resources-split {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .cc-videos-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .cc-video-body {
+    padding: 8px 10px 10px;
+  }
+
+  .cc-video-title {
+    font-size: 0.8rem;
+  }
+
+  .cc-video-meta {
+    font-size: 0.68rem;
+  }
+
+  .cc-premium-card {
+    background: linear-gradient(135deg, #5B21B6 0%, #3B82F6 100%);
+    border-color: transparent;
+    color: #FFFFFF;
+    border-radius: 16px;
+    padding: 14px;
+  }
+
+  .cc-premium-card .fw-bold {
+    color: #FFFFFF !important;
+  }
+
+  .cc-premium-card .text-secondary {
+    color: rgba(255, 255, 255, 0.88) !important;
+  }
+
+  .cc-premium-card .btn-cc-purple {
+    background: #FACC15;
+    color: #111827;
+    border-radius: 999px;
+    font-weight: 700;
+    border: none;
+  }
+
+  .cc-mobile-bottom-nav {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 62px;
+    background: #FFFFFF;
+    border-top: 1px solid var(--border-color);
+    box-shadow: 0 -4px 18px rgba(17, 24, 39, 0.06);
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    align-items: center;
+    z-index: 1040;
+  }
+
+  .cc-bottom-nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    height: 100%;
+    color: #6B7280;
+    text-decoration: none;
+    font-size: 0.68rem;
+    font-weight: 600;
+    position: relative;
+  }
+
+  .cc-bottom-nav-item i {
+    font-size: 1.15rem;
+    line-height: 1;
+  }
+
+  .cc-bottom-nav-item.active {
+    color: #1749D8;
+  }
+
+  .cc-bottom-nav-item.active::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 22%;
+    right: 22%;
+    height: 3px;
+    border-radius: 3px 3px 0 0;
+    background: #1749D8;
+  }
+
+  .page-hero-banner {
+    padding: 20px 18px;
+  }
+}
