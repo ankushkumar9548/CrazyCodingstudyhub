@@ -286,9 +286,11 @@
     right: 0;
     bottom: 0;
     height: 62px;
-    background: #FFFFFF;
+    background: var(--bg-surface, #0f172a);
     border-top: 1px solid var(--border-color);
-    box-shadow: 0 -4px 18px rgba(17, 24, 39, 0.06);
+    box-shadow: 0 -6px 24px rgba(2, 6, 23, 0.45);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     align-items: center;
@@ -302,7 +304,7 @@
     justify-content: center;
     gap: 2px;
     height: 100%;
-    color: #6B7280;
+    color: var(--text-muted);
     text-decoration: none;
     font-size: 0.68rem;
     font-weight: 600;
@@ -315,7 +317,7 @@
   }
 
   .cc-bottom-nav-item.active {
-    color: #1749D8;
+    color: var(--cyan, #38bdf8);
   }
 
   .cc-bottom-nav-item.active::after {
@@ -326,7 +328,7 @@
     right: 22%;
     height: 3px;
     border-radius: 3px 3px 0 0;
-    background: #1749D8;
+    background: var(--cyan, #38bdf8);
   }
 
   .page-hero-banner {

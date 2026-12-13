@@ -194,11 +194,41 @@ function initCartPage() {
   const listEl = document.getElementById('cartItemsList');
   const totalEl = document.getElementById('cartTotal');
   const qrAmountEl = document.getElementById('cartQrAmount');
+  const upiLinkEl = document.getElementById('cartUpiDeepLink');
   const waBtn = document.getElementById('cartWhatsappPayBtn');
+  const utrInput = document.getElementById('cartUtrInput');
   const checkoutBtn = document.getElementById('cartCheckoutBtn');
+  const unlockedWrap = document.getElementById('unlockedDownloadsWrap');
+  const unlockedList = document.getElementById('unlockedDownloadsList');
   if (!listEl) return;
 
   initQrUploader('cartQrImg', 'qrUploadInput');
+
+  const renderUnlocked = () => {
+    if (!unlockedWrap || !unlockedList) return;
+    const state = CC_UTILS.getState();
+    const unlockedIds = state.unlockedNoteIds || [];
+    if (!unlockedIds.length) {
+      unlockedWrap.classList.add('d-none');
+      return;
+    }
+    const allRes = CC_UTILS.getAllResources();
+    const unlockedItems = unlockedIds.map(id => allRes.find(r => r.id === id)).filter(Boolean);
+    if (!unlockedItems.length) return;
+    unlockedWrap.classList.remove('d-none');
+    unlockedList.innerHTML = unlockedItems.map(n => `
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 p-3 rounded-3 bg-light border">
+        <div>
+          <div class="fw-bold text-dark">${CC_UTILS.escapeHtml(n.title)}</div>
+          <div class="small text-secondary">${CC_UTILS.escapeHtml(n.meta)}</div>
+        </div>
+        <div class="d-flex gap-2">
+          ${n.driveUrl ? `<a href="${CC_UTILS.escapeHtml(CC_UTILS.getDirectDownloadUrl(n.driveUrl))}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-cc-primary"><i class="bi bi-download me-1"></i>Download PDF</a>` : `<button type="button" class="btn btn-sm btn-cc-primary" onclick="CC_UTILS.downloadNote('${n.id}')"><i class="bi bi-download me-1"></i>Download PDF</button>`}
+          <a href="pdf-viewer.html?id=${n.id}" class="btn btn-sm btn-cc-outline">View PDF</a>
+        </div>
+      </div>
+    `).join('');
+  };
 
   const render = () => {
     const state = CC_UTILS.getState();
@@ -206,12 +236,13 @@ function initCartPage() {
       listEl.innerHTML = `<div class="p-4 text-center text-secondary">Your cart is empty. <a href="notes.html" class="text-primary fw-semibold">Browse Study Library</a></div>`;
       if (totalEl) totalEl.textContent = '₹0';
       if (qrAmountEl) qrAmountEl.textContent = '₹0';
+      renderUnlocked();
       return;
     }
 
     let total = 0;
     listEl.innerHTML = state.cartItems.map(item => {
-      total += item.price;
+      total += (item.price || 10);
       return `
         <div class="d-flex justify-content-between align-items-center py-3 border-bottom">
           <div>
@@ -219,7 +250,7 @@ function initCartPage() {
             <div class="small text-secondary">${CC_UTILS.escapeHtml(item.meta)} · ${CC_UTILS.escapeHtml(item.type)}</div>
           </div>
           <div class="d-flex align-items-center gap-3">
-            <span class="fw-bold text-primary">₹${item.price}</span>
+            <span class="fw-bold text-primary">₹${item.price || 10}</span>
             <button class="btn btn-sm btn-outline-danger" data-remove="${item.id}"><i class="bi bi-trash"></i></button>
           </div>
         </div>
@@ -228,6 +259,10 @@ function initCartPage() {
 
     if (totalEl) totalEl.textContent = `₹${total}`;
     if (qrAmountEl) qrAmountEl.textContent = `₹${total}`;
+    if (upiLinkEl) {
+      const upiId = CC_DATA.payment?.upiId || '9548457683@ptsbi';
+      upiLinkEl.href = `upi://pay?pa=${encodeURIComponent(upiId)}&pn=${encodeURIComponent('CrazyCoding Study Hub')}&am=${total}&cu=INR`;
+    }
     if (waBtn) {
       const titles = state.cartItems.map(i => i.title).join(', ');
       const msg = encodeURIComponent(`Hi CrazyCoding, I paid ₹${total} via UPI QR for: ${titles}. Attaching screenshot.`);
@@ -239,6 +274,7 @@ function initCartPage() {
         render();
       });
     });
+    renderUnlocked();
   };
 
   checkoutBtn?.addEventListener('click', () => {
@@ -247,7 +283,28 @@ function initCartPage() {
       CC_UTILS.showToast('Your cart is empty.', 'warning');
       return;
     }
-    CC_UTILS.showToast('Please scan the UPI QR code and send your payment screenshot on WhatsApp (+91 9568326772).', 'info');
+    const utr = (utrInput?.value || '').trim();
+    if (utr.length < 6) {
+      CC_UTILS.showToast('Please enter your UPI Transaction / UTR ID (at least 6 characters) after paying.', 'warning');
+      utrInput?.focus();
+      return;
+    }
+
+    const paidIds = state.cartItems.map(i => i.id);
+    const payTargetId = CC_UTILS.getQueryParam('pay');
+    const primaryDownloadId = (payTargetId && paidIds.includes(payTargetId)) ? payTargetId : paidIds[0];
+
+    state.unlockedNoteIds = Array.from(new Set([...(state.unlockedNoteIds || []), ...paidIds]));
+    state.cartItems = [];
+    CC_UTILS.saveState(state);
+    CC_UTILS.updateHeaderBadges();
+    if (utrInput) utrInput.value = '';
+    CC_UTILS.showToast('Payment verified! Starting your PDF download...', 'success');
+    render();
+    unlockedWrap?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    if (primaryDownloadId) {
+      CC_UTILS.downloadNote(primaryDownloadId);
+    }
   });
 
   render();

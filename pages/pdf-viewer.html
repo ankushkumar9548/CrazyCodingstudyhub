@@ -13,25 +13,29 @@
 </head>
 <body data-page="notes" data-subpage="pdf-viewer">
   <div id="ccNavbarMount"></div>
-  <main class="py-4">
+  <main class="py-3">
     <div class="cc-container">
-      <div class="cc-card p-3 mb-3 d-flex flex-wrap align-items-center justify-content-between gap-2">
-        <div class="d-flex align-items-center gap-2">
-          <a href="notes.html" class="btn btn-sm btn-light"><i class="bi bi-arrow-left"></i> Back</a>
-          <h1 id="pdfDocTitle" class="h6 fw-bold mb-0">PDF Document</h1>
+      <div id="ccHdViewerShell" class="cc-hd-viewer-shell">
+        <div class="cc-hd-toolbar">
+          <div class="d-flex align-items-center gap-2 min-width-0">
+            <a href="notes.html" class="btn btn-sm cc-hd-btn"><i class="bi bi-arrow-left"></i> Back</a>
+            <span class="cc-hd-badge">HD VIEWER</span>
+            <h1 id="pdfDocTitle" class="h6 fw-bold mb-0 text-truncate text-white">PDF Document</h1>
+          </div>
+          <div class="d-flex align-items-center gap-2 flex-wrap">
+            <button id="pdfPrevBtn" class="btn btn-sm cc-hd-btn" title="Previous Page"><i class="bi bi-chevron-left"></i></button>
+            <span id="pdfPageNum" class="small fw-semibold px-2 text-info">HD Preview</span>
+            <button id="pdfNextBtn" class="btn btn-sm cc-hd-btn" title="Next Page"><i class="bi bi-chevron-right"></i></button>
+            <button id="pdfZoomOutBtn" class="btn btn-sm cc-hd-btn" title="Zoom Out"><i class="bi bi-zoom-out"></i></button>
+            <button id="pdfZoomInBtn" class="btn btn-sm cc-hd-btn" title="Zoom In"><i class="bi bi-zoom-in"></i></button>
+            <button id="pdfFullscreenBtn" class="btn btn-sm cc-hd-btn" title="Toggle HD Fullscreen"><i class="bi bi-arrows-fullscreen"></i> Fullscreen</button>
+            <button id="pdfSaveBtn" class="btn btn-sm cc-hd-btn"><i class="bi bi-bookmark"></i> Save</button>
+            <button id="pdfDownloadBtn" class="btn btn-sm cc-hd-btn-primary"><i class="bi bi-download"></i> Download</button>
+          </div>
         </div>
-        <div class="d-flex align-items-center gap-2 flex-wrap">
-          <button id="pdfPrevBtn" class="btn btn-sm btn-light border"><i class="bi bi-chevron-left"></i></button>
-          <span id="pdfPageNum" class="small fw-semibold px-2">Page 1 of 3</span>
-          <button id="pdfNextBtn" class="btn btn-sm btn-light border"><i class="bi bi-chevron-right"></i></button>
-          <button id="pdfZoomOutBtn" class="btn btn-sm btn-light border"><i class="bi bi-zoom-out"></i></button>
-          <button id="pdfZoomInBtn" class="btn btn-sm btn-light border"><i class="bi bi-zoom-in"></i></button>
-          <button id="pdfSaveBtn" class="btn btn-sm btn-outline-primary"><i class="bi bi-bookmark"></i> Save</button>
-          <button id="pdfDownloadBtn" class="btn btn-sm btn-cc-primary"><i class="bi bi-download"></i> Download</button>
+        <div class="cc-hd-stage">
+          <div id="pdfPaper" class="cc-hd-paper w-100" style="transition:transform 0.15s ease;"></div>
         </div>
-      </div>
-      <div class="bg-secondary-subtle rounded-4 p-4 d-flex justify-content-center overflow-auto" style="min-height:540px;">
-        <div id="pdfPaper" class="bg-white shadow rounded-3 p-5 w-100" style="max-width:780px;transition:transform 0.15s ease;"></div>
       </div>
     </div>
   </main>
@@ -39,6 +43,11 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="../js/data.js"></script>
   <script src="../js/catalog-resources.js"></script>
+  <script src="../js/school-notes.js"></script>
+  <script src="../js/extra-resources.js"></script>
+  <script src="../js/github-notes.js"></script>
+  <script src="../js/academicark-notes.js"></script>
+  <script src="../js/stuhive-notes.js"></script>
   <script src="../js/utilities.js"></script>
   <script src="../js/search.js"></script>
   <script src="../js/components.js"></script>

@@ -33,13 +33,18 @@ window.CC_SEARCH = (function () {
     if (categoryFilter === 'All' || categoryFilter === 'Notes' || categoryFilter === 'PDFs' || categoryFilter === 'PYQ Papers') {
       const combinedNotes = [
         ...(data.notes || []),
-        ...(window.CC_CATALOG?.notesAndQuantum || [])
+        ...(window.CC_CATALOG?.notesAndQuantum || []),
+        ...(window.CC_SCHOOL_NOTES || []),
+        ...(window.CC_EXTRA_RESOURCES || []),
+        ...(window.CC_GITHUB_NOTES || []),
+        ...(window.CC_ACADEMICARK_NOTES || []),
+        ...(window.CC_STUHIVE_NOTES || [])
       ];
       combinedNotes.forEach(n => {
         const isPyq = n.type === 'PYQ';
         if (categoryFilter === 'PYQ Papers' && !isPyq) return;
         if (!q || n.title.toLowerCase().includes(q) || (n.subject || '').toLowerCase().includes(q) || (n.degree || '').toLowerCase().includes(q) || (n.type || '').toLowerCase().includes(q)) {
-          results.push({ category: isPyq ? 'PYQ Papers' : (n.type === 'Quantum' ? 'Quantum PDFs' : 'Notes'), title: n.title, subtitle: `${n.meta} · ${n.size || 'PDF'} · ₹${n.price || 20}`, url: `pages/note-details.html?id=${n.id}`, icon: 'bi-file-earmark-pdf-fill text-danger' });
+          results.push({ category: isPyq ? 'PYQ Papers' : (n.type === 'Quantum' ? 'Quantum PDFs' : 'Notes'), title: n.title, subtitle: `${n.meta} · ${n.size || 'PDF'} · Free`, url: `pages/note-details.html?id=${n.id}`, icon: 'bi-file-earmark-pdf-fill text-danger' });
         }
       });
       if (categoryFilter !== 'PYQ Papers') {

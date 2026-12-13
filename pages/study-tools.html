@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Tools, Planner &amp; SGPA Calculator – CrazyCoding Study Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="study-tools">
+  <div id="ccNavbarMount"></div>
+
+  <main class="py-4">
+    <div class="cc-container">
+      <div class="page-hero-banner mb-4">
+        <div class="cc-breadcrumb mb-2">
+          <a href="../index.html">Home</a> <span>/</span> <span>Study Tools &amp; Planner</span>
+        </div>
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+          <div>
+            <span class="badge bg-info-subtle text-info rounded-pill px-3 py-1 mb-2 fw-semibold">
+              <i class="bi bi-stars me-1"></i>StuHive Student Toolkit
+            </span>
+            <h1 class="h2 fw-extrabold mb-1">Smart <span class="cc-gradient-text">Study Tools &amp; Planner</span></h1>
+            <p class="text-secondary mb-0">Exam countdowns, daily study tasks, AKTU SGPA/CGPA calculator, community note sharing, and Hive XP leaderboard.</p>
+          </div>
+          <a href="notes.html" class="btn btn-cc-primary">
+            <i class="bi bi-journal-richtext me-1"></i>Browse 1,600+ Free Notes
+          </a>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <!-- 1. Study Planner & Exam Countdown -->
+        <div class="col-lg-6">
+          <div class="cc-card p-4 h-100">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <div>
+                <h2 class="h5 fw-bold mb-0"><i class="bi bi-calendar2-check text-primary me-2"></i>Exam Countdown &amp; Study Planner</h2>
+                <p class="small text-secondary mb-0">Track upcoming university exams and daily revision tasks.</p>
+              </div>
+              <span id="plannerTaskSummary" class="badge bg-primary-subtle text-primary rounded-pill">0/0 completed</span>
+            </div>
+
+            <form id="examCountdownForm" class="row g-2 mb-3">
+              <div class="col-sm-5">
+                <input id="examTitleInput" type="text" class="form-control form-control-sm" placeholder="Exam name (e.g. DSA End-Sem)" required>
+              </div>
+              <div class="col-sm-3">
+                <input id="examSubjectInput" type="text" class="form-control form-control-sm" placeholder="Code / Sem">
+              </div>
+              <div class="col-sm-4 d-flex gap-2">
+                <input id="examDateInput" type="date" class="form-control form-control-sm" required>
+                <button type="submit" class="btn btn-sm btn-cc-primary flex-shrink-0">Add</button>
+              </div>
+            </form>
+            <div id="examCountdownList" class="mb-4"></div>
+
+            <hr style="border-color: var(--cc-border);">
+
+            <h3 class="h6 fw-bold mb-2"><i class="bi bi-check2-square text-info me-2"></i>Daily Study Tasks</h3>
+            <form id="plannerTaskForm" class="row g-2 mb-3">
+              <div class="col-sm-7">
+                <input id="taskTitleInput" type="text" class="form-control form-control-sm" placeholder="Add a study task..." required>
+              </div>
+              <div class="col-sm-3">
+                <input id="taskTagInput" type="text" class="form-control form-control-sm" placeholder="Tag (DSA, OS)">
+              </div>
+              <div class="col-sm-2 d-grid">
+                <button type="submit" class="btn btn-sm btn-outline-primary">Add</button>
+              </div>
+            </form>
+            <div id="plannerTaskList"></div>
+          </div>
+        </div>
+
+        <!-- 2. AKTU / University SGPA & CGPA Calculator -->
+        <div class="col-lg-6">
+          <div class="cc-card p-4 h-100">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+              <div>
+                <h2 class="h5 fw-bold mb-0"><i class="bi bi-calculator text-purple me-2"></i>SGPA &amp; Percentage Calculator</h2>
+                <p class="small text-secondary mb-0">Instant university credit-weighted SGPA &amp; equivalent percentage.</p>
+              </div>
+              <div class="d-flex gap-2">
+                <button id="addSgpaRowBtn" type="button" class="btn btn-sm btn-outline-primary"><i class="bi bi-plus-lg me-1"></i>Subject</button>
+                <button id="resetSgpaBtn" type="button" class="btn btn-sm btn-outline-secondary">Reset</button>
+              </div>
+            </div>
+
+            <div class="row g-2 mb-3">
+              <div class="col-4">
+                <div class="p-3 rounded-3 border text-center" style="border-color: var(--cc-border) !important; background: rgba(56,189,248,0.06);">
+                  <div class="small text-secondary">SGPA</div>
+                  <div id="sgpaValue" class="h4 fw-extrabold text-primary mb-0">0.00</div>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="p-3 rounded-3 border text-center" style="border-color: var(--cc-border) !important; background: rgba(168,85,247,0.06);">
+                  <div class="small text-secondary">Percentage</div>
+                  <div id="sgpaPercent" class="h4 fw-extrabold text-purple mb-0">0.0%</div>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="p-3 rounded-3 border text-center" style="border-color: var(--cc-border) !important;">
+                  <div class="small text-secondary">Total Credits</div>
+                  <div id="sgpaCredits" class="h4 fw-extrabold mb-0">0</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="table table-sm align-middle mb-0">
+                <thead>
+                  <tr class="text-secondary small">
+                    <th>#</th>
+                    <th>Subject</th>
+                    <th>Credits</th>
+                    <th>Grade</th>
+                    <th class="text-end">Del</th>
+                  </tr>
+                </thead>
+                <tbody id="sgpaRowsBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Community Notes Share & Request Hub -->
+        <div class="col-lg-7">
+          <div class="cc-card p-4 h-100">
+            <h2 class="h5 fw-bold mb-1"><i class="bi bi-people-fill text-success me-2"></i>Community Notes Upload &amp; Request Hub</h2>
+            <p class="small text-secondary mb-3">Share your Drive/PDF notes link with peers or request missing university notes.</p>
+
+            <form id="communityHubForm" class="row g-2 mb-4">
+              <div class="col-sm-4">
+                <select id="communityTypeInput" class="form-select form-select-sm">
+                  <option value="share">Share Notes (+35 XP)</option>
+                  <option value="request">Request Notes</option>
+                </select>
+              </div>
+              <div class="col-sm-4">
+                <input id="communitySubjectInput" type="text" class="form-control form-control-sm" placeholder="Subject / Sem (e.g. DBMS Sem 4)" required>
+              </div>
+              <div class="col-sm-4">
+                <input id="communityUrlInput" type="url" class="form-control form-control-sm" placeholder="https://drive.google.com/... (optional)">
+              </div>
+              <div class="col-12">
+                <input id="communityTitleInput" type="text" class="form-control form-control-sm" placeholder="Note title or what you need..." required>
+              </div>
+              <div class="col-sm-9">
+                <input id="communityDescInput" type="text" class="form-control form-control-sm" placeholder="Short description (topics, university, year)...">
+              </div>
+              <div class="col-sm-3 d-grid">
+                <button type="submit" class="btn btn-sm btn-cc-primary">Post to Hub</button>
+              </div>
+            </form>
+
+            <div id="communityHubFeed"></div>
+          </div>
+        </div>
+
+        <!-- 4. Hive Points & Study Streak Leaderboard -->
+        <div class="col-lg-5">
+          <div class="cc-card p-4 h-100">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <div>
+                <h2 class="h5 fw-bold mb-0"><i class="bi bi-trophy-fill text-warning me-2"></i>Hive Points Leaderboard</h2>
+                <p class="small text-secondary mb-0">Earn XP by completing tasks, tests, downloads &amp; sharing notes.</p>
+              </div>
+              <div class="text-end">
+                <div id="myHivePoints" class="fw-extrabold text-primary">0 XP</div>
+                <div class="small text-secondary">Rank <span id="myHiveRank">#1</span></div>
+              </div>
+            </div>
+            <div id="hiveLeaderboardList"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="ccSocialMount"></div>
+  <div id="ccFooterMount"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/data.js"></script>
+  <script src="../js/catalog-resources.js"></script>
+  <script src="../js/school-notes.js"></script>
+  <script src="../js/extra-resources.js"></script>
+  <script src="../js/github-notes.js"></script>
+  <script src="../js/academicark-notes.js"></script>
+  <script src="../js/stuhive-notes.js"></script>
+  <script src="../js/utilities.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/components.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/study-tools.js"></script>
+</body>
+</html>

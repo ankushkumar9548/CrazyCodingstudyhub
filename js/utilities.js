@@ -3,7 +3,7 @@
    ========================================================================== */
 
 window.CC_UTILS = (function () {
-  const STORAGE_KEY = 'cc_study_hub_state_v2';
+  const STORAGE_KEY = 'cc_study_hub_state_v4';
 
   const DEFAULT_STATE = {
     user: {
@@ -22,10 +22,8 @@ window.CC_UTILS = (function () {
     stats: { courses: 12, downloads: 48, savedNotesCount: 26, testsTaken: 8 },
     savedNoteIds: ['dsa-unit1', 'dbms-imp'],
     downloadedNoteIds: ['dsa-unit1', 'web-unit1-3'],
-    cartItems: [
-      { id: 'os-pyq', title: 'Operating Systems – PYQ', meta: 'B.Tech · CSE · Sem 1', price: 20, type: 'Note' },
-      { id: 'dsa-pyq-2025', title: 'Data Structures – 2025 Solved PYQ', meta: 'B.Tech · CSE · Sem 1', price: 20, type: 'Note' }
-    ],
+    unlockedNoteIds: [],
+    cartItems: [],
     enrolledCourseIds: ['dsa-full', 'web-full', 'dbms-sql'],
     courseProgress: {
       'dsa-full': { title: 'Data Structures', unit: 'Unit 1 – Introduction', percent: 60 },
@@ -124,18 +122,41 @@ window.CC_UTILS = (function () {
     }
   }
 
+  function getAllResources() {
+    return [
+      ...(window.CC_DATA?.notes || []),
+      ...(window.CC_CATALOG?.notesAndQuantum || []),
+      ...(window.CC_SCHOOL_NOTES || []),
+      ...(window.CC_EXTRA_RESOURCES || []),
+      ...(window.CC_GITHUB_NOTES || []),
+      ...(window.CC_ACADEMICARK_NOTES || []),
+      ...(window.CC_STUHIVE_NOTES || [])
+    ];
+  }
+
+  function isNoteUnlocked(note) {
+    return Boolean(note);
+  }
+
+  function getDirectDownloadUrl(url) {
+    if (!url) return '';
+    const match = url.match(/drive\.google\.com\/file\/d\/([^/]+)/);
+    if (match) return `https://drive.google.com/uc?export=download&id=${match[1]}`;
+    return url;
+  }
+
   function downloadNote(noteId) {
     const state = getState();
-    const allNotes = [
-      ...(window.CC_DATA?.notes || []),
-      ...(window.CC_CATALOG?.notesAndQuantum || [])
-    ];
-    const note = allNotes.find(n => n.id === noteId);
+    const note = getAllResources().find(n => n.id === noteId);
     if (!note) return;
 
-    if (note.access === 'Premium' && !state.user.isPremium) {
-      showToast(`₹${note.price || 20} resource added to cart! Pay via UPI QR to unlock.`, 'warning');
-      addToCart({ id: note.id, title: note.title, meta: note.meta, price: note.price || 20, type: 'Note' });
+    if (!isNoteUnlocked(note)) {
+      if (!state.cartItems.some(c => c.id === note.id)) {
+        state.cartItems.push({ id: note.id, title: note.title, meta: note.meta, price: note.price || 10, type: note.type || 'Note', driveUrl: note.driveUrl || '' });
+        saveState(state);
+        updateHeaderBadges();
+      }
+      window.location.href = resolveUrl(`pages/cart.html?pay=${encodeURIComponent(note.id)}`);
       return;
     }
 
@@ -146,8 +167,9 @@ window.CC_UTILS = (function () {
     }
 
     if (note.driveUrl) {
-      window.open(note.driveUrl, '_blank', 'noopener,noreferrer');
-      showToast(`Opening "${note.title}" on Google Drive!`, 'success');
+      window.open(getDirectDownloadUrl(note.driveUrl), '_blank', 'noopener,noreferrer');
+      showToast(`Downloading "${note.title}"...`, 'success');
+      updateHeaderBadges();
       return;
     }
 
@@ -214,5 +236,5 @@ window.CC_UTILS = (function () {
     }
   }
 
-  return { getState, saveState, getBasePath, resolveUrl, getQueryParam, showToast, escapeHtml, toggleSaveNote, downloadNote, addToCart, removeFromCart, updateHeaderBadges };
+  return { getState, saveState, getBasePath, resolveUrl, getQueryParam, showToast, escapeHtml, toggleSaveNote, getAllResources, isNoteUnlocked, getDirectDownloadUrl, downloadNote, addToCart, removeFromCart, updateHeaderBadges };
 })();

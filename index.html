@@ -22,20 +22,21 @@
     <div class="cc-container">
       <div class="cc-home-layout">
 
-        <!-- LEFT COLUMN (~68%) -->
+        <!-- LEFT COLUMN (~68%): NOTESHUB A-TO-Z CLONE -->
         <div class="cc-left-column">
-          <section class="cc-hero-card" aria-label="Hero Banner">
+          <!-- 1. NotesHub Hero Section -->
+          <section class="cc-hero-card nh-hero" aria-label="Hero Banner">
             <div class="cc-hero-content">
               <div class="cc-hero-badge">
-                <i class="bi bi-mortarboard-fill text-primary"></i>
-                <span>India's Premium Study Platform</span>
+                <i class="bi bi-stars text-info"></i>
+                <span>100% Free · 1,242+ Verified PDFs &amp; Notes</span>
               </div>
 
               <h1 class="cc-hero-title">
-                Your Complete<br>
-                <span class="text-gradient">Study Library</span>
+                Free AKTU B.Tech CSE Notes,<br>
+                <span class="text-gradient">Quantum PDFs &amp; PYQs</span>
               </h1>
-              <p class="cc-hero-subtitle">One Platform. All Degrees. All Subjects.</p>
+              <p class="cc-hero-subtitle">One Platform. Unit-wise Notes, Quantum Series, Solved PYQs, Class 6–12 NCERT, HD Video Lectures &amp; MCQ Tests.</p>
 
               <div class="cc-hero-shortcuts">
                 <a href="pages/notes.html" class="cc-shortcut-pill">
@@ -43,7 +44,7 @@
                   <span>PDF Notes</span>
                 </a>
                 <a href="pages/pyq.html" class="cc-shortcut-pill">
-                  <i class="bi bi-journal-text text-primary"></i>
+                  <i class="bi bi-journal-text text-info"></i>
                   <span>PYQ Papers</span>
                 </a>
                 <a href="pages/videos.html" class="cc-shortcut-pill">
@@ -63,7 +64,7 @@
               <div class="cc-hero-search-wrap">
                 <form id="heroSearchForm" class="cc-hero-search" role="search">
                   <i class="bi bi-search"></i>
-                  <input type="search" id="heroSearchInput" placeholder="Search for universities, degrees, subjects..." autocomplete="off" aria-label="Search for universities, degrees, subjects">
+                  <input type="search" id="heroSearchInput" placeholder="Search DSA, OS, DBMS, Quantum, Class 10, PYQ..." autocomplete="off" aria-label="Search for universities, degrees, subjects">
                   <button type="submit">Search</button>
                 </form>
                 <div id="heroSearchDropdown" class="cc-search-results-dropdown"></div>
@@ -71,10 +72,111 @@
             </div>
 
             <div class="cc-hero-media">
-              <img src="assets/images/hero-student.jpg" alt="Smiling college student holding CrazyCoding Study Hub notebook in university library">
+              <img src="assets/images/hero-student.jpg" alt="CrazyCoding Study Hub student holding study materials">
             </div>
           </section>
 
+          <!-- 2. Choose Your Year (NotesHub Year Grid + PYQ & Syllabus Cards) -->
+          <section aria-label="Choose Your Year">
+            <div class="section-header">
+              <h2 class="section-title"><i class="bi bi-layers-fill text-info me-2"></i>Choose Your Year</h2>
+              <a href="pages/notes.html" class="view-all-link">All 1,242+ PDFs <i class="bi bi-arrow-right"></i></a>
+            </div>
+            <div class="nh-year-grid">
+              <div class="nh-year-card">
+                <div class="nh-year-top">
+                  <span class="nh-year-badge">SEM 1 &amp; 2</span>
+                  <i class="bi bi-mortarboard text-info fs-5"></i>
+                </div>
+                <h3 class="nh-year-title">FIRST YEAR</h3>
+                <p class="nh-year-sub">Engineering Maths, Physics, Chemistry, PPS (C), Electrical &amp; Electronics.</p>
+                <div class="nh-year-chips">
+                  <a href="pages/notes.html?q=Matrices" class="nh-chip">Maths-I</a>
+                  <a href="pages/notes.html?q=Quantum" class="nh-chip">Chemistry</a>
+                  <a href="pages/notes.html?q=Physics" class="nh-chip">Physics</a>
+                  <a href="pages/notes.html?q=Algorithms" class="nh-chip">PPS (C)</a>
+                </div>
+                <a href="pages/notes.html?q=1st+Year" class="nh-year-cta">Explore 1st Year Notes <i class="bi bi-arrow-right"></i></a>
+              </div>
+
+              <div class="nh-year-card">
+                <div class="nh-year-top">
+                  <span class="nh-year-badge">SEM 3 &amp; 4</span>
+                  <i class="bi bi-cpu text-primary fs-5"></i>
+                </div>
+                <h3 class="nh-year-title">SECOND YEAR</h3>
+                <p class="nh-year-sub">Data Structures, COA, DSTL, Operating Systems, TAFL &amp; OOPs.</p>
+                <div class="nh-year-chips">
+                  <a href="pages/notes.html?q=Data+Structures" class="nh-chip">DSA</a>
+                  <a href="pages/notes.html?q=COA" class="nh-chip">COA</a>
+                  <a href="pages/notes.html?q=DSTL" class="nh-chip">DSTL</a>
+                  <a href="pages/notes.html?q=Operating+System" class="nh-chip">OS</a>
+                </div>
+                <a href="pages/notes.html?q=2nd+Year" class="nh-year-cta">Explore 2nd Year Notes <i class="bi bi-arrow-right"></i></a>
+              </div>
+
+              <div class="nh-year-card">
+                <div class="nh-year-top">
+                  <span class="nh-year-badge">SEM 5 &amp; 6</span>
+                  <i class="bi bi-code-slash text-purple fs-5"></i>
+                </div>
+                <h3 class="nh-year-title">THIRD YEAR</h3>
+                <p class="nh-year-sub">DBMS, Design &amp; Analysis of Algorithms, Web Tech, Compiler Design &amp; CN.</p>
+                <div class="nh-year-chips">
+                  <a href="pages/notes.html?q=DBMS" class="nh-chip">DBMS</a>
+                  <a href="pages/notes.html?q=DAA" class="nh-chip">DAA</a>
+                  <a href="pages/notes.html?q=Web" class="nh-chip">Web Tech</a>
+                  <a href="pages/notes.html?q=Computer+Networks" class="nh-chip">CN</a>
+                </div>
+                <a href="pages/notes.html?q=3rd+Year" class="nh-year-cta">Explore 3rd Year Notes <i class="bi bi-arrow-right"></i></a>
+              </div>
+
+              <div class="nh-year-card">
+                <div class="nh-year-top">
+                  <span class="nh-year-badge">SEM 7 &amp; 8</span>
+                  <i class="bi bi-cloud-check text-success fs-5"></i>
+                </div>
+                <h3 class="nh-year-title">FOURTH YEAR</h3>
+                <p class="nh-year-sub">Cloud Computing, Big Data, Machine Learning, Project Management &amp; EITK.</p>
+                <div class="nh-year-chips">
+                  <a href="pages/notes.html?q=Cloud" class="nh-chip">Cloud</a>
+                  <a href="pages/notes.html?q=Big+Data" class="nh-chip">Big Data</a>
+                  <a href="pages/notes.html?q=Machine+Learning" class="nh-chip">ML</a>
+                  <a href="pages/notes.html?q=Project" class="nh-chip">SPM</a>
+                </div>
+                <a href="pages/notes.html?q=4th+Year" class="nh-year-cta">Explore 4th Year Notes <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+
+            <div class="nh-extra-grid mt-3">
+              <a href="pages/pyq.html" class="nh-extra-card">
+                <div>
+                  <span class="nh-year-badge mb-2 d-inline-block">EXAM PREP</span>
+                  <h3 class="h6 fw-bold mb-1 text-white">AKTU Previous Year Questions (PYQs)</h3>
+                  <p class="small text-secondary mb-0">Solved university question papers &amp; important exam questions.</p>
+                </div>
+                <span class="nh-year-cta">Open PYQs <i class="bi bi-arrow-right"></i></span>
+              </a>
+              <a href="pages/subjects.html#syllabusGrid" class="nh-extra-card">
+                <div>
+                  <span class="nh-year-badge mb-2 d-inline-block">OFFICIAL PDFs</span>
+                  <h3 class="h6 fw-bold mb-1 text-white">AKTU Syllabus &amp; Class 6–12 NCERT</h3>
+                  <p class="small text-secondary mb-0">Official B.Tech / BCA / BBA syllabus PDFs + 1,000+ NCERT notes.</p>
+                </div>
+                <span class="nh-year-cta">View Syllabus <i class="bi bi-arrow-right"></i></span>
+              </a>
+              <a href="pages/study-tools.html" class="nh-extra-card">
+                <div>
+                  <span class="nh-year-badge mb-2 d-inline-block">STUHIVE TOOLKIT</span>
+                  <h3 class="h6 fw-bold mb-1 text-white">Study Tools, Planner &amp; SGPA</h3>
+                  <p class="small text-secondary mb-0">Exam countdowns, SGPA calculator, community notes hub &amp; Hive XP.</p>
+                </div>
+                <span class="nh-year-cta">Open Toolkit <i class="bi bi-arrow-right"></i></span>
+              </a>
+            </div>
+          </section>
+
+          <!-- 3. Popular Degrees -->
           <section aria-label="Popular Degrees">
             <div class="section-header">
               <h2 class="section-title">Popular Degrees</h2>
@@ -83,6 +185,7 @@
             <div id="homeDegreesGrid" class="cc-degrees-grid"></div>
           </section>
 
+          <!-- 4. Recently Added Notes & Featured Video Lectures -->
           <section class="cc-resources-split" aria-label="Study Resources">
             <div>
               <div class="section-header">
@@ -98,6 +201,27 @@
                 <a href="pages/videos.html" class="view-all-link">View All <i class="bi bi-arrow-right"></i></a>
               </div>
               <div id="homeVideosGrid" class="cc-videos-grid"></div>
+            </div>
+          </section>
+
+          <!-- 5. NotesHub Quick FAQ Section -->
+          <section aria-label="Frequently Asked Questions">
+            <div class="section-header">
+              <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="cc-card p-3 h-100">
+                  <h3 class="h6 fw-bold mb-1 text-info">Are all notes, Quantum PDFs &amp; PYQs free?</h3>
+                  <p class="small text-secondary mb-0">Yes! Every single PDF note, Quantum book, NCERT solution, video lecture, and MCQ test is 100% free to preview and download.</p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="cc-card p-3 h-100">
+                  <h3 class="h6 fw-bold mb-1 text-info">How do I preview or download a PDF?</h3>
+                  <p class="small text-secondary mb-0">Click any note to open the HD Dark Viewer, or click the Download icon for instant direct Google Drive PDF download.</p>
+                </div>
+              </div>
             </div>
           </section>
         </div>
@@ -204,6 +328,11 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="js/data.js"></script>
   <script src="js/catalog-resources.js"></script>
+  <script src="js/school-notes.js"></script>
+  <script src="js/extra-resources.js"></script>
+  <script src="js/github-notes.js"></script>
+  <script src="js/academicark-notes.js"></script>
+  <script src="js/stuhive-notes.js"></script>
   <script src="js/utilities.js"></script>
   <script src="js/search.js"></script>
   <script src="js/components.js"></script>

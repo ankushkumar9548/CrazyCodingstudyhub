@@ -15,7 +15,12 @@ document.addEventListener('DOMContentLoaded', () => {
 function getAllNotes() {
   return [
     ...(window.CC_DATA?.notes || []),
-    ...(window.CC_CATALOG?.notesAndQuantum || [])
+    ...(window.CC_CATALOG?.notesAndQuantum || []),
+    ...(window.CC_SCHOOL_NOTES || []),
+    ...(window.CC_EXTRA_RESOURCES || []),
+    ...(window.CC_GITHUB_NOTES || []),
+    ...(window.CC_ACADEMICARK_NOTES || []),
+    ...(window.CC_STUHIVE_NOTES || [])
   ];
 }
 
@@ -30,7 +35,10 @@ function initNotesLibraryPage(pyqOnly = false) {
   const initialQ = CC_UTILS.getQueryParam('q');
   if (initialQ && searchInput) searchInput.value = initialQ;
 
-  const render = () => {
+  let visibleLimit = 48;
+
+  const render = (resetLimit = true) => {
+    if (resetLimit) visibleLimit = 48;
     const q = (searchInput?.value || '').toLowerCase();
     const deg = degFilter?.value || 'All';
     const acc = accessFilter?.value || 'All';
@@ -58,14 +66,30 @@ function initNotesLibraryPage(pyqOnly = false) {
       return;
     }
 
-    grid.innerHTML = items.map(n => `<div class="col-lg-4 col-md-6">${CC_COMPONENTS.renderNoteCard(n, false)}</div>`).join('');
+    const slice = items.slice(0, visibleLimit);
+    grid.innerHTML = `
+      <div class="col-12">
+        <div class="small text-secondary fw-semibold">Showing ${slice.length} of ${items.length} resources</div>
+      </div>
+      ${slice.map(n => `<div class="col-lg-4 col-md-6">${CC_COMPONENTS.renderNoteCard(n, false)}</div>`).join('')}
+      ${items.length > visibleLimit ? `
+        <div class="col-12 text-center pt-2">
+          <button type="button" id="loadMoreNotesBtn" class="btn btn-cc-outline px-4">Load More (${items.length - visibleLimit} remaining)</button>
+        </div>
+      ` : ''}
+    `;
+
+    document.getElementById('loadMoreNotesBtn')?.addEventListener('click', () => {
+      visibleLimit += 48;
+      render(false);
+    });
   };
 
-  searchInput?.addEventListener('input', render);
-  degFilter?.addEventListener('change', render);
-  accessFilter?.addEventListener('change', render);
-  typeFilter?.addEventListener('change', render);
-  render();
+  searchInput?.addEventListener('input', () => render(true));
+  degFilter?.addEventListener('change', () => render(true));
+  accessFilter?.addEventListener('change', () => render(true));
+  typeFilter?.addEventListener('change', () => render(true));
+  render(true);
 }
 
 function initNoteDetailsPage() {
@@ -73,7 +97,7 @@ function initNoteDetailsPage() {
   const allNotes = getAllNotes();
   const note = allNotes.find(n => n.id === id) || allNotes[0];
   const state = CC_UTILS.getState();
-  const isUnlocked = (note.access || 'Free') === 'Free' || state.user.isPremium;
+  const isUnlocked = CC_UTILS.isNoteUnlocked(note);
   const isSaved = state.savedNoteIds.includes(note.id);
 
   const el = (sid) => document.getElementById(sid);
@@ -82,26 +106,20 @@ function initNoteDetailsPage() {
   if (el('noteAuthor')) el('noteAuthor').textContent = `By ${note.author || 'CrazyCoding Study Hub'}${note.updated ? ' · Updated ' + note.updated : ''}${note.rating ? ' · ★ ' + note.rating : ''}${note.downloads ? ' (' + note.downloads + ' downloads)' : ''}`;
   if (el('noteSummary')) el('noteSummary').textContent = note.summary || '';
   if (el('noteBadge')) {
-    const isFree = (note.access || 'Premium') === 'Free';
-    el('noteBadge').className = isFree ? 'badge-free' : 'badge-premium';
-    el('noteBadge').textContent = isFree ? 'Free' : `₹${note.price || 20}`;
+    el('noteBadge').className = 'badge-free';
+    el('noteBadge').textContent = 'Free';
   }
 
   const actionsEl = el('noteActions');
   if (actionsEl) {
     actionsEl.innerHTML = `
-      <a href="pdf-viewer.html?id=${note.id}" class="btn btn-cc-primary"><i class="bi bi-eye-fill"></i> ${isUnlocked ? 'Open PDF Viewer' : 'Preview First Page'}</a>
-      ${(note.driveUrl && isUnlocked) ? `<a href="${CC_UTILS.escapeHtml(note.driveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-cc-outline"><i class="bi bi-box-arrow-up-right"></i> Open Google Drive / PDF</a>` : ''}
-      <button id="noteDownloadBtn" class="btn btn-cc-outline"><i class="bi ${isUnlocked ? 'bi-download' : 'bi-qr-code'}"></i> ${isUnlocked ? 'Download PDF' : `Pay ₹${note.price || 20} via UPI QR`}</button>
+      <a href="pdf-viewer.html?id=${note.id}" class="btn btn-cc-primary"><i class="bi bi-eye-fill"></i> Open HD Preview</a>
+      ${note.driveUrl ? `<a href="${CC_UTILS.escapeHtml(note.driveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-cc-outline"><i class="bi bi-box-arrow-up-right"></i> Open Google Drive / PDF</a>` : ''}
+      <button id="noteDownloadBtn" class="btn btn-cc-outline"><i class="bi bi-download"></i> Download PDF (Free)</button>
       <button id="noteSaveBtn" class="btn btn-light border"><i class="bi ${isSaved ? 'bi-bookmark-fill text-primary' : 'bi-bookmark'}"></i> ${isSaved ? 'Saved' : 'Save Note'}</button>
     `;
 
-    el('noteDownloadBtn').addEventListener('click', () => {
-      CC_UTILS.downloadNote(note.id);
-      if (!isUnlocked) {
-        setTimeout(() => { window.location.href = 'cart.html'; }, 500);
-      }
-    });
+    el('noteDownloadBtn').addEventListener('click', () => CC_UTILS.downloadNote(note.id));
     el('noteSaveBtn').addEventListener('click', () => {
       const savedNow = CC_UTILS.toggleSaveNote(note.id);
       el('noteSaveBtn').innerHTML = `<i class="bi ${savedNow ? 'bi-bookmark-fill text-primary' : 'bi-bookmark'}"></i> ${savedNow ? 'Saved' : 'Save Note'}`;
@@ -127,7 +145,7 @@ function initPdfViewerPage() {
   const allNotes = getAllNotes();
   const note = allNotes.find(n => n.id === id) || allNotes[0];
   const state = CC_UTILS.getState();
-  const isUnlocked = (note.access || 'Free') === 'Free' || state.user.isPremium;
+  const isUnlocked = CC_UTILS.isNoteUnlocked(note);
 
   const titleEl = document.getElementById('pdfDocTitle');
   const pageWrap = document.getElementById('pdfPaper');
@@ -139,7 +157,7 @@ function initPdfViewerPage() {
   if (titleEl) titleEl.textContent = note.title;
 
   const renderPage = () => {
-    if (pageNumEl) pageNumEl.textContent = note.driveUrl && isUnlocked ? 'Live PDF' : `Page ${currentPage} of ${totalPages}`;
+    if (pageNumEl) pageNumEl.textContent = note.driveUrl && isUnlocked ? 'HD Live PDF' : `Page ${currentPage} of ${totalPages}`;
     if (!pageWrap) return;
 
     pageWrap.style.transform = `scale(${zoom})`;
@@ -147,32 +165,39 @@ function initPdfViewerPage() {
 
     if (note.driveUrl && isUnlocked) {
       const fileMatch = note.driveUrl.match(/drive\.google\.com\/file\/d\/([^/]+)/);
-      if (fileMatch) {
-        const previewUrl = `https://drive.google.com/file/d/${fileMatch[1]}/preview`;
+      const directPdf = !note.driveUrl.includes('drive.google.com') && note.driveUrl.toLowerCase().includes('.pdf');
+      if (fileMatch || directPdf) {
+        const previewUrl = fileMatch ? `https://drive.google.com/file/d/${fileMatch[1]}/preview` : `${note.driveUrl}#view=FitH`;
         pageWrap.innerHTML = `
-          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pb-3 mb-3 border-bottom">
-            <div>
-              <span class="badge bg-primary me-2">${CC_UTILS.escapeHtml(note.type || 'PDF')}</span>
-              <span class="small text-secondary">${CC_UTILS.escapeHtml(note.meta)} · ${CC_UTILS.escapeHtml(note.university || 'University')}</span>
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pb-3 mb-3" style="border-bottom:1px solid rgba(148,163,184,0.18);">
+            <div class="d-flex flex-wrap align-items-center gap-2">
+              <span class="cc-hd-pill">${CC_UTILS.escapeHtml(note.type || 'PDF')}</span>
+              <span class="small" style="color:#94a3b8;">${CC_UTILS.escapeHtml(note.meta)} · ${CC_UTILS.escapeHtml(note.university || 'University')}</span>
             </div>
-            <a href="${CC_UTILS.escapeHtml(note.driveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-cc-primary">
-              <i class="bi bi-box-arrow-up-right"></i> Open in Google Drive
-            </a>
+            <div class="d-flex gap-2">
+              <a href="${CC_UTILS.escapeHtml(CC_UTILS.getDirectDownloadUrl(note.driveUrl))}" target="_blank" rel="noopener noreferrer" class="btn btn-sm cc-hd-btn-primary">
+                <i class="bi bi-download"></i> Direct Download
+              </a>
+              <a href="${CC_UTILS.escapeHtml(note.driveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm cc-hd-btn">
+                <i class="bi bi-box-arrow-up-right"></i> Open Drive
+              </a>
+            </div>
           </div>
-          <div class="ratio" style="--bs-aspect-ratio: 115%;">
-            <iframe src="${previewUrl}" title="${CC_UTILS.escapeHtml(note.title)}" allow="autoplay" style="border:0;border-radius:10px;"></iframe>
-          </div>
+          ${directPdf
+            ? `<embed src="${CC_UTILS.escapeHtml(previewUrl)}" type="application/pdf" class="cc-hd-iframe" />`
+            : `<iframe src="${previewUrl}" title="${CC_UTILS.escapeHtml(note.title)}" allow="autoplay" class="cc-hd-iframe"></iframe>`
+          }
         `;
         return;
       }
 
       pageWrap.innerHTML = `
         <div class="text-center py-5">
-          <i class="bi bi-folder2-open text-primary display-3 mb-3 d-block"></i>
-          <h2 class="h4 fw-bold mb-2">${CC_UTILS.escapeHtml(note.title)}</h2>
-          <p class="text-secondary mb-4 mx-auto" style="max-width:480px;">${CC_UTILS.escapeHtml(note.summary || 'This resource is hosted as a verified Google Drive folder or external PDF.')}</p>
-          <a href="${CC_UTILS.escapeHtml(note.driveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-cc-primary px-4">
-            <i class="bi bi-box-arrow-up-right"></i> Open Google Drive Folder / PDF
+          <i class="bi bi-folder2-open display-3 mb-3 d-block" style="color:#22d3ee;"></i>
+          <h2 class="h4 fw-bold text-white mb-2">${CC_UTILS.escapeHtml(note.title)}</h2>
+          <p class="mb-4 mx-auto" style="max-width:480px;color:#94a3b8;">${CC_UTILS.escapeHtml(note.summary || 'This resource is hosted as a verified Google Drive folder or external document.')}</p>
+          <a href="${CC_UTILS.escapeHtml(note.driveUrl)}" target="_blank" rel="noopener noreferrer" class="btn cc-hd-btn-primary px-4">
+            <i class="bi bi-box-arrow-up-right"></i> Open Google Drive Folder / Link
           </a>
         </div>
       `;
@@ -181,29 +206,36 @@ function initPdfViewerPage() {
 
     if (currentPage === 1) {
       pageWrap.innerHTML = `
-        <div class="border-bottom pb-3 mb-4 d-flex justify-content-between align-items-center">
+        <div class="pb-3 mb-4 d-flex flex-wrap justify-content-between align-items-center gap-2" style="border-bottom:1px solid rgba(148,163,184,0.18);">
           <div>
-            <span class="badge bg-primary mb-2">CrazyCoding Study Hub · Official PDF</span>
-            <h2 class="h4 fw-bold mb-1">${CC_UTILS.escapeHtml(note.title)}</h2>
-            <div class="text-secondary small">${CC_UTILS.escapeHtml(note.meta)} · ${CC_UTILS.escapeHtml(note.university || 'University')} · Author: ${CC_UTILS.escapeHtml(note.author || 'CrazyCoding')}</div>
+            <span class="cc-hd-pill mb-2 d-inline-block">CrazyCoding HD Preview</span>
+            <h2 class="h4 fw-bold text-white mb-1">${CC_UTILS.escapeHtml(note.title)}</h2>
+            <div class="small" style="color:#94a3b8;">${CC_UTILS.escapeHtml(note.meta)} · ${CC_UTILS.escapeHtml(note.university || 'University')} · Author: ${CC_UTILS.escapeHtml(note.author || 'CrazyCoding')}</div>
           </div>
-          <div class="text-end small text-secondary">${note.size || 'PDF'}<br>${note.pages ? note.pages + ' Pages' : ''}</div>
+          <div class="text-end small" style="color:#94a3b8;">${note.size || 'PDF'}<br>${note.pages ? note.pages + ' Pages' : ''}</div>
         </div>
-        <h3 class="h6 fw-bold text-primary">Executive Summary</h3>
-        <p class="text-dark mb-4">${CC_UTILS.escapeHtml(note.summary || '')}</p>
+        <h3 class="h6 fw-bold" style="color:#22d3ee;">Executive Summary</h3>
+        <p class="mb-4" style="color:#e2e8f0;">${CC_UTILS.escapeHtml(note.summary || '')}</p>
         ${(note.sections && note.sections[0]) ? `
-          <h3 class="h6 fw-bold text-primary">${CC_UTILS.escapeHtml(note.sections[0].heading)}</h3>
-          <p class="text-dark">${CC_UTILS.escapeHtml(note.sections[0].content)}</p>
+          <h3 class="h6 fw-bold" style="color:#c084fc;">${CC_UTILS.escapeHtml(note.sections[0].heading)}</h3>
+          <p style="color:#cbd5e1;">${CC_UTILS.escapeHtml(note.sections[0].content)}</p>
+        ` : ''}
+        ${!isUnlocked ? `
+          <div class="p-4 rounded-3 mt-4 text-center" style="background:rgba(34,211,238,0.08);border:1px solid rgba(34,211,238,0.35);">
+            <div class="fw-bold text-white mb-1"><i class="bi bi-lock-fill text-warning me-1"></i> Full HD PDF Locked – ₹${note.price || 10}</div>
+            <p class="small mb-3" style="color:#94a3b8;">Pay ₹${note.price || 10} via Paytm UPI QR to unlock live HD preview and direct PDF download.</p>
+            <button class="btn btn-sm cc-hd-btn-primary px-4" onclick="CC_UTILS.downloadNote('${note.id}');"><i class="bi bi-qr-code me-1"></i> Pay ₹${note.price || 10} &amp; Download PDF</button>
+          </div>
         ` : ''}
       `;
     } else if (!isUnlocked) {
       pageWrap.innerHTML = `
         <div class="text-center py-5">
           <i class="bi bi-lock-fill text-warning display-4 mb-3"></i>
-          <h3 class="h4 fw-bold mb-2">Unlock Full PDF – ₹${note.price || 20}</h3>
-          <p class="text-secondary mb-4 mx-auto" style="max-width:420px;">Pay ₹${note.price || 20} via UPI QR Code or upgrade to CrazyCoding Premium to view and download this resource.</p>
+          <h3 class="h4 fw-bold text-white mb-2">Unlock Full HD PDF – ₹${note.price || 10}</h3>
+          <p class="mb-4 mx-auto" style="max-width:420px;color:#94a3b8;">Pay ₹${note.price || 10} via UPI QR Code or upgrade to CrazyCoding Premium to view and download this resource.</p>
           <div class="d-flex flex-wrap justify-content-center gap-2">
-            <button class="btn btn-cc-primary" onclick="CC_UTILS.downloadNote('${note.id}'); setTimeout(() => { window.location.href = 'cart.html'; }, 400);"><i class="bi bi-qr-code me-1"></i> Pay ₹${note.price || 20} via UPI QR</button>
+            <button class="btn cc-hd-btn-primary" onclick="CC_UTILS.downloadNote('${note.id}');"><i class="bi bi-qr-code me-1"></i> Pay ₹${note.price || 10} via UPI QR</button>
             <a href="premium.html" class="btn btn-cc-purple">Upgrade to Premium</a>
           </div>
         </div>
@@ -211,14 +243,14 @@ function initPdfViewerPage() {
     } else {
       const sec = (note.sections || [])[currentPage - 1] || (note.sections || [])[0] || { heading: note.title, content: note.summary || '' };
       pageWrap.innerHTML = `
-        <div class="border-bottom pb-2 mb-4 d-flex justify-content-between text-secondary small">
+        <div class="pb-2 mb-4 d-flex justify-content-between small" style="border-bottom:1px solid rgba(148,163,184,0.18);color:#94a3b8;">
           <span>${CC_UTILS.escapeHtml(note.title)}</span>
           <span>Page ${currentPage}</span>
         </div>
-        <h3 class="h5 fw-bold text-dark mb-3">${CC_UTILS.escapeHtml(sec.heading)}</h3>
-        <p class="text-dark lh-lg">${CC_UTILS.escapeHtml(sec.content)}</p>
-        <div class="p-3 bg-light rounded-3 border mt-4 small text-secondary">
-          <strong>Exam Tip:</strong> Always write time &amp; space complexity or draw neat block diagrams in university semester exams for full marks.
+        <h3 class="h5 fw-bold text-white mb-3">${CC_UTILS.escapeHtml(sec.heading)}</h3>
+        <p class="lh-lg" style="color:#e2e8f0;">${CC_UTILS.escapeHtml(sec.content)}</p>
+        <div class="p-3 rounded-3 mt-4 small" style="background:rgba(192,132,252,0.1);border:1px solid rgba(192,132,252,0.35);color:#e2e8f0;">
+          <strong style="color:#c084fc;">Exam Tip:</strong> Always write time &amp; space complexity or draw neat block diagrams in university semester exams for full marks.
         </div>
       `;
     }
@@ -228,6 +260,15 @@ function initPdfViewerPage() {
   document.getElementById('pdfNextBtn')?.addEventListener('click', () => { if (currentPage < totalPages) { currentPage++; renderPage(); } });
   document.getElementById('pdfZoomInBtn')?.addEventListener('click', () => { zoom = Math.min(1.4, +(zoom + 0.1).toFixed(1)); renderPage(); });
   document.getElementById('pdfZoomOutBtn')?.addEventListener('click', () => { zoom = Math.max(0.7, +(zoom - 0.1).toFixed(1)); renderPage(); });
+  document.getElementById('pdfFullscreenBtn')?.addEventListener('click', () => {
+    const shell = document.getElementById('ccHdViewerShell');
+    if (!shell) return;
+    if (!document.fullscreenElement) {
+      shell.requestFullscreen?.().catch(() => {});
+    } else {
+      document.exitFullscreen?.().catch(() => {});
+    }
+  });
   document.getElementById('pdfDownloadBtn')?.addEventListener('click', () => CC_UTILS.downloadNote(note.id));
   document.getElementById('pdfSaveBtn')?.addEventListener('click', () => CC_UTILS.toggleSaveNote(note.id));
 

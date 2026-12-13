@@ -61,6 +61,7 @@ window.CC_COMPONENTS = (function () {
               <li class="dropdown">
                 <a href="#" class="cc-nav-link dropdown-toggle ${activeKey === 'more' ? 'active' : ''}" data-bs-toggle="dropdown" aria-expanded="false">More</a>
                 <ul class="dropdown-menu cc-dropdown-menu">
+                  <li><a class="dropdown-item" href="${u.resolveUrl('pages/study-tools.html')}"><i class="bi bi-tools text-info"></i> Study Tools &amp; Planner</a></li>
                   <li><a class="dropdown-item" href="${u.resolveUrl('pages/videos.html')}"><i class="bi bi-play-btn-fill text-danger"></i> Video Lectures</a></li>
                   <li><a class="dropdown-item" href="${u.resolveUrl('pages/dashboard.html')}"><i class="bi bi-speedometer2 text-primary"></i> Student Dashboard</a></li>
                   <li><a class="dropdown-item" href="${u.resolveUrl('pages/my-courses.html')}"><i class="bi bi-collection-play-fill text-primary"></i> My Courses</a></li>
@@ -77,6 +78,9 @@ window.CC_COMPONENTS = (function () {
           </div>
 
           <div class="cc-nav-actions">
+            <button type="button" id="ccThemeToggle" class="cc-icon-btn" title="Toggle Dark/Light Theme" aria-label="Toggle Theme">
+              <i class="bi bi-sun-fill"></i>
+            </button>
             <button type="button" id="ccMobileSearchBtn" class="cc-icon-btn d-md-none" title="Search" aria-label="Search">
               <i class="bi bi-search"></i>
             </button>
@@ -137,6 +141,7 @@ window.CC_COMPONENTS = (function () {
           <a href="${u.resolveUrl('pages/pyq.html')}" class="btn btn-light text-start fw-semibold"><i class="bi bi-journal-text me-2 text-primary"></i>PYQ Papers</a>
           <a href="${u.resolveUrl('pages/videos.html')}" class="btn btn-light text-start fw-semibold"><i class="bi bi-play-circle me-2 text-danger"></i>Video Lectures</a>
           <a href="${u.resolveUrl('pages/tests.html')}" class="btn btn-light text-start fw-semibold"><i class="bi bi-ui-checks-grid me-2 text-purple"></i>MCQ Tests</a>
+          <a href="${u.resolveUrl('pages/study-tools.html')}" class="btn btn-light text-start fw-semibold"><i class="bi bi-tools me-2 text-info"></i>Study Tools &amp; Planner</a>
           <hr class="my-1">
           <a href="${u.resolveUrl('pages/dashboard.html')}" class="btn btn-light text-start fw-semibold"><i class="bi bi-speedometer2 me-2 text-primary"></i>Dashboard</a>
           <a href="${u.resolveUrl('pages/premium.html')}" class="btn btn-cc-purple mt-2"><i class="bi bi-crown-fill"></i> Upgrade to Premium</a>
@@ -157,6 +162,24 @@ window.CC_COMPONENTS = (function () {
       } else {
         window.location.href = u.resolveUrl('pages/notes.html');
       }
+    });
+
+    const themeBtn = document.getElementById('ccThemeToggle');
+    const applyTheme = (theme) => {
+      if (theme === 'light') {
+        document.body.setAttribute('data-theme', 'light');
+        if (themeBtn) themeBtn.innerHTML = '<i class="bi bi-moon-stars-fill"></i>';
+      } else {
+        document.body.setAttribute('data-theme', 'dark');
+        if (themeBtn) themeBtn.innerHTML = '<i class="bi bi-sun-fill"></i>';
+      }
+    };
+    const savedTheme = localStorage.getItem('cc_theme') || 'dark';
+    applyTheme(savedTheme);
+    themeBtn?.addEventListener('click', () => {
+      const next = document.body.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      localStorage.setItem('cc_theme', next);
+      applyTheme(next);
     });
   }
 
@@ -356,11 +379,9 @@ window.CC_COMPONENTS = (function () {
 
   function renderNoteCard(note, compact = true) {
     const u = CC_UTILS;
-    const state = u.getState();
-    const isFree = note.access === 'Free';
-    const isUnlocked = isFree || state.user.isPremium;
-    const badgeClass = isFree ? 'badge-free' : 'badge-premium';
-    const badgeText = isFree ? 'Free' : `₹${note.price || 20}`;
+    const isUnlocked = true;
+    const badgeClass = 'badge-free';
+    const badgeText = 'Free';
     const detailUrl = u.resolveUrl(`pages/note-details.html?id=${note.id}`);
 
     if (compact) {
@@ -381,6 +402,7 @@ window.CC_COMPONENTS = (function () {
       `;
     }
 
+    const state = u.getState();
     const isSaved = state.savedNoteIds.includes(note.id);
     return `
       <div class="cc-card cc-card-hover p-3 h-100 d-flex flex-column justify-content-between">
@@ -403,9 +425,9 @@ window.CC_COMPONENTS = (function () {
             <button class="btn btn-sm btn-light" onclick="CC_UTILS.toggleSaveNote('${note.id}'); this.querySelector('i').classList.toggle('bi-bookmark'); this.querySelector('i').classList.toggle('bi-bookmark-fill');" title="Save Note">
               <i class="bi ${isSaved ? 'bi-bookmark-fill text-primary' : 'bi-bookmark'}"></i>
             </button>
-            ${(note.driveUrl && isUnlocked) ? `<a href="${u.escapeHtml(note.driveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-light border py-1 px-2" style="font-size:0.78rem;" title="Open in Google Drive"><i class="bi bi-box-arrow-up-right"></i></a>` : ''}
+            ${note.driveUrl ? `<a href="${u.escapeHtml(note.driveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-light border py-1 px-2" style="font-size:0.78rem;" title="Open in Google Drive"><i class="bi bi-box-arrow-up-right"></i></a>` : ''}
             <a href="${u.resolveUrl('pages/pdf-viewer.html?id=' + note.id)}" class="btn btn-sm btn-cc-outline py-1 px-2" style="font-size:0.78rem;">View</a>
-            <button class="btn btn-sm btn-cc-primary py-1 px-2" style="font-size:0.78rem;" onclick="CC_UTILS.downloadNote('${note.id}')" title="${isUnlocked ? 'Download' : 'Pay ₹' + (note.price || 20)}"><i class="bi ${isUnlocked ? 'bi-download' : 'bi-cart-plus'}"></i></button>
+            <button class="btn btn-sm btn-cc-primary py-1 px-2" style="font-size:0.78rem;" onclick="CC_UTILS.downloadNote('${note.id}')" title="Download PDF"><i class="bi bi-download"></i></button>
           </div>
         </div>
       </div>

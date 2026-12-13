@@ -1086,3 +1086,212 @@
   transform: translateY(-2px);
   box-shadow: 0 8px 18px rgba(103, 43, 232, 0.28);
 }
+
+/* NotesHub-style Dark HD Notes Preview Viewer */
+.cc-hd-viewer-shell {
+  background: #090d16;
+  border-radius: 18px;
+  border: 1px solid rgba(34, 211, 238, 0.25);
+  box-shadow: 0 20px 50px rgba(9, 13, 22, 0.35);
+  overflow: hidden;
+  color: #e2e8f0;
+}
+
+.cc-hd-toolbar {
+  background: #0f172a;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+  padding: 12px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.cc-hd-badge {
+  background: rgba(34, 211, 238, 0.12);
+  color: #22d3ee;
+  border: 1px solid rgba(34, 211, 238, 0.45);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  padding: 3px 8px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.cc-hd-pill {
+  background: rgba(192, 132, 252, 0.14);
+  color: #c084fc;
+  border: 1px solid rgba(192, 132, 252, 0.45);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.cc-hd-btn {
+  background: rgba(255, 255, 255, 0.06);
+  color: #e2e8f0;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  font-weight: 600;
+}
+
+.cc-hd-btn:hover {
+  background: rgba(34, 211, 238, 0.14);
+  color: #22d3ee;
+  border-color: rgba(34, 211, 238, 0.5);
+}
+
+.cc-hd-btn-primary {
+  background: linear-gradient(135deg, #06b6d4, #6366f1);
+  color: #ffffff;
+  border: none;
+  font-weight: 700;
+}
+
+.cc-hd-btn-primary:hover {
+  opacity: 0.92;
+  color: #ffffff;
+}
+
+.cc-hd-stage {
+  background: #090d16;
+  padding: 18px;
+  min-height: 76vh;
+  display: flex;
+  justify-content: center;
+  overflow: auto;
+}
+
+.cc-hd-paper {
+  background: #0f172a;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 14px;
+  padding: 20px;
+  max-width: 980px;
+}
+
+.cc-hd-iframe {
+  width: 100%;
+  height: 74vh;
+  min-height: 540px;
+  border: none;
+  border-radius: 10px;
+  background: #090d16;
+  display: block;
+}
+
+/* NotesHub A-to-Z Year Grid, Chips & Extra Cards */
+.nh-year-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.nh-year-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.nh-year-card:hover,
+.nh-extra-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(59, 130, 246, 0.8);
+  box-shadow: var(--glow-hover);
+}
+
+.nh-year-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nh-year-badge {
+  background: var(--light-blue);
+  color: var(--cyan, #38bdf8);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.nh-year-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  margin: 0;
+  color: var(--text-primary);
+}
+
+.nh-year-sub {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.nh-year-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.nh-chip {
+  background: rgba(56, 189, 248, 0.08);
+  border: 1px solid var(--border-color);
+  color: var(--cyan, #38bdf8);
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  transition: all var(--transition-fast);
+}
+
+.nh-chip:hover {
+  background: rgba(56, 189, 248, 0.2);
+  border-color: rgba(56, 189, 248, 0.65);
+  color: #ffffff;
+}
+
+.nh-year-cta {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #60a5fa;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nh-extra-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.nh-extra-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+@media (max-width: 767.98px) {
+  .nh-year-grid,
+  .nh-extra-grid {
+    grid-template-columns: 1fr;
+  }
+}
