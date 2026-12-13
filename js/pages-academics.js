@@ -88,8 +88,9 @@ function initUniversityDetailsPage() {
   }
 
   if (notesEl) {
-    const relatedNotes = CC_DATA.notes.filter(n => n.university.toLowerCase().includes(univ.shortName.toLowerCase()) || univ.degrees.some(d => n.degree.toLowerCase().replace('.', '') === d));
-    const list = relatedNotes.length ? relatedNotes : CC_DATA.notes.slice(0, 4);
+    const allRes = CC_UTILS.getAllResources();
+    const relatedNotes = allRes.filter(n => (n.university || '').toLowerCase().includes(univ.shortName.toLowerCase()) || univ.degrees.some(d => (n.degree || '').toLowerCase().replace('.', '') === d)).slice(0, 12);
+    const list = relatedNotes.length ? relatedNotes : allRes.slice(0, 4);
     notesEl.innerHTML = list.map(n => `<div class="col-md-6">${CC_COMPONENTS.renderNoteCard(n, false)}</div>`).join('');
   }
 }
@@ -248,8 +249,10 @@ function initSubjectDetailsPage() {
   }
 
   if (notesEl) {
-    const notes = CC_DATA.notes.filter(n => n.subjectId === sub.id);
-    const list = notes.length ? notes : CC_DATA.notes.slice(0, 2);
+    const allRes = CC_UTILS.getAllResources();
+    const subKey = (sub.title || '').toLowerCase();
+    const notes = allRes.filter(n => n.subjectId === sub.id || (n.subject && subKey && n.subject.toLowerCase().includes(subKey))).slice(0, 12);
+    const list = notes.length ? notes : allRes.slice(0, 2);
     notesEl.innerHTML = list.map(n => `<div class="col-md-6">${CC_COMPONENTS.renderNoteCard(n, false)}</div>`).join('');
   }
 

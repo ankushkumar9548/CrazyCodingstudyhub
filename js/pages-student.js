@@ -108,7 +108,7 @@ function initSavedNotesPage() {
   const grid = document.getElementById('savedNotesGrid');
   if (!grid) return;
   const state = CC_UTILS.getState();
-  const list = CC_DATA.notes.filter(n => state.savedNoteIds.includes(n.id));
+  const list = CC_UTILS.getAllResources().filter(n => state.savedNoteIds.includes(n.id));
   if (!list.length) {
     grid.innerHTML = `<div class="col-12"><div class="cc-card p-5 text-center text-secondary">You have no saved notes yet. <a href="notes.html" class="text-primary fw-semibold">Browse Notes Library</a></div></div>`;
     return;
@@ -120,7 +120,7 @@ function initDownloadsPage() {
   const grid = document.getElementById('downloadsGrid');
   if (!grid) return;
   const state = CC_UTILS.getState();
-  const list = CC_DATA.notes.filter(n => state.downloadedNoteIds.includes(n.id));
+  const list = CC_UTILS.getAllResources().filter(n => state.downloadedNoteIds.includes(n.id));
   if (!list.length) {
     grid.innerHTML = `<div class="col-12"><div class="cc-card p-5 text-center text-secondary">No downloads recorded yet.</div></div>`;
     return;
