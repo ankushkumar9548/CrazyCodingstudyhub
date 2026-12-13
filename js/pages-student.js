@@ -277,7 +277,7 @@ function initCartPage() {
     renderUnlocked();
   };
 
-  checkoutBtn?.addEventListener('click', () => {
+  checkoutBtn?.addEventListener('click', async () => {
     const state = CC_UTILS.getState();
     if (!state.cartItems.length) {
       CC_UTILS.showToast('Your cart is empty.', 'warning');
@@ -290,20 +290,34 @@ function initCartPage() {
       return;
     }
 
-    const paidIds = state.cartItems.map(i => i.id);
-    const payTargetId = CC_UTILS.getQueryParam('pay');
-    const primaryDownloadId = (payTargetId && paidIds.includes(payTargetId)) ? payTargetId : paidIds[0];
+    if (!window.CC_BACKEND_CONFIG?.isFirebaseConfigured() || !window.CC_BACKEND_CONFIG?.isSheetsConfigured()) {
+      CC_UTILS.showToast('Backend not configured: Configure Firebase Auth & Google Apps Script in js/backend-config.js to verify payments.', 'warning');
+      return;
+    }
 
-    state.unlockedNoteIds = Array.from(new Set([...(state.unlockedNoteIds || []), ...paidIds]));
-    state.cartItems = [];
-    CC_UTILS.saveState(state);
-    CC_UTILS.updateHeaderBadges();
-    if (utrInput) utrInput.value = '';
-    CC_UTILS.showToast('Payment verified! Starting your PDF download...', 'success');
-    render();
-    unlockedWrap?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    if (primaryDownloadId) {
-      CC_UTILS.downloadNote(primaryDownloadId);
+    const totalAmount = state.cartItems.reduce((sum, i) => sum + (Number(i.price) || 10), 0);
+    try {
+      checkoutBtn.disabled = true;
+      const res = await window.CC_SHEETS_API.recordPayment({
+        type: 'note_purchase',
+        utr,
+        amount: totalAmount,
+        items: state.cartItems.map(i => ({ id: i.id, title: i.title, price: i.price || 10 }))
+      });
+      if (!res || !res.ok) {
+        CC_UTILS.showToast((res && res.error) || 'Please sign in first to submit payment for verification.', 'warning');
+        return;
+      }
+      state.cartItems = [];
+      CC_UTILS.saveState(state);
+      CC_UTILS.updateHeaderBadges();
+      if (utrInput) utrInput.value = '';
+      CC_UTILS.showToast('Payment submitted (pending verification). Access unlocks automatically once verified by admin.', 'info');
+      render();
+    } catch (err) {
+      CC_UTILS.showToast(err.message || 'Payment submission failed.', 'warning');
+    } finally {
+      checkoutBtn.disabled = false;
     }
   });
 
@@ -338,50 +352,127 @@ function initPremiumPage() {
   `).join('');
 
   grid.querySelectorAll('[data-plan]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const s = CC_UTILS.getState();
-      s.user.isPremium = true;
-      s.user.premiumPlan = btn.dataset.plan;
-      CC_UTILS.saveState(s);
-      CC_UTILS.showToast('Demo Mode: Premium preview unlocked locally (no real charge made).', 'success');
-      initPremiumPage();
+    btn.addEventListener('click', async () => {
+      if (!window.CC_BACKEND_CONFIG?.isFirebaseConfigured() || !window.CC_BACKEND_CONFIG?.isSheetsConfigured()) {
+        CC_UTILS.showToast('Backend not configured: Configure Firebase Auth & Google Apps Script in js/backend-config.js to request Premium.', 'warning');
+        return;
+      }
+      const planId = btn.dataset.plan;
+      const planObj = CC_DATA.premiumPlans.find(p => p.id === planId);
+      try {
+        const res = await window.CC_SHEETS_API.recordSubscription({
+          planId,
+          amount: planObj ? planObj.price : 0,
+          utr: ''
+        });
+        if (!res || !res.ok) {
+          CC_UTILS.showToast((res && res.error) || 'Please sign in first to request a subscription.', 'warning');
+          return;
+        }
+        CC_UTILS.showToast('Subscription request submitted (pending verification).', 'info');
+      } catch (err) {
+        CC_UTILS.showToast(err.message || 'Could not submit subscription request.', 'warning');
+      }
     });
   });
 }
 
 function initLoginPage() {
   const form = document.getElementById('loginForm');
-  form?.addEventListener('submit', (e) => {
+  const googleBtn = document.getElementById('googleSignInBtn');
+  const sendOtpForm = document.getElementById('phoneOtpSendForm');
+  const verifyOtpForm = document.getElementById('phoneOtpVerifyForm');
+
+  form?.addEventListener('submit', async (e) => {
     e.preventDefault();
     const email = form.email.value.trim();
-    const state = CC_UTILS.getState();
-    state.user.isLoggedIn = true;
-    if (email) state.user.email = email;
-    CC_UTILS.saveState(state);
-    CC_UTILS.showToast('Demo session signed in locally!', 'success');
-    setTimeout(() => { window.location.href = '../index.html'; }, 600);
+    const password = form.password.value;
+    try {
+      await CC_FIREBASE_AUTH.signInWithEmail(email, password);
+      CC_UTILS.showToast('Signed in via Firebase Auth!', 'success');
+      setTimeout(() => { window.location.href = '../index.html'; }, 500);
+    } catch (err) {
+      CC_UTILS.showToast(err.message || 'Sign-in failed.', 'warning');
+    }
+  });
+
+  googleBtn?.addEventListener('click', async () => {
+    try {
+      await CC_FIREBASE_AUTH.signInWithGoogle();
+      CC_UTILS.showToast('Signed in with Google!', 'success');
+      setTimeout(() => { window.location.href = '../index.html'; }, 500);
+    } catch (err) {
+      CC_UTILS.showToast(err.message || 'Google sign-in failed.', 'warning');
+    }
+  });
+
+  sendOtpForm?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const phone = document.getElementById('loginPhoneInput')?.value.trim();
+    if (!phone) return;
+    try {
+      await CC_FIREBASE_AUTH.sendPhoneOtp(phone, 'ccRecaptchaContainer');
+      verifyOtpForm?.classList.remove('d-none');
+      CC_UTILS.showToast('OTP sent to ' + phone, 'success');
+    } catch (err) {
+      CC_UTILS.showToast(err.message || 'Failed to send OTP.', 'warning');
+    }
+  });
+
+  verifyOtpForm?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const code = document.getElementById('loginOtpCodeInput')?.value.trim();
+    if (!code) return;
+    try {
+      await CC_FIREBASE_AUTH.verifyPhoneOtp(code);
+      CC_UTILS.showToast('Mobile OTP verified! Signed in.', 'success');
+      setTimeout(() => { window.location.href = '../index.html'; }, 500);
+    } catch (err) {
+      CC_UTILS.showToast(err.message || 'Invalid OTP.', 'warning');
+    }
   });
 }
 
 function initRegisterPage() {
   const form = document.getElementById('registerForm');
-  form?.addEventListener('submit', (e) => {
+  const googleBtn = document.getElementById('googleSignInBtn');
+
+  form?.addEventListener('submit', async (e) => {
     e.preventDefault();
-    const state = CC_UTILS.getState();
-    state.user.isLoggedIn = true;
-    state.user.name = form.name.value.trim() || 'Student';
-    state.user.email = form.email.value.trim();
-    state.user.degree = form.degree.value;
-    CC_UTILS.saveState(state);
-    CC_UTILS.showToast('Demo account created locally! Redirecting...', 'success');
-    setTimeout(() => { window.location.href = '../index.html'; }, 700);
+    const name = form.name.value.trim() || 'Student';
+    const email = form.email.value.trim();
+    const degree = form.degree.value;
+    const password = form.password.value;
+    try {
+      await CC_FIREBASE_AUTH.registerWithEmail({ name, email, password, degree });
+      CC_UTILS.showToast('Account created & synced to Google Sheets!', 'success');
+      setTimeout(() => { window.location.href = '../index.html'; }, 700);
+    } catch (err) {
+      CC_UTILS.showToast(err.message || 'Registration failed.', 'warning');
+    }
+  });
+
+  googleBtn?.addEventListener('click', async () => {
+    try {
+      await CC_FIREBASE_AUTH.signInWithGoogle();
+      CC_UTILS.showToast('Signed in with Google!', 'success');
+      setTimeout(() => { window.location.href = '../index.html'; }, 500);
+    } catch (err) {
+      CC_UTILS.showToast(err.message || 'Google sign-in failed.', 'warning');
+    }
   });
 }
 
 function initForgotPage() {
   const form = document.getElementById('forgotForm');
-  form?.addEventListener('submit', (e) => {
+  form?.addEventListener('submit', async (e) => {
     e.preventDefault();
-    CC_UTILS.showToast('Demo Mode: Password reset instructions simulated for ' + form.email.value, 'info');
+    const email = form.email.value.trim();
+    try {
+      await CC_FIREBASE_AUTH.sendPasswordReset(email);
+      CC_UTILS.showToast('Password reset email sent to ' + email, 'success');
+    } catch (err) {
+      CC_UTILS.showToast(err.message || 'Could not send reset email.', 'warning');
+    }
   });
 }

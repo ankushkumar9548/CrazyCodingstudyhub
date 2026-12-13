@@ -135,7 +135,12 @@ window.CC_UTILS = (function () {
   }
 
   function isNoteUnlocked(note) {
-    return Boolean(note);
+    if (!note) return false;
+    if (note.access === 'Premium' && Number(note.price) > 0) {
+      const state = getState();
+      return Boolean(state.user?.isPremium || (state.unlockedNoteIds || []).includes(note.id));
+    }
+    return true;
   }
 
   function getDirectDownloadUrl(url) {
@@ -164,6 +169,14 @@ window.CC_UTILS = (function () {
       state.downloadedNoteIds.push(noteId);
       state.stats.downloads += 1;
       saveState(state);
+    }
+
+    if (window.CC_SHEETS_API && window.CC_BACKEND_CONFIG?.isSheetsConfigured()) {
+      window.CC_SHEETS_API.recordDownload({
+        noteId: note.id,
+        noteTitle: note.title,
+        accessType: note.access || 'Free'
+      }).catch(() => {});
     }
 
     if (note.driveUrl) {

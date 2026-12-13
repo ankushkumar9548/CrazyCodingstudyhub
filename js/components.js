@@ -65,6 +65,7 @@ window.CC_COMPONENTS = (function () {
                   <li><button type="button" class="dropdown-item" data-open-donate="true"><i class="bi bi-heart-fill text-danger"></i> Support / Donate (UPI)</button></li>
                   <li><a class="dropdown-item" href="${u.resolveUrl('pages/videos.html')}"><i class="bi bi-play-btn-fill text-danger"></i> Video Lectures</a></li>
                   <li><a class="dropdown-item" href="${u.resolveUrl('pages/dashboard.html')}"><i class="bi bi-speedometer2 text-primary"></i> Student Dashboard</a></li>
+                  <li><a class="dropdown-item" href="${u.resolveUrl('pages/admin.html')}"><i class="bi bi-shield-lock-fill text-danger"></i> Admin Dashboard</a></li>
                   <li><a class="dropdown-item" href="${u.resolveUrl('pages/my-courses.html')}"><i class="bi bi-collection-play-fill text-primary"></i> My Courses</a></li>
                   <li><a class="dropdown-item" href="${u.resolveUrl('pages/premium.html')}"><i class="bi bi-award-fill text-warning"></i> Premium Membership</a></li>
                 </ul>
@@ -556,9 +557,10 @@ window.CC_COMPONENTS = (function () {
 
   function renderNoteCard(note, compact = true) {
     const u = CC_UTILS;
-    const isUnlocked = true;
-    const badgeClass = 'badge-free';
-    const badgeText = 'Free';
+    const isUnlocked = u.isNoteUnlocked(note);
+    const isPaid = note.access === 'Premium' && Number(note.price) > 0;
+    const badgeClass = isPaid && !isUnlocked ? 'badge-premium' : 'badge-free';
+    const badgeText = isPaid ? (isUnlocked ? 'Unlocked' : `₹${note.price} · Paid`) : 'Free';
     const detailUrl = u.resolveUrl(`pages/note-details.html?id=${note.id}`);
 
     if (compact) {
@@ -582,14 +584,14 @@ window.CC_COMPONENTS = (function () {
     const state = u.getState();
     const isSaved = state.savedNoteIds.includes(note.id);
     return `
-      <div class="cc-card cc-card-hover p-3 h-100 d-flex flex-column justify-content-between">
-        <div>
+      <div class="cc-card cc-card-hover p-3 h-100 d-flex flex-column justify-content-between overflow-hidden">
+        <div class="min-w-0">
           <div class="d-flex align-items-start justify-content-between gap-2 mb-2">
-            <div class="d-flex align-items-center gap-2 min-width-0">
-              <div class="cc-pdf-badge">PDF</div>
-              <div class="min-width-0">
+            <div class="d-flex align-items-center gap-2 min-w-0 flex-grow-1">
+              <div class="cc-pdf-badge flex-shrink-0">PDF</div>
+              <div class="min-w-0 flex-grow-1">
                 <a href="${detailUrl}" class="fw-bold text-dark d-block text-truncate">${u.escapeHtml(note.title)}</a>
-                <div class="text-secondary" style="font-size:0.76rem;">${u.escapeHtml(note.meta)} · ${u.escapeHtml(note.university)}</div>
+                <div class="text-secondary text-truncate" style="font-size:0.76rem;">${u.escapeHtml(note.meta)} · ${u.escapeHtml(note.university)}</div>
               </div>
             </div>
             <span class="${badgeClass}">${u.escapeHtml(badgeText)}</span>
@@ -602,9 +604,9 @@ window.CC_COMPONENTS = (function () {
             <button class="btn btn-sm btn-light" onclick="CC_UTILS.toggleSaveNote('${note.id}'); this.querySelector('i').classList.toggle('bi-bookmark'); this.querySelector('i').classList.toggle('bi-bookmark-fill');" title="Save Note">
               <i class="bi ${isSaved ? 'bi-bookmark-fill text-primary' : 'bi-bookmark'}"></i>
             </button>
-            ${note.driveUrl ? `<a href="${u.escapeHtml(note.driveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-light border py-1 px-2" style="font-size:0.78rem;" title="Open in Google Drive"><i class="bi bi-box-arrow-up-right"></i></a>` : ''}
+            ${note.driveUrl && isUnlocked ? `<a href="${u.escapeHtml(note.driveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-light border py-1 px-2" style="font-size:0.78rem;" title="Open in Google Drive"><i class="bi bi-box-arrow-up-right"></i></a>` : ''}
             <a href="${u.resolveUrl('pages/pdf-viewer.html?id=' + note.id)}" class="btn btn-sm btn-cc-outline py-1 px-2" style="font-size:0.78rem;">View</a>
-            <button class="btn btn-sm btn-cc-primary py-1 px-2" style="font-size:0.78rem;" onclick="CC_UTILS.downloadNote('${note.id}')" title="Download PDF"><i class="bi bi-download"></i></button>
+            <button class="btn btn-sm ${isPaid && !isUnlocked ? 'btn-warning fw-bold text-dark' : 'btn-cc-primary'} py-1 px-2" style="font-size:0.78rem;" onclick="CC_UTILS.downloadNote('${note.id}')" title="${isPaid && !isUnlocked ? `Pay ₹${note.price} to Unlock` : 'Download PDF'}">${isPaid && !isUnlocked ? `<i class="bi bi-lock-fill me-1"></i>₹${note.price}` : '<i class="bi bi-download"></i>'}</button>
           </div>
         </div>
       </div>

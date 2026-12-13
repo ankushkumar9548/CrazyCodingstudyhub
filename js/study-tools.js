@@ -410,6 +410,16 @@
           createdAt: 'Just now'
         });
         saveToolsState(toolsState);
+        if (window.CC_SHEETS_API && window.CC_BACKEND_CONFIG?.isSheetsConfigured()) {
+          window.CC_SHEETS_API.submitNoteRequest({
+            requestType: type,
+            title,
+            subject,
+            authorName: author,
+            driveUrl: url,
+            description: note
+          }).catch(() => {});
+        }
         communityForm.reset();
         renderCommunityPosts();
         renderLeaderboard();

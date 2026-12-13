@@ -8,13 +8,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Deep Learning · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/deep-learning-unit-4-notes-dl-notes-aktu-btech-7777",
-    "summary": "Deep Learning Unit 4 Notes DL Notes AKTU Btech — curated notes resource from StuHive Academic Network."
+    "summary": "Deep Learning Unit 4 Notes DL Notes AKTU Btech — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0002",
@@ -24,13 +24,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Machine Learning · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/machine-learning-all-unit-notes-ml-notes-complete-simple-6629",
-    "summary": "Machine Learning All Unit Notes ML Notes Complete Simple — curated notes resource from StuHive Academic Network."
+    "summary": "Machine Learning All Unit Notes ML Notes Complete Simple — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0003",
@@ -40,13 +40,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Artificial Intelligence · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/ai-notes-all-unit-ai-notes-artificial-intelligence-notes-all-unit-brevi-learning-4467",
-    "summary": "AI Notes All Unit AI Notes Artificial Intelligence Notes All Unit Brevi Learning — curated notes resource from StuHive Academic Network."
+    "summary": "AI Notes All Unit AI Notes Artificial Intelligence Notes All Unit Brevi Learning — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0004",
@@ -56,13 +56,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Java Programming · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/core-advanced-java-complete-handwritten-notes-oops-collections-java-8-placement-guide",
-    "summary": "Core Advanced Java Complete Handwritten Notes OOPS Collections Java 8 Placement Guide — curated notes resource from StuHive Academic Network."
+    "summary": "Core Advanced Java Complete Handwritten Notes OOPS Collections Java 8 Placement Guide — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0005",
@@ -72,13 +72,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Python Programming · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Cheatsheet",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/python-cheat-sheet-pdf-quick-revision-interview-prep-b-tech-cse",
-    "summary": "Python Cheat Sheet PDF Quick Revision Interview Prep B Tech Cse — curated cheatsheet resource from StuHive Academic Network."
+    "summary": "Python Cheat Sheet PDF Quick Revision Interview Prep B Tech Cse — curated cheatsheet resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0006",
@@ -88,13 +88,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Java Programming · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/oops-with-java-complete-notes-pdf-all-5-units-handwritten-aktu-b-tech-2nd-year-3761",
-    "summary": "OOPS With Java Complete Notes PDF All 5 Units Handwritten AKTU B Tech 2nd Year — curated notes resource from StuHive Academic Network."
+    "summary": "OOPS With Java Complete Notes PDF All 5 Units Handwritten AKTU B Tech 2nd Year — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0007",
@@ -104,13 +104,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Networks · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/computer-network-all-unit-notes-computer-networking-cn-c-n-notes-3081",
-    "summary": "Computer Network All Unit Notes Computer Networking CN C N Notes — curated notes resource from StuHive Academic Network."
+    "summary": "Computer Network All Unit Notes Computer Networking CN C N Notes — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0008",
@@ -120,13 +120,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Data Structures · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-data-structures-unit-1-quick-revision-notes-kcs301-b-tech-2nd-year-9910",
-    "summary": "AKTU Data Structures Unit 1 Quick Revision Notes Kcs301 B Tech 2nd Year — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Data Structures Unit 1 Quick Revision Notes Kcs301 B Tech 2nd Year — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0009",
@@ -136,13 +136,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Mathematics · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-math-4-unit-3-handwritten-notes-statistical-techniques-i-bas203-b-tech-2nd-year",
-    "summary": "AKTU Math 4 Unit 3 Handwritten Notes Statistical Techniques I Bas203 B Tech 2nd Year — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Math 4 Unit 3 Handwritten Notes Statistical Techniques I Bas203 B Tech 2nd Year — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0010",
@@ -152,13 +152,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Engineering Physics · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/engineering-physics-bas101-bas201-complete-handwritten-notes-aktu-b-tech-1st-year",
-    "summary": "Engineering Physics Bas101 Bas201 Complete Handwritten Notes AKTU B Tech 1st Year — curated notes resource from StuHive Academic Network."
+    "summary": "Engineering Physics Bas101 Bas201 Complete Handwritten Notes AKTU B Tech 1st Year — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0011",
@@ -168,13 +168,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/pps-unit-1-pps-notes-unit-1-pps-simple-aktu-btech-cse-7907",
-    "summary": "Pps Unit 1 Pps Notes Unit 1 Pps Simple AKTU Btech Cse — curated notes resource from StuHive Academic Network."
+    "summary": "Pps Unit 1 Pps Notes Unit 1 Pps Simple AKTU Btech Cse — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0012",
@@ -184,13 +184,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Mathematics · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-math-4-unit-1-handwritten-notes-mathematics-iv-bas203-b-tech-2nd-year",
-    "summary": "AKTU Math 4 Unit 1 Handwritten Notes Mathematics Iv Bas203 B Tech 2nd Year — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Math 4 Unit 1 Handwritten Notes Mathematics Iv Bas203 B Tech 2nd Year — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0013",
@@ -200,13 +200,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cloud Computing · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/cloud-computing-unit-4-simple-notes-pdf-cloud-security-iam-aktu-cc-notes-unit-4",
-    "summary": "Cloud Computing Unit 4 Simple Notes PDF Cloud Security Iam AKTU Cc Notes Unit 4 — curated notes resource from StuHive Academic Network."
+    "summary": "Cloud Computing Unit 4 Simple Notes PDF Cloud Security Iam AKTU Cc Notes Unit 4 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0014",
@@ -216,13 +216,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cloud Computing · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/cloud-computing-unit-1-simple-notes-pdf-basics-architecture-aktu-b-tech-cc-notes",
-    "summary": "Cloud Computing Unit 1 Simple Notes PDF Basics Architecture AKTU B Tech Cc Notes — curated notes resource from StuHive Academic Network."
+    "summary": "Cloud Computing Unit 1 Simple Notes PDF Basics Architecture AKTU B Tech Cc Notes — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0015",
@@ -232,13 +232,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Java Programming · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/oops-with-java-complete-notes-pdf-all-5-units-handwritten-aktu-b-tech-2nd-year",
-    "summary": "OOPS With Java Complete Notes PDF All 5 Units Handwritten AKTU B Tech 2nd Year — curated notes resource from StuHive Academic Network."
+    "summary": "OOPS With Java Complete Notes PDF All 5 Units Handwritten AKTU B Tech 2nd Year — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0016",
@@ -248,13 +248,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Data Structures · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dsa-unit-2-handwritten-notes-stacks-queues-recursion-b-tech-cse-free-pdf",
-    "summary": "AKTU DSA Unit 2 Handwritten Notes Stacks Queues Recursion B Tech Cse Free PDF — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU DSA Unit 2 Handwritten Notes Stacks Queues Recursion B Tech Cse Free PDF — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0017",
@@ -264,13 +264,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-daa-all-unit-notes-daa-complete-notes-pdf-all-5-units-handwritten-aktu-b-tech-3rd-year",
-    "summary": "AKTU DAA All Unit Notes DAA Complete Notes PDF All 5 Units Handwritten AKTU B Tech 3rd Year — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU DAA All Unit Notes DAA Complete Notes PDF All 5 Units Handwritten AKTU B Tech 3rd Year — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0018",
@@ -280,13 +280,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-b-tech-1st-year-official-syllabus-all-branches-2026-updated-pdf-8818986",
-    "summary": "AKTU B Tech 1st Year Official Syllabus All Branches 2026 Updated PDF 8818986 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU B Tech 1st Year Official Syllabus All Branches 2026 Updated PDF 8818986 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0019",
@@ -296,13 +296,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-b-tech-3rd-year-syllabus-2024-25-cs-cse-computer-engineering-nep-2020-3758",
-    "summary": "AKTU B Tech 3rd Year Syllabus 2024 25 Cs Cse Computer Engineering Nep 2020 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU B Tech 3rd Year Syllabus 2024 25 Cs Cse Computer Engineering Nep 2020 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0020",
@@ -312,13 +312,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Data Structures · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-b-tech-dsa-unit-2-notes-stack-queue-recursion-quick-revision-3188",
-    "summary": "AKTU B Tech DSA Unit 2 Notes Stack Queue Recursion Quick Revision — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU B Tech DSA Unit 2 Notes Stack Queue Recursion Quick Revision — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0021",
@@ -328,13 +328,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/food-science-unit-4-8104",
-    "summary": "Food Science Unit 4 — curated notes resource from StuHive Academic Network."
+    "summary": "Food Science Unit 4 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0022",
@@ -344,13 +344,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Artificial Intelligence · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/ai-unit-2-notes-ai-notes-unit-2-btech-cse-aktu-e-i-o-v-artificial-intelligence-notes-unit-2-by-engineering-in-one-video-a-i-7285",
-    "summary": "AI Unit 2 Notes AI Notes Unit 2 Btech Cse AKTU E I O V Artificial Intelligence Notes Unit 2 By Engineering In One Video A I — curated notes resource from StuHive Academic Network."
+    "summary": "AI Unit 2 Notes AI Notes Unit 2 Btech Cse AKTU E I O V Artificial Intelligence Notes Unit 2 By Engineering In One Video A I — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0023",
@@ -360,13 +360,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cyber Security · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-cyber-security-unit-5-handwritten-notes-cyber-laws-it-act-knc501-b-tech",
-    "summary": "AKTU Cyber Security Unit 5 Handwritten Notes Cyber Laws It Act Knc501 B Tech — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Cyber Security Unit 5 Handwritten Notes Cyber Laws It Act Knc501 B Tech — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0024",
@@ -376,13 +376,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/pps-unit-3-pps-unit-3-notes-pps-simple-notes-aktu-btech-cse-9507",
-    "summary": "Pps Unit 3 Pps Unit 3 Notes Pps Simple Notes AKTU Btech Cse — curated notes resource from StuHive Academic Network."
+    "summary": "Pps Unit 3 Pps Unit 3 Notes Pps Simple Notes AKTU Btech Cse — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0025",
@@ -392,13 +392,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Software Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/software-engineering-unit-1-notes-pdf-sdlc-agile-models-aktu-b-tech-3rd-year",
-    "summary": "Software Engineering Unit 1 Notes PDF Sdlc Agile Models AKTU B Tech 3rd Year — curated notes resource from StuHive Academic Network."
+    "summary": "Software Engineering Unit 1 Notes PDF Sdlc Agile Models AKTU B Tech 3rd Year — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0026",
@@ -408,13 +408,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/detailed-simplified-entrepreneurship-development-notes-aktu-b-tech-8th-sem-aktu-entrepreneurship-development-notes-all-5-units-b-tech-4th-year-8th-sem",
-    "summary": "Detailed Simplified Entrepreneurship Development Notes AKTU B Tech 8th Sem AKTU Entrepreneurship Development Notes All 5 Units B Tech 4th Year 8th Sem — curated notes resource from StuHive Academic Network."
+    "summary": "Detailed Simplified Entrepreneurship Development Notes AKTU B Tech 8th Sem AKTU Entrepreneurship Development Notes All 5 Units B Tech 4th Year 8th Sem — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0027",
@@ -424,13 +424,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-b-tech-cse-4th-year-7th-sem-detailed-syllabus-pdf-2024-2025-b-tech-syllabus-4th-year-6322118",
-    "summary": "AKTU B Tech Cse 4th Year 7th Sem Detailed Syllabus PDF 2024 2025 B Tech Syllabus 4th Year 6322118 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU B Tech Cse 4th Year 7th Sem Detailed Syllabus PDF 2024 2025 B Tech Syllabus 4th Year 6322118 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0028",
@@ -440,13 +440,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Data Structures · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/advanced-dsa-complete-notes-0-to-faang-level-top-interview-questions",
-    "summary": "Advanced DSA Complete Notes 0 To Faang Level Top Interview Questions — curated notes resource from StuHive Academic Network."
+    "summary": "Advanced DSA Complete Notes 0 To Faang Level Top Interview Questions — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0029",
@@ -456,13 +456,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-pps-unit-5-notes-pdf-structures-unions-file-handling-b-tech-1st-year-8279359",
-    "summary": "AKTU Pps Unit 5 Notes PDF Structures Unions File Handling B Tech 1st Year 8279359 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Pps Unit 5 Notes PDF Structures Unions File Handling B Tech 1st Year 8279359 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0030",
@@ -472,13 +472,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Software Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/software-engineering-unit-5-notes-pdf-maintenance-case-tools-aktu-b-tech",
-    "summary": "Software Engineering Unit 5 Notes PDF Maintenance Case Tools AKTU B Tech — curated notes resource from StuHive Academic Network."
+    "summary": "Software Engineering Unit 5 Notes PDF Maintenance Case Tools AKTU B Tech — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0031",
@@ -488,13 +488,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/spm-unit-1-notes-pdf-software-project-management-aktu-b-tech-6th-sem",
-    "summary": "Spm Unit 1 Notes PDF Software Project Management AKTU B Tech 6th Sem — curated notes resource from StuHive Academic Network."
+    "summary": "Spm Unit 1 Notes PDF Software Project Management AKTU B Tech 6th Sem — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0032",
@@ -504,13 +504,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Web Technologies · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-b-tech-cse-web-technology-notes-3rd-year-all-units-web-tech-notes",
-    "summary": "AKTU B Tech Cse Web Technology Notes 3rd Year All Units Web Tech Notes — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU B Tech Cse Web Technology Notes 3rd Year All Units Web Tech Notes — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0033",
@@ -520,13 +520,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Web Technologies · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/html-introduction-html-notes-html-basics-html-notes-aktu-btech-cse-3297",
-    "summary": "Html Introduction Html Notes Html Basics Html Notes AKTU Btech Cse — curated notes resource from StuHive Academic Network."
+    "summary": "Html Introduction Html Notes Html Basics Html Notes AKTU Btech Cse — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0034",
@@ -536,13 +536,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/digital-social-media-marketing-dsmm-complete-notes-aktu-8th-sem",
-    "summary": "Digital Social Media Marketing Dsmm Complete Notes AKTU 8th Sem — curated notes resource from StuHive Academic Network."
+    "summary": "Digital Social Media Marketing Dsmm Complete Notes AKTU 8th Sem — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0035",
@@ -552,13 +552,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cloud Computing · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/cloud-computing-unit-3-simple-notes-pdf-architecture-aws-aktu-b-tech-cc-notes-unit-3",
-    "summary": "Cloud Computing Unit 3 Simple Notes PDF Architecture Aws AKTU B Tech Cc Notes Unit 3 — curated notes resource from StuHive Academic Network."
+    "summary": "Cloud Computing Unit 3 Simple Notes PDF Architecture Aws AKTU B Tech Cc Notes Unit 3 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0036",
@@ -568,13 +568,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/css-selector-css-notes-css-basics-notes-css-selectors-notes-2789",
-    "summary": "Css Selector Css Notes Css Basics Notes Css Selectors Notes — curated notes resource from StuHive Academic Network."
+    "summary": "Css Selector Css Notes Css Basics Notes Css Selectors Notes — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0037",
@@ -584,13 +584,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Operating Systems · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-os-complete-handwritten-notes-unit-1-to-5-operating-system-b-tech-cse-free-pdf",
-    "summary": "AKTU OS Complete Handwritten Notes Unit 1 To 5 Operating System B Tech Cse Free PDF — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU OS Complete Handwritten Notes Unit 1 To 5 Operating System B Tech Cse Free PDF — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0038",
@@ -600,13 +600,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Engineering Physics · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Important Questions",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/engineering-physics-bas101-bas201-important-questions-aktu-b-tech-1st-year-unit-wise",
-    "summary": "Engineering Physics Bas101 Bas201 Important Questions AKTU B Tech 1st Year Unit Wise — curated important questions resource from StuHive Academic Network."
+    "summary": "Engineering Physics Bas101 Bas201 Important Questions AKTU B Tech 1st Year Unit Wise — curated important questions resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0039",
@@ -616,13 +616,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Organization & Architecture · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-coa-unit-4-handwritten-notes-memory-organization-cache-virtual-memory-b-tech-free-pdf",
-    "summary": "AKTU COA Unit 4 Handwritten Notes Memory Organization Cache Virtual Memory B Tech Free PDF — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU COA Unit 4 Handwritten Notes Memory Organization Cache Virtual Memory B Tech Free PDF — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0040",
@@ -632,13 +632,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/constitution-of-india-notes-coi-all-unit-notes-aktu-btech-8546",
-    "summary": "Constitution Of India Notes Coi All Unit Notes AKTU Btech — curated notes resource from StuHive Academic Network."
+    "summary": "Constitution Of India Notes Coi All Unit Notes AKTU Btech — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0041",
@@ -648,13 +648,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/energy-science-unit-2-energy-science-notes-4183",
-    "summary": "Energy Science Unit 2 Energy Science Notes — curated notes resource from StuHive Academic Network."
+    "summary": "Energy Science Unit 2 Energy Science Notes — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0042",
@@ -664,13 +664,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Web Technologies · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/html-form-html-basics-html-simple-forms-html-simple-notes-7323",
-    "summary": "Html Form Html Basics Html Simple Forms Html Simple Notes — curated notes resource from StuHive Academic Network."
+    "summary": "Html Form Html Basics Html Simple Forms Html Simple Notes — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0043",
@@ -680,13 +680,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Software Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/software-engineering-complete-notes-unit-1-5-pdf-sanchit-sir-knowledge-gate-aktu-b-tech",
-    "summary": "Software Engineering Complete Notes Unit 1 5 PDF Sanchit Sir Knowledge Gate AKTU B Tech — curated notes resource from StuHive Academic Network."
+    "summary": "Software Engineering Complete Notes Unit 1 5 PDF Sanchit Sir Knowledge Gate AKTU B Tech — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0044",
@@ -696,13 +696,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/entrepreneurship-development-ed-complete-notes-pdf-aktu-b-tech-8th-sem",
-    "summary": "Entrepreneurship Development Ed Complete Notes PDF AKTU B Tech 8th Sem — curated notes resource from StuHive Academic Network."
+    "summary": "Entrepreneurship Development Ed Complete Notes PDF AKTU B Tech 8th Sem — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0045",
@@ -712,13 +712,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Data Structures · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dsa-unit-5-handwritten-notes-graphs-prim-s-kruskal-dijkstra-b-tech-cse-free-pdf",
-    "summary": "AKTU DSA Unit 5 Handwritten Notes Graphs Prim S Kruskal Dijkstra B Tech Cse Free PDF — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU DSA Unit 5 Handwritten Notes Graphs Prim S Kruskal Dijkstra B Tech Cse Free PDF — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0046",
@@ -728,13 +728,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Mathematics · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/mathematics-4-aktu-notes-pde-unit-1-b-tech-cse-math-4-notes-unit-1-unit-1-notes-math-4-mathematics-4-3487",
-    "summary": "Mathematics 4 AKTU Notes Pde Unit 1 B Tech Cse Math 4 Notes Unit 1 Unit 1 Notes Math 4 Mathematics 4 — curated notes resource from StuHive Academic Network."
+    "summary": "Mathematics 4 AKTU Notes Pde Unit 1 B Tech Cse Math 4 Notes Unit 1 Unit 1 Notes Math 4 Mathematics 4 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0047",
@@ -744,13 +744,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cyber Security · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Important Questions",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-cyber-security-unit-3-important-questions-bcc301-bcc401-b-tech-2nd-year",
-    "summary": "AKTU Cyber Security Unit 3 Important Questions Bcc301 Bcc401 B Tech 2nd Year — curated important questions resource from StuHive Academic Network."
+    "summary": "AKTU Cyber Security Unit 3 Important Questions Bcc301 Bcc401 B Tech 2nd Year — curated important questions resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0048",
@@ -760,13 +760,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/spm-unit-5-notes-pdf-managing-people-software-quality-aktu-b-tech",
-    "summary": "Spm Unit 5 Notes PDF Managing People Software Quality AKTU B Tech — curated notes resource from StuHive Academic Network."
+    "summary": "Spm Unit 5 Notes PDF Managing People Software Quality AKTU B Tech — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0049",
@@ -776,13 +776,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Data Structures · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dsa-unit-1-handwritten-notes-arrays-linked-lists-complexity-b-tech-cse-free-pdf",
-    "summary": "AKTU DSA Unit 1 Handwritten Notes Arrays Linked Lists Complexity B Tech Cse Free PDF — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU DSA Unit 1 Handwritten Notes Arrays Linked Lists Complexity B Tech Cse Free PDF — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0050",
@@ -792,13 +792,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Operating Systems · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-operating-system-os-complete-notes-unit-1-to-5-b-tech-cse-free-pdf",
-    "summary": "AKTU Operating System OS Complete Notes Unit 1 To 5 B Tech Cse Free PDF — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Operating System OS Complete Notes Unit 1 To 5 B Tech Cse Free PDF — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0051",
@@ -808,13 +808,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Deep Learning · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/deep-learning-unit-2-notes-deep-learning-simple-aktu-btech-notes-5563",
-    "summary": "Deep Learning Unit 2 Notes Deep Learning Simple AKTU Btech Notes — curated notes resource from StuHive Academic Network."
+    "summary": "Deep Learning Unit 2 Notes Deep Learning Simple AKTU Btech Notes — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0052",
@@ -824,13 +824,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Software Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/software-engineering-unit-2-notes-pdf-requirement-engineering-srs-aktu-b-tech-3rd-year-se",
-    "summary": "Software Engineering Unit 2 Notes PDF Requirement Engineering Srs AKTU B Tech 3rd Year Se — curated notes resource from StuHive Academic Network."
+    "summary": "Software Engineering Unit 2 Notes PDF Requirement Engineering Srs AKTU B Tech 3rd Year Se — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0053",
@@ -840,13 +840,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Python Programming · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/python-programming-complete-notes-pdf-all-5-units-handwritten-aktu-b-tech-2nd-year",
-    "summary": "Python Programming Complete Notes PDF All 5 Units Handwritten AKTU B Tech 2nd Year — curated notes resource from StuHive Academic Network."
+    "summary": "Python Programming Complete Notes PDF All 5 Units Handwritten AKTU B Tech 2nd Year — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0054",
@@ -856,13 +856,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/tafl-unit-3-grammar-tafl-notes-unit-3-simple-5379",
-    "summary": "TAFL Unit 3 Grammar TAFL Notes Unit 3 Simple — curated notes resource from StuHive Academic Network."
+    "summary": "TAFL Unit 3 Grammar TAFL Notes Unit 3 Simple — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0055",
@@ -872,13 +872,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Database Management Systems · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/database-management-systems-dbms-unit-1-2-notes-aktu-b-tech-cse-3rd-year-dbms-unit-1-simple-notes-easy-by-aditya-choudhary-8371",
-    "summary": "Database Management Systems DBMS Unit 1 2 Notes AKTU B Tech Cse 3rd Year DBMS Unit 1 Simple Notes Easy By Aditya Choudhary — curated notes resource from StuHive Academic Network."
+    "summary": "Database Management Systems DBMS Unit 1 2 Notes AKTU B Tech Cse 3rd Year DBMS Unit 1 Simple Notes Easy By Aditya Choudhary — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0056",
@@ -888,13 +888,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/aws-vpc-setup-7047",
-    "summary": "Aws Vpc Setup — curated notes resource from StuHive Academic Network."
+    "summary": "Aws Vpc Setup — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0057",
@@ -904,13 +904,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Deep Learning · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/deep-learning-unit-5-notes-deep-learning-simple-6888",
-    "summary": "Deep Learning Unit 5 Notes Deep Learning Simple — curated notes resource from StuHive Academic Network."
+    "summary": "Deep Learning Unit 5 Notes Deep Learning Simple — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0058",
@@ -920,13 +920,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Java Programming · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-oops-with-java-complete-handwritten-notes-unit-1-to-5-b-tech-cse-free-pdf",
-    "summary": "AKTU OOPS With Java Complete Handwritten Notes Unit 1 To 5 B Tech Cse Free PDF — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU OOPS With Java Complete Handwritten Notes Unit 1 To 5 B Tech Cse Free PDF — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0059",
@@ -936,13 +936,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Database Management Systems · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dbms-unit-5-complete-notes-concurrency-control-locking-recovery-b-tech-pdf-8012885",
-    "summary": "AKTU DBMS Unit 5 Complete Notes Concurrency Control Locking Recovery B Tech PDF 8012885 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU DBMS Unit 5 Complete Notes Concurrency Control Locking Recovery B Tech PDF 8012885 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0060",
@@ -952,13 +952,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Data Structures · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dsa-unit-2-notes-searching-sorting-hashing-b-tech-2nd-year-7794",
-    "summary": "AKTU DSA Unit 2 Notes Searching Sorting Hashing B Tech 2nd Year — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU DSA Unit 2 Notes Searching Sorting Hashing B Tech 2nd Year — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0061",
@@ -968,13 +968,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Software Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/software-engineering-unit-1-notes-pdf-aktu-b-tech-3rd-year",
-    "summary": "Software Engineering Unit 1 Notes PDF AKTU B Tech 3rd Year — curated notes resource from StuHive Academic Network."
+    "summary": "Software Engineering Unit 1 Notes PDF AKTU B Tech 3rd Year — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0062",
@@ -984,13 +984,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cloud Computing · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/cloud-computing-unit-1-cloud-computing-unit-by-brevi-learning-8139",
-    "summary": "Cloud Computing Unit 1 Cloud Computing Unit By Brevi Learning — curated notes resource from StuHive Academic Network."
+    "summary": "Cloud Computing Unit 1 Cloud Computing Unit By Brevi Learning — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0063",
@@ -1000,13 +1000,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Web Technologies · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/introduction-to-websockets-for-real-time-web-apps-full-stack-development-notes-pdf",
-    "summary": "Introduction To Websockets For Real Time Web Apps Full Stack Development Notes PDF — curated notes resource from StuHive Academic Network."
+    "summary": "Introduction To Websockets For Real Time Web Apps Full Stack Development Notes PDF — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0064",
@@ -1016,13 +1016,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Automata / TAFL · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-tafl-complete-handwritten-notes-unit-1-to-5-automata-theory-toc-free-pdf",
-    "summary": "AKTU TAFL Complete Handwritten Notes Unit 1 To 5 Automata Theory Toc Free PDF — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU TAFL Complete Handwritten Notes Unit 1 To 5 Automata Theory Toc Free PDF — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0065",
@@ -1032,13 +1032,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/energy-science-unit-1-3558",
-    "summary": "Energy Science Unit 1 — curated notes resource from StuHive Academic Network."
+    "summary": "Energy Science Unit 1 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0066",
@@ -1048,13 +1048,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Data Structures · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dsa-unit-4-handwritten-notes-trees-bst-avl-huffman-b-tech-cse-free-pdf",
-    "summary": "AKTU DSA Unit 4 Handwritten Notes Trees Bst Avl Huffman B Tech Cse Free PDF — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU DSA Unit 4 Handwritten Notes Trees Bst Avl Huffman B Tech Cse Free PDF — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0067",
@@ -1064,13 +1064,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Organization & Architecture · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-coa-unit-3-handwritten-notes-control-unit-pipelining-microprogramming-b-tech-free-pdf",
-    "summary": "AKTU COA Unit 3 Handwritten Notes Control Unit Pipelining Microprogramming B Tech Free PDF — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU COA Unit 3 Handwritten Notes Control Unit Pipelining Microprogramming B Tech Free PDF — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0068",
@@ -1080,13 +1080,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Data Structures · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Cheatsheet",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/data-structure-and-algorithms-dsa-simple-notes-dsa-quick-revision-cheat-sheet-notes-6045",
-    "summary": "Data Structure And Algorithms DSA Simple Notes DSA Quick Revision Cheat Sheet Notes — curated cheatsheet resource from StuHive Academic Network."
+    "summary": "Data Structure And Algorithms DSA Simple Notes DSA Quick Revision Cheat Sheet Notes — curated cheatsheet resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0069",
@@ -1096,13 +1096,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/tafl-unit-5-turing-macchine-tafl-notes-unit-5-6344",
-    "summary": "TAFL Unit 5 Turing Macchine TAFL Notes Unit 5 — curated notes resource from StuHive Academic Network."
+    "summary": "TAFL Unit 5 Turing Macchine TAFL Notes Unit 5 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0070",
@@ -1112,13 +1112,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/tafl-unit-2-tafl-unit-2-notes-simple-btech-cse-4057",
-    "summary": "TAFL Unit 2 TAFL Unit 2 Notes Simple Btech Cse — curated notes resource from StuHive Academic Network."
+    "summary": "TAFL Unit 2 TAFL Unit 2 Notes Simple Btech Cse — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0071",
@@ -1128,13 +1128,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Data Structures · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/dsa-50-problem-with-solution-dsa-problems-with-solutions-placement-prep-3555",
-    "summary": "DSA 50 Problem With Solution DSA Problems With Solutions Placement Prep — curated notes resource from StuHive Academic Network."
+    "summary": "DSA 50 Problem With Solution DSA Problems With Solutions Placement Prep — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0072",
@@ -1144,13 +1144,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/pps-unit-4-pps-unit-4-notes-unit-4-pps-simple-notes-1140",
-    "summary": "Pps Unit 4 Pps Unit 4 Notes Unit 4 Pps Simple Notes — curated notes resource from StuHive Academic Network."
+    "summary": "Pps Unit 4 Pps Unit 4 Notes Unit 4 Pps Simple Notes — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0073",
@@ -1160,13 +1160,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/pps-unit-2-pps-unit-2-notes-unit-2-pps-simple-aktu-btech-cse-6613",
-    "summary": "Pps Unit 2 Pps Unit 2 Notes Unit 2 Pps Simple AKTU Btech Cse — curated notes resource from StuHive Academic Network."
+    "summary": "Pps Unit 2 Pps Unit 2 Notes Unit 2 Pps Simple AKTU Btech Cse — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0074",
@@ -1176,13 +1176,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Organization & Architecture · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-coa-unit-5-handwritten-notes-i-o-organization-dma-interrupts-b-tech-free-pdf",
-    "summary": "AKTU COA Unit 5 Handwritten Notes I O Organization Dma Interrupts B Tech Free PDF — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU COA Unit 5 Handwritten Notes I O Organization Dma Interrupts B Tech Free PDF — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0075",
@@ -1192,13 +1192,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Engineering Physics · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Important Questions",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-b-tech-1st-year-physics-important-questions-pdf-bas101-bas201",
-    "summary": "AKTU B Tech 1st Year Physics Important Questions PDF Bas101 Bas201 — curated important questions resource from StuHive Academic Network."
+    "summary": "AKTU B Tech 1st Year Physics Important Questions PDF Bas101 Bas201 — curated important questions resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0076",
@@ -1208,13 +1208,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cloud Computing · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/cloud-computing-unit-2-simple-notes-pdf-virtualization-soa-aktu-cc-unit-2",
-    "summary": "Cloud Computing Unit 2 Simple Notes PDF Virtualization Soa AKTU Cc Unit 2 — curated notes resource from StuHive Academic Network."
+    "summary": "Cloud Computing Unit 2 Simple Notes PDF Virtualization Soa AKTU Cc Unit 2 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0077",
@@ -1224,13 +1224,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Web Technologies · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/html-css-assignment-2167",
-    "summary": "Html Css Assignment — curated notes resource from StuHive Academic Network."
+    "summary": "Html Css Assignment — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0078",
@@ -1240,13 +1240,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/renewable-energy-resources-rer-unit-3-notes-aktu-b-tech-cse-4th-year-8521",
-    "summary": "Renewable Energy Resources Rer Unit 3 Notes AKTU B Tech Cse 4th Year — curated notes resource from StuHive Academic Network."
+    "summary": "Renewable Energy Resources Rer Unit 3 Notes AKTU B Tech Cse 4th Year — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0079",
@@ -1256,13 +1256,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Software Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/software-engineering-unit-2-notes-pdf-srs-requirement-engineering-aktu-b-tech",
-    "summary": "Software Engineering Unit 2 Notes PDF Srs Requirement Engineering AKTU B Tech — curated notes resource from StuHive Academic Network."
+    "summary": "Software Engineering Unit 2 Notes PDF Srs Requirement Engineering AKTU B Tech — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0080",
@@ -1272,13 +1272,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Database Management Systems · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/complete-dbms-handwritten-notes-very-clear-easy-explanation-placement-ready",
-    "summary": "Complete DBMS Handwritten Notes Very Clear Easy Explanation Placement Ready — curated notes resource from StuHive Academic Network."
+    "summary": "Complete DBMS Handwritten Notes Very Clear Easy Explanation Placement Ready — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0081",
@@ -1288,13 +1288,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Deep Learning · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/deep-learning-unit-notes-deep-learning-simple-deep-learning-notes-simple-quick-revision-9557",
-    "summary": "Deep Learning Unit Notes Deep Learning Simple Deep Learning Notes Simple Quick Revision — curated notes resource from StuHive Academic Network."
+    "summary": "Deep Learning Unit Notes Deep Learning Simple Deep Learning Notes Simple Quick Revision — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0082",
@@ -1304,13 +1304,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/spm-unit-3-notes-pdf-activity-planning-cpm-pert-aktu-b-tech",
-    "summary": "Spm Unit 3 Notes PDF Activity Planning Cpm Pert AKTU B Tech — curated notes resource from StuHive Academic Network."
+    "summary": "Spm Unit 3 Notes PDF Activity Planning Cpm Pert AKTU B Tech — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0083",
@@ -1320,13 +1320,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cloud Computing · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/cloud-computing-unit-5-simple-notes-pdf-hadoop-mapreduce-aktu-b-tech-cc-notes-unit-5",
-    "summary": "Cloud Computing Unit 5 Simple Notes PDF Hadoop Mapreduce AKTU B Tech Cc Notes Unit 5 — curated notes resource from StuHive Academic Network."
+    "summary": "Cloud Computing Unit 5 Simple Notes PDF Hadoop Mapreduce AKTU B Tech Cc Notes Unit 5 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0084",
@@ -1336,13 +1336,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Python Programming · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-python-programming-python-complete-handwritten-notes-unit-1-to-5-b-tech-free-pdf",
-    "summary": "AKTU Python Programming Python Complete Handwritten Notes Unit 1 To 5 B Tech Free PDF — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Python Programming Python Complete Handwritten Notes Unit 1 To 5 B Tech Free PDF — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0085",
@@ -1352,13 +1352,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Data Structures · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/data-structure-and-algorithms-dsa-unit-2-notes-dsa-unit-2-notes-aktu-btech-aktu-btech-cse-2823",
-    "summary": "Data Structure And Algorithms DSA Unit 2 Notes DSA Unit 2 Notes AKTU Btech AKTU Btech Cse — curated notes resource from StuHive Academic Network."
+    "summary": "Data Structure And Algorithms DSA Unit 2 Notes DSA Unit 2 Notes AKTU Btech AKTU Btech Cse — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0086",
@@ -1368,13 +1368,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/daa-complete-notes-pdf-all-units-university-academy-aktu-b-tech",
-    "summary": "DAA Complete Notes PDF All Units University Academy AKTU B Tech — curated notes resource from StuHive Academic Network."
+    "summary": "DAA Complete Notes PDF All Units University Academy AKTU B Tech — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0087",
@@ -1384,13 +1384,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/renewable-energy-resources-rer-unit-2-notes-aktu-b-tech-cse-4th-year-8100",
-    "summary": "Renewable Energy Resources Rer Unit 2 Notes AKTU B Tech Cse 4th Year — curated notes resource from StuHive Academic Network."
+    "summary": "Renewable Energy Resources Rer Unit 2 Notes AKTU B Tech Cse 4th Year — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0088",
@@ -1400,13 +1400,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Software Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/software-engineering-unit-3-notes-pdf-software-design-architecture-aktu-b-tech",
-    "summary": "Software Engineering Unit 3 Notes PDF Software Design Architecture AKTU B Tech — curated notes resource from StuHive Academic Network."
+    "summary": "Software Engineering Unit 3 Notes PDF Software Design Architecture AKTU B Tech — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0089",
@@ -1416,13 +1416,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Python Programming · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-python-programming-complete-handwritten-notes-unit-1-to-5-b-tech-free-pdf-python-all-unit-notes-aktu-btech",
-    "summary": "AKTU Python Programming Complete Handwritten Notes Unit 1 To 5 B Tech Free PDF Python All Unit Notes AKTU Btech — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Python Programming Complete Handwritten Notes Unit 1 To 5 B Tech Free PDF Python All Unit Notes AKTU Btech — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0090",
@@ -1432,13 +1432,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Java Programming · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/oops-with-java-all-unit-oops-notes-java-notes-all-unit-aktu-btech-cse-8305",
-    "summary": "OOPS With Java All Unit OOPS Notes Java Notes All Unit AKTU Btech Cse — curated notes resource from StuHive Academic Network."
+    "summary": "OOPS With Java All Unit OOPS Notes Java Notes All Unit AKTU Btech Cse — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0091",
@@ -1448,13 +1448,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/daa-algorithms-complete-handwritten-notes-pdf-all-5-units-aktu-b-tech-3rd-year",
-    "summary": "DAA Algorithms Complete Handwritten Notes PDF All 5 Units AKTU B Tech 3rd Year — curated notes resource from StuHive Academic Network."
+    "summary": "DAA Algorithms Complete Handwritten Notes PDF All 5 Units AKTU B Tech 3rd Year — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0092",
@@ -1464,13 +1464,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/unit-2-notes-pdf-estimation-risk-management-aktu-b-tech",
-    "summary": "Unit 2 Notes PDF Estimation Risk Management AKTU B Tech — curated notes resource from StuHive Academic Network."
+    "summary": "Unit 2 Notes PDF Estimation Risk Management AKTU B Tech — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0093",
@@ -1480,13 +1480,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Database Management Systems · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/dbms-unit-2-relational-algebra-sql-premium-digital-notes-aktu-b-tech-3rd-year",
-    "summary": "DBMS Unit 2 Relational Algebra SQL Premium Digital Notes AKTU B Tech 3rd Year — curated notes resource from StuHive Academic Network."
+    "summary": "DBMS Unit 2 Relational Algebra SQL Premium Digital Notes AKTU B Tech 3rd Year — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0094",
@@ -1496,13 +1496,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/c-c-complete-handwritten-notes-with-oops-stl-placement-master-guide-free-pdf",
-    "summary": "C C Complete Handwritten Notes With OOPS Stl Placement Master Guide Free PDF — curated notes resource from StuHive Academic Network."
+    "summary": "C C Complete Handwritten Notes With OOPS Stl Placement Master Guide Free PDF — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0095",
@@ -1512,13 +1512,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cloud Computing · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/cloud-computing-complete-notes-pdf-all-5-units-diagrams-aktu-b-tech-cc-notes-all-unit-best-notes",
-    "summary": "Cloud Computing Complete Notes PDF All 5 Units Diagrams AKTU B Tech Cc Notes All Unit Best Notes — curated notes resource from StuHive Academic Network."
+    "summary": "Cloud Computing Complete Notes PDF All 5 Units Diagrams AKTU B Tech Cc Notes All Unit Best Notes — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0096",
@@ -1528,13 +1528,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Database Management Systems · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dbms-unit-1-notes-introduction-er-modeling-b-tech-cse-engineering-express-6840",
-    "summary": "AKTU DBMS Unit 1 Notes Introduction Er Modeling B Tech Cse Engineering Express — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU DBMS Unit 1 Notes Introduction Er Modeling B Tech Cse Engineering Express — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0097",
@@ -1544,13 +1544,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Organization & Architecture · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-coa-unit-1-handwritten-notes-architecture-addressing-modes-b-tech-free-pdf",
-    "summary": "AKTU COA Unit 1 Handwritten Notes Architecture Addressing Modes B Tech Free PDF — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU COA Unit 1 Handwritten Notes Architecture Addressing Modes B Tech Free PDF — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0098",
@@ -1560,13 +1560,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "PYQ",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/tafl-tafl-important-question-for-semester-exam-previous-year-question-paper-pyq-7277",
-    "summary": "TAFL TAFL Important Question For Semester Exam Previous Year Question Paper PYQ — curated pyq resource from StuHive Academic Network."
+    "summary": "TAFL TAFL Important Question For Semester Exam Previous Year Question Paper PYQ — curated pyq resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0099",
@@ -1576,13 +1576,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cloud Computing · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/cloud-computing-notes-all-units-by-krazy-kaksha-cc-notes-cloud-computing-b-tech-aktu-notes-all-units",
-    "summary": "Cloud Computing Notes All Units By Krazy Kaksha Cc Notes Cloud Computing B Tech AKTU Notes All Units — curated notes resource from StuHive Academic Network."
+    "summary": "Cloud Computing Notes All Units By Krazy Kaksha Cc Notes Cloud Computing B Tech AKTU Notes All Units — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0100",
@@ -1592,13 +1592,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Software Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/software-engineering-unit-3-notes-pdf-software-design-aktu-b-tech-3rd-year-se",
-    "summary": "Software Engineering Unit 3 Notes PDF Software Design AKTU B Tech 3rd Year Se — curated notes resource from StuHive Academic Network."
+    "summary": "Software Engineering Unit 3 Notes PDF Software Design AKTU B Tech 3rd Year Se — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0101",
@@ -1608,13 +1608,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-b-tech-cse-2nd-year-syllabus-latest-3rd-4th-semester-free-pdf-1632475",
-    "summary": "AKTU B Tech Cse 2nd Year Syllabus Latest 3rd 4th Semester Free PDF 1632475 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU B Tech Cse 2nd Year Syllabus Latest 3rd 4th Semester Free PDF 1632475 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0102",
@@ -1624,13 +1624,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Software Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/software-engineering-unit-4-notes-pdf-software-testing-strategies-aktu-b-tech",
-    "summary": "Software Engineering Unit 4 Notes PDF Software Testing Strategies AKTU B Tech — curated notes resource from StuHive Academic Network."
+    "summary": "Software Engineering Unit 4 Notes PDF Software Testing Strategies AKTU B Tech — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0103",
@@ -1640,13 +1640,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Data Structures · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dsa-unit-3-handwritten-notes-sorting-searching-hashing-b-tech-cse-free-pdf",
-    "summary": "AKTU DSA Unit 3 Handwritten Notes Sorting Searching Hashing B Tech Cse Free PDF — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU DSA Unit 3 Handwritten Notes Sorting Searching Hashing B Tech Cse Free PDF — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0104",
@@ -1656,13 +1656,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Artificial Intelligence · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/artificial-intelligence-ai-unit-1-3905",
-    "summary": "Artificial Intelligence AI Unit 1 — curated notes resource from StuHive Academic Network."
+    "summary": "Artificial Intelligence AI Unit 1 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0105",
@@ -1672,13 +1672,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Database Management Systems · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dbms-unit-2-notes-relational-data-model-sql-b-tech-cse-7599",
-    "summary": "AKTU DBMS Unit 2 Notes Relational Data Model SQL B Tech Cse — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU DBMS Unit 2 Notes Relational Data Model SQL B Tech Cse — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0106",
@@ -1688,13 +1688,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Web Technologies · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/mern-stack-full-course-notes-2025-mongodb-express-react-node-js-jwt-auth-deployment",
-    "summary": "Mern Stack Full Course Notes 2025 Mongodb Express React Node Js Jwt Auth Deployment — curated notes resource from StuHive Academic Network."
+    "summary": "Mern Stack Full Course Notes 2025 Mongodb Express React Node Js Jwt Auth Deployment — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0107",
@@ -1704,13 +1704,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/renewable-energy-resources-rer-unit-4-notes-aktu-b-tech-cse-4th-year-8475",
-    "summary": "Renewable Energy Resources Rer Unit 4 Notes AKTU B Tech Cse 4th Year — curated notes resource from StuHive Academic Network."
+    "summary": "Renewable Energy Resources Rer Unit 4 Notes AKTU B Tech Cse 4th Year — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0108",
@@ -1720,13 +1720,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Web Technologies · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-btech-html5-handwritten-notes-pdf-complete-web-development-basics-for-beginners",
-    "summary": "AKTU Btech Html5 Handwritten Notes PDF Complete Web Development Basics For Beginners — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Btech Html5 Handwritten Notes PDF Complete Web Development Basics For Beginners — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0109",
@@ -1736,13 +1736,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Data Structures · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/data-structure-and-algorithms-dsa-unit-1-notes-master-dsa-array-linked-list-searching-asymptotic-notations-9967",
-    "summary": "Data Structure And Algorithms DSA Unit 1 Notes Master DSA Array Linked List Searching Asymptotic Notations — curated notes resource from StuHive Academic Network."
+    "summary": "Data Structure And Algorithms DSA Unit 1 Notes Master DSA Array Linked List Searching Asymptotic Notations — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0110",
@@ -1752,13 +1752,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Important Questions",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-entrepreneurship-development-koe093-notes-b-tech-4th-year-full-syllabus-important-questions-ed-notes-aktu-btech-edushine-classess",
-    "summary": "AKTU Entrepreneurship Development Koe093 Notes B Tech 4th Year Full Syllabus Important Questions Ed Notes AKTU Btech Edushine Classess — curated important questions resource from StuHive Academic Network."
+    "summary": "AKTU Entrepreneurship Development Koe093 Notes B Tech 4th Year Full Syllabus Important Questions Ed Notes AKTU Btech Edushine Classess — curated important questions resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0111",
@@ -1768,13 +1768,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Database Management Systems · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dbms-unit-3-4-notes-normalization-bcnf-serializability-b-tech-free-pdf-dbms-notes-aktu",
-    "summary": "AKTU DBMS Unit 3 4 Notes Normalization Bcnf Serializability B Tech Free PDF DBMS Notes AKTU — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU DBMS Unit 3 4 Notes Normalization Bcnf Serializability B Tech Free PDF DBMS Notes AKTU — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0112",
@@ -1784,13 +1784,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Database Management Systems · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dbms-unit-5-notes-concurrency-control-database-recovery-b-tech-cse-1355",
-    "summary": "AKTU DBMS Unit 5 Notes Concurrency Control Database Recovery B Tech Cse — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU DBMS Unit 5 Notes Concurrency Control Database Recovery B Tech Cse — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0113",
@@ -1800,13 +1800,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Database Management Systems · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/complete-sql-handwritten-notes-basic-to-advanced-dbms-tech-interview-prep",
-    "summary": "Complete SQL Handwritten Notes Basic To Advanced DBMS Tech Interview Prep — curated notes resource from StuHive Academic Network."
+    "summary": "Complete SQL Handwritten Notes Basic To Advanced DBMS Tech Interview Prep — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0114",
@@ -1816,13 +1816,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/digital-social-media-marketing-dsmm-notes-all-5-units-aktu-b-tech-koe-094-boe-095",
-    "summary": "Digital Social Media Marketing Dsmm Notes All 5 Units AKTU B Tech Koe 094 Boe 095 — curated notes resource from StuHive Academic Network."
+    "summary": "Digital Social Media Marketing Dsmm Notes All 5 Units AKTU B Tech Koe 094 Boe 095 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0115",
@@ -1832,13 +1832,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Database Management Systems · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dbms-unit-1-notes-intro-architecture-er-model-b-tech-cse-8556",
-    "summary": "AKTU DBMS Unit 1 Notes Intro Architecture Er Model B Tech Cse — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU DBMS Unit 1 Notes Intro Architecture Er Model B Tech Cse — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0116",
@@ -1848,13 +1848,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Data Structures · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-b-tech-dsa-notes-unit-5-trees-bst-avl-quick-revision-1847",
-    "summary": "AKTU B Tech DSA Notes Unit 5 Trees Bst Avl Quick Revision — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU B Tech DSA Notes Unit 5 Trees Bst Avl Quick Revision — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0117",
@@ -1864,13 +1864,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Database Management Systems · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/database-design-normalization-notes-aktu-b-tech-cse-3rd-year-dbms-unit-3-9233",
-    "summary": "Database Design Normalization Notes AKTU B Tech Cse 3rd Year DBMS Unit 3 — curated notes resource from StuHive Academic Network."
+    "summary": "Database Design Normalization Notes AKTU B Tech Cse 3rd Year DBMS Unit 3 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0118",
@@ -1880,13 +1880,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Software Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/software-engineering-unit-4-notes-pdf-software-testing-qa-aktu-b-tech-se-notes",
-    "summary": "Software Engineering Unit 4 Notes PDF Software Testing Qa AKTU B Tech Se Notes — curated notes resource from StuHive Academic Network."
+    "summary": "Software Engineering Unit 4 Notes PDF Software Testing Qa AKTU B Tech Se Notes — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0119",
@@ -1896,13 +1896,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-entrepreneurship-development-notes-all-5-units-b-tech-4th-year-8th-sem",
-    "summary": "AKTU Entrepreneurship Development Notes All 5 Units B Tech 4th Year 8th Sem — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Entrepreneurship Development Notes All 5 Units B Tech 4th Year 8th Sem — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0120",
@@ -1912,13 +1912,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Compiler Design · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-compiler-design-cd-complete-handwritten-notes-unit-1-to-5-b-tech-cse-free-pdf",
-    "summary": "AKTU Compiler Design Cd Complete Handwritten Notes Unit 1 To 5 B Tech Cse Free PDF — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Compiler Design Cd Complete Handwritten Notes Unit 1 To 5 B Tech Cse Free PDF — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0121",
@@ -1928,13 +1928,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Data Structures · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-b-tech-dsa-notes-unit-4-graphs-shortest-path-algorithms-quick-revision-8535",
-    "summary": "AKTU B Tech DSA Notes Unit 4 Graphs Shortest Path Algorithms Quick Revision — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU B Tech DSA Notes Unit 4 Graphs Shortest Path Algorithms Quick Revision — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0122",
@@ -1944,13 +1944,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-cns-complete-handwritten-notes-cryptography-network-security-b-tech-free-pdf",
-    "summary": "AKTU Cns Complete Handwritten Notes Cryptography Network Security B Tech Free PDF — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Cns Complete Handwritten Notes Cryptography Network Security B Tech Free PDF — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0123",
@@ -1960,13 +1960,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cloud Computing · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/cloud-computing-complete-notes-pdf-all-5-units-handwritten-aktu-b-tech-cc-all-unit-notes",
-    "summary": "Cloud Computing Complete Notes PDF All 5 Units Handwritten AKTU B Tech Cc All Unit Notes — curated notes resource from StuHive Academic Network."
+    "summary": "Cloud Computing Complete Notes PDF All 5 Units Handwritten AKTU B Tech Cc All Unit Notes — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0124",
@@ -1976,13 +1976,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cloud Computing · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/cloud-computing-notes-unit-3-cloud-computing-aktu-btech-cse-aditya-choudhary-4969",
-    "summary": "Cloud Computing Notes Unit 3 Cloud Computing AKTU Btech Cse Aditya Choudhary — curated notes resource from StuHive Academic Network."
+    "summary": "Cloud Computing Notes Unit 3 Cloud Computing AKTU Btech Cse Aditya Choudhary — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0125",
@@ -1992,13 +1992,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/software-project-management-spm-all-unit-spm-notes-3rd-year-btech-cse-5207",
-    "summary": "Software Project Management Spm All Unit Spm Notes 3rd Year Btech Cse — curated notes resource from StuHive Academic Network."
+    "summary": "Software Project Management Spm All Unit Spm Notes 3rd Year Btech Cse — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0126",
@@ -2008,13 +2008,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Database Management Systems · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dbms-unit-2-notes-relational-algebra-sql-pl-sql-b-tech-free-pdf-dbms-notes-aktu-unit-2",
-    "summary": "AKTU DBMS Unit 2 Notes Relational Algebra SQL Pl SQL B Tech Free PDF DBMS Notes AKTU Unit 2 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU DBMS Unit 2 Notes Relational Algebra SQL Pl SQL B Tech Free PDF DBMS Notes AKTU Unit 2 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0127",
@@ -2024,13 +2024,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Database Management Systems · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dbms-unit-3-notes-database-design-normalization-b-tech-cse-6380",
-    "summary": "AKTU DBMS Unit 3 Notes Database Design Normalization B Tech Cse — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU DBMS Unit 3 Notes Database Design Normalization B Tech Cse — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0128",
@@ -2040,13 +2040,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Deep Learning · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/deep-learning-unit-3-notes-deep-learning-simple-aktu-btech-2352",
-    "summary": "Deep Learning Unit 3 Notes Deep Learning Simple AKTU Btech — curated notes resource from StuHive Academic Network."
+    "summary": "Deep Learning Unit 3 Notes Deep Learning Simple AKTU Btech — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0129",
@@ -2056,13 +2056,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/css-selector-css-notes-css-basics-notes-css-selectors-notes-8199",
-    "summary": "Css Selector Css Notes Css Basics Notes Css Selectors Notes — curated notes resource from StuHive Academic Network."
+    "summary": "Css Selector Css Notes Css Basics Notes Css Selectors Notes — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0130",
@@ -2072,13 +2072,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Database Management Systems · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dbms-unit-4-notes-transaction-processing-serializability-b-tech-cse-5547",
-    "summary": "AKTU DBMS Unit 4 Notes Transaction Processing Serializability B Tech Cse — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU DBMS Unit 4 Notes Transaction Processing Serializability B Tech Cse — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0131",
@@ -2088,13 +2088,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/introduction-to-api-application-programming-interface-aktu-b-tech-cs-it-unit-wise-notes",
-    "summary": "Introduction To Api Application Programming Interface AKTU B Tech Cs It Unit Wise Notes — curated notes resource from StuHive Academic Network."
+    "summary": "Introduction To Api Application Programming Interface AKTU B Tech Cs It Unit Wise Notes — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0132",
@@ -2104,13 +2104,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Python Programming · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/python-programming-all-5-units-handwritten-notes-pdf-aktu-b-tech-2nd-year-one-shot-revision",
-    "summary": "Python Programming All 5 Units Handwritten Notes PDF AKTU B Tech 2nd Year One Shot Revision — curated notes resource from StuHive Academic Network."
+    "summary": "Python Programming All 5 Units Handwritten Notes PDF AKTU B Tech 2nd Year One Shot Revision — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0133",
@@ -2120,13 +2120,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Web Technologies · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/html-form-html-basics-html-simple-forms-html-simple-notes-3802",
-    "summary": "Html Form Html Basics Html Simple Forms Html Simple Notes — curated notes resource from StuHive Academic Network."
+    "summary": "Html Form Html Basics Html Simple Forms Html Simple Notes — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0134",
@@ -2136,13 +2136,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Database Management Systems · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dbms-unit-3-notes-functional-dependency-normalization-b-tech-cse-engineering-express-9162",
-    "summary": "AKTU DBMS Unit 3 Notes Functional Dependency Normalization B Tech Cse Engineering Express — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU DBMS Unit 3 Notes Functional Dependency Normalization B Tech Cse Engineering Express — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0135",
@@ -2152,13 +2152,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/renewable-energy-resources-rer-unit-5-notes-aktu-b-tech-cse-4th-year-7870",
-    "summary": "Renewable Energy Resources Rer Unit 5 Notes AKTU B Tech Cse 4th Year — curated notes resource from StuHive Academic Network."
+    "summary": "Renewable Energy Resources Rer Unit 5 Notes AKTU B Tech Cse 4th Year — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0136",
@@ -2168,13 +2168,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Database Management Systems · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dbms-unit-2-notes-relational-algebra-sql-queries-b-tech-cse-engineering-express-3438",
-    "summary": "AKTU DBMS Unit 2 Notes Relational Algebra SQL Queries B Tech Cse Engineering Express — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU DBMS Unit 2 Notes Relational Algebra SQL Queries B Tech Cse Engineering Express — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0137",
@@ -2184,13 +2184,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cyber Security · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-cyber-security-unit-4-handwritten-notes-bcs403-bcc401-b-tech-2nd-year",
-    "summary": "AKTU Cyber Security Unit 4 Handwritten Notes Bcs403 Bcc401 B Tech 2nd Year — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Cyber Security Unit 4 Handwritten Notes Bcs403 Bcc401 B Tech 2nd Year — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0138",
@@ -2200,13 +2200,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Database Management Systems · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dbms-unit-4-notes-transaction-concurrency-control-b-tech-cse-engineering-express-6742",
-    "summary": "AKTU DBMS Unit 4 Notes Transaction Concurrency Control B Tech Cse Engineering Express — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU DBMS Unit 4 Notes Transaction Concurrency Control B Tech Cse Engineering Express — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0139",
@@ -2216,29 +2216,29 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cyber Security · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Important Questions",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-cyber-security-unit-1-important-questions-with-answers-kcs071-bcc301-solved-pdf",
-    "summary": "AKTU Cyber Security Unit 1 Important Questions With Answers Kcs071 Bcc301 Solved PDF — curated important questions resource from StuHive Academic Network."
+    "summary": "AKTU Cyber Security Unit 1 Important Questions With Answers Kcs071 Bcc301 Solved PDF — curated important questions resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0140",
-    "title": "Artificial Intelligence Notes Unit 3 AI Notes AKTU Btech Cse",
+    "title": "Artificial Intelligence notes | Unit 3 | Ai notes aktu | Btech Cse",
     "subject": "Artificial Intelligence",
     "degree": "B.Tech",
-    "branch": "CSE / IT",
+    "branch": "CSE",
     "semester": "All Semesters",
     "meta": "B.Tech · Artificial Intelligence · AKTU",
-    "size": "StuHive Note",
-    "access": "Free",
-    "price": 0,
+    "size": "Premium PDF · ₹10",
+    "access": "Premium",
+    "price": 10,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/artificial-intelligence-notes-unit-3-ai-notes-aktu-btech-cse-6079",
-    "summary": "Artificial Intelligence Notes Unit 3 AI Notes AKTU Btech Cse — curated notes resource from StuHive Academic Network."
+    "summary": "Artificial Intelligence notes | Unit 3 | Ai notes aktu | Btech Cse — Premium Study Material (₹10)."
   },
   {
     "id": "SH0141",
@@ -2248,13 +2248,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cyber Security · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-cyber-security-unit-2-handwritten-notes-cyber-crime-wireless-security-bcc401-knc402",
-    "summary": "AKTU Cyber Security Unit 2 Handwritten Notes Cyber Crime Wireless Security Bcc401 Knc402 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Cyber Security Unit 2 Handwritten Notes Cyber Crime Wireless Security Bcc401 Knc402 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0142",
@@ -2264,13 +2264,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Organization & Architecture · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-coa-unit-2-handwritten-notes-alu-booth-s-algorithm-ieee-754-b-tech-free-pdf",
-    "summary": "AKTU COA Unit 2 Handwritten Notes Alu Booth S Algorithm Ieee 754 B Tech Free PDF — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU COA Unit 2 Handwritten Notes Alu Booth S Algorithm Ieee 754 B Tech Free PDF — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0143",
@@ -2280,13 +2280,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/renewable-energy-resources-rer-unit-1-notes-aktu-b-tech-cse-4th-year-5049",
-    "summary": "Renewable Energy Resources Rer Unit 1 Notes AKTU B Tech Cse 4th Year — curated notes resource from StuHive Academic Network."
+    "summary": "Renewable Energy Resources Rer Unit 1 Notes AKTU B Tech Cse 4th Year — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0144",
@@ -2296,13 +2296,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Deep Learning · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/deep-learning-all-unit-notes-dl-notes-deep-learning-notes-by-beevi-learning-6751",
-    "summary": "Deep Learning All Unit Notes DL Notes Deep Learning Notes By Beevi Learning — curated notes resource from StuHive Academic Network."
+    "summary": "Deep Learning All Unit Notes DL Notes Deep Learning Notes By Beevi Learning — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0145",
@@ -2312,13 +2312,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Mathematics · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-math-4-unit-2-handwritten-notes-probability-distributions-bas203-b-tech-2nd-year",
-    "summary": "AKTU Math 4 Unit 2 Handwritten Notes Probability Distributions Bas203 B Tech 2nd Year — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Math 4 Unit 2 Handwritten Notes Probability Distributions Bas203 B Tech 2nd Year — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0146",
@@ -2328,13 +2328,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Software Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/software-engineering-unit-5-notes-pdf-cocomo-model-maintenance-aktu-b-tech",
-    "summary": "Software Engineering Unit 5 Notes PDF Cocomo Model Maintenance AKTU B Tech — curated notes resource from StuHive Academic Network."
+    "summary": "Software Engineering Unit 5 Notes PDF Cocomo Model Maintenance AKTU B Tech — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0147",
@@ -2344,13 +2344,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/spm-unit-4-notes-pdf-monitoring-earned-value-analysis-aktu-b-tech",
-    "summary": "Spm Unit 4 Notes PDF Monitoring Earned Value Analysis AKTU B Tech — curated notes resource from StuHive Academic Network."
+    "summary": "Spm Unit 4 Notes PDF Monitoring Earned Value Analysis AKTU B Tech — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0148",
@@ -2360,13 +2360,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dsmm-notes-pdf-digital-and-social-media-marketing-all-units-1-5-or-btech-8th-sem-3804688",
-    "summary": "AKTU Dsmm Notes PDF Digital And Social Media Marketing All Units 1 5 Or Btech 8th Sem 3804688 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Dsmm Notes PDF Digital And Social Media Marketing All Units 1 5 Or Btech 8th Sem 3804688 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0149",
@@ -2376,13 +2376,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Networks · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-computer-networks-cn-complete-notes-pdf-all-units-1-5-or-btech-3rd-year-8910024",
-    "summary": "AKTU Computer Networks CN Complete Notes PDF All Units 1 5 Or Btech 3rd Year 8910024 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Computer Networks CN Complete Notes PDF All Units 1 5 Or Btech 3rd Year 8910024 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0150",
@@ -2392,13 +2392,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-spm-complete-notes-pdf-software-project-management-all-units-1-5-or-btech-6th-sem-8104316",
-    "summary": "AKTU Spm Complete Notes PDF Software Project Management All Units 1 5 Or Btech 6th Sem 8104316 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Spm Complete Notes PDF Software Project Management All Units 1 5 Or Btech 6th Sem 8104316 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0151",
@@ -2408,13 +2408,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-spm-complete-notes-pdf-software-project-management-all-units-or-by-multi-atoms-5024796",
-    "summary": "AKTU Spm Complete Notes PDF Software Project Management All Units Or By Multi Atoms 5024796 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Spm Complete Notes PDF Software Project Management All Units Or By Multi Atoms 5024796 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0152",
@@ -2424,13 +2424,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "PYQ",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-spm-quick-notes-all-pyqs-solved-pdf-all-units-1-5-or-by-multi-atoms-9015944",
-    "summary": "AKTU Spm Quick Notes All Pyqs Solved PDF All Units 1 5 Or By Multi Atoms 9015944 — curated pyq resource from StuHive Academic Network."
+    "summary": "AKTU Spm Quick Notes All Pyqs Solved PDF All Units 1 5 Or By Multi Atoms 9015944 — curated pyq resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0153",
@@ -2440,13 +2440,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "PYQ",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-spm-most-important-questions-2026-pdf-expected-topics-and-unit-wise-pyqs-or-kcs603-4959693",
-    "summary": "AKTU Spm Most Important Questions 2026 PDF Expected Topics And Unit Wise Pyqs Or Kcs603 4959693 — curated pyq resource from StuHive Academic Network."
+    "summary": "AKTU Spm Most Important Questions 2026 PDF Expected Topics And Unit Wise Pyqs Or Kcs603 4959693 — curated pyq resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0154",
@@ -2456,13 +2456,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-spm-complete-notes-pdf-software-project-management-all-units-or-by-brevi-learning-8238200",
-    "summary": "AKTU Spm Complete Notes PDF Software Project Management All Units Or By Brevi Learning 8238200 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Spm Complete Notes PDF Software Project Management All Units Or By Brevi Learning 8238200 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0155",
@@ -2472,13 +2472,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dsmm-complete-notes-pdf-digital-and-social-media-marketing-all-units-or-btech-8th-sem-3936859",
-    "summary": "AKTU Dsmm Complete Notes PDF Digital And Social Media Marketing All Units Or Btech 8th Sem 3936859 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Dsmm Complete Notes PDF Digital And Social Media Marketing All Units Or Btech 8th Sem 3936859 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0156",
@@ -2488,13 +2488,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Engineering Physics · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-engineering-physics-unit-1-notes-pdf-quantum-mechanics-or-btech-1st-year-7949739",
-    "summary": "AKTU Engineering Physics Unit 1 Notes PDF Quantum Mechanics Or Btech 1st Year 7949739 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Engineering Physics Unit 1 Notes PDF Quantum Mechanics Or Btech 1st Year 7949739 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0157",
@@ -2504,13 +2504,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Engineering Physics · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-engineering-physics-unit-2-notes-pdf-electromagnetic-field-theory-or-btech-1st-year-5844420",
-    "summary": "AKTU Engineering Physics Unit 2 Notes PDF Electromagnetic Field Theory Or Btech 1st Year 5844420 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Engineering Physics Unit 2 Notes PDF Electromagnetic Field Theory Or Btech 1st Year 5844420 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0158",
@@ -2520,13 +2520,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Engineering Physics · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-engineering-physics-unit-3-notes-pdf-wave-optics-and-newtons-rings-or-btech-1st-year-2747339",
-    "summary": "AKTU Engineering Physics Unit 3 Notes PDF Wave Optics And Newtons Rings Or Btech 1st Year 2747339 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Engineering Physics Unit 3 Notes PDF Wave Optics And Newtons Rings Or Btech 1st Year 2747339 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0159",
@@ -2536,13 +2536,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Engineering Physics · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-engineering-physics-unit-4-notes-pdf-fiber-optics-and-laser-or-btech-1st-year-6711918",
-    "summary": "AKTU Engineering Physics Unit 4 Notes PDF Fiber Optics And Laser Or Btech 1st Year 6711918 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Engineering Physics Unit 4 Notes PDF Fiber Optics And Laser Or Btech 1st Year 6711918 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0160",
@@ -2552,13 +2552,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Engineering Physics · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-engineering-physics-unit-5-notes-pdf-superconductors-and-nano-materials-or-btech-1st-year-7960536",
-    "summary": "AKTU Engineering Physics Unit 5 Notes PDF Superconductors And Nano Materials Or Btech 1st Year 7960536 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Engineering Physics Unit 5 Notes PDF Superconductors And Nano Materials Or Btech 1st Year 7960536 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0161",
@@ -2568,13 +2568,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-cns-complete-notes-pdf-cryptography-and-network-security-bcs072-all-units-or-4th-year-9092241",
-    "summary": "AKTU Cns Complete Notes PDF Cryptography And Network Security Bcs072 All Units Or 4th Year 9092241 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Cns Complete Notes PDF Cryptography And Network Security Bcs072 All Units Or 4th Year 9092241 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0162",
@@ -2584,13 +2584,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-cns-complete-notes-pdf-cryptography-and-network-security-all-units-or-by-multi-atoms-6784929",
-    "summary": "AKTU Cns Complete Notes PDF Cryptography And Network Security All Units Or By Multi Atoms 6784929 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Cns Complete Notes PDF Cryptography And Network Security All Units Or By Multi Atoms 6784929 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0163",
@@ -2600,13 +2600,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-fme-unit-1-notes-pdf-introduction-to-mechanics-or-btech-1st-year-bme101-7944020",
-    "summary": "AKTU Fme Unit 1 Notes PDF Introduction To Mechanics Or Btech 1st Year Bme101 7944020 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Fme Unit 1 Notes PDF Introduction To Mechanics Or Btech 1st Year Bme101 7944020 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0164",
@@ -2616,13 +2616,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dstl-unit-1-notes-pdf-set-theory-relations-and-functions-or-btech-2nd-year-8793848",
-    "summary": "AKTU Dstl Unit 1 Notes PDF Set Theory Relations And Functions Or Btech 2nd Year 8793848 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Dstl Unit 1 Notes PDF Set Theory Relations And Functions Or Btech 2nd Year 8793848 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0165",
@@ -2632,13 +2632,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · C Programming · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-pps-unit-1-notes-pdf-introduction-to-c-programming-and-algorithms-or-btech-1st-year-1282317",
-    "summary": "AKTU Pps Unit 1 Notes PDF Introduction To C Programming And Algorithms Or Btech 1st Year 1282317 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Pps Unit 1 Notes PDF Introduction To C Programming And Algorithms Or Btech 1st Year 1282317 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0166",
@@ -2648,13 +2648,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dstl-unit-4-notes-pdf-propositional-logic-and-predicate-calculus-or-btech-2nd-year-1805374",
-    "summary": "AKTU Dstl Unit 4 Notes PDF Propositional Logic And Predicate Calculus Or Btech 2nd Year 1805374 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Dstl Unit 4 Notes PDF Propositional Logic And Predicate Calculus Or Btech 2nd Year 1805374 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0167",
@@ -2664,13 +2664,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Organization & Architecture · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-coa-unit-3-notes-pdf-alu-design-booths-algorithm-and-control-unit-or-btech-2nd-year-9149219",
-    "summary": "AKTU COA Unit 3 Notes PDF Alu Design Booths Algorithm And Control Unit Or Btech 2nd Year 9149219 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU COA Unit 3 Notes PDF Alu Design Booths Algorithm And Control Unit Or Btech 2nd Year 9149219 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0168",
@@ -2680,13 +2680,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Organization & Architecture · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-coa-unit-4-notes-pdf-memory-organization-and-cache-mapping-or-btech-2nd-year-9758282",
-    "summary": "AKTU COA Unit 4 Notes PDF Memory Organization And Cache Mapping Or Btech 2nd Year 9758282 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU COA Unit 4 Notes PDF Memory Organization And Cache Mapping Or Btech 2nd Year 9758282 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0169",
@@ -2696,13 +2696,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-bee-unit-1-notes-pdf-dc-circuits-mesh-and-nodal-analysis-or-btech-1st-year-bee101-4544058",
-    "summary": "AKTU Bee Unit 1 Notes PDF Dc Circuits Mesh And Nodal Analysis Or Btech 1st Year Bee101 4544058 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Bee Unit 1 Notes PDF Dc Circuits Mesh And Nodal Analysis Or Btech 1st Year Bee101 4544058 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0170",
@@ -2712,13 +2712,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-bee-unit-2-notes-pdf-ac-circuits-resonance-and-star-delta-or-btech-1st-year-5622896",
-    "summary": "AKTU Bee Unit 2 Notes PDF Ac Circuits Resonance And Star Delta Or Btech 1st Year 5622896 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Bee Unit 2 Notes PDF Ac Circuits Resonance And Star Delta Or Btech 1st Year 5622896 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0171",
@@ -2728,13 +2728,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-bee-unit-3-notes-pdf-transformers-and-equivalent-circuits-or-btech-1st-year-7521152",
-    "summary": "AKTU Bee Unit 3 Notes PDF Transformers And Equivalent Circuits Or Btech 1st Year 7521152 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Bee Unit 3 Notes PDF Transformers And Equivalent Circuits Or Btech 1st Year 7521152 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0172",
@@ -2744,13 +2744,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Big Data Analytics · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-big-data-unit-1-notes-pdf-introduction-and-5-vs-or-by-eiov-btech-6th-sem-9293993",
-    "summary": "AKTU Big Data Unit 1 Notes PDF Introduction And 5 Vs Or By Eiov Btech 6th Sem 9293993 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Big Data Unit 1 Notes PDF Introduction And 5 Vs Or By Eiov Btech 6th Sem 9293993 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0173",
@@ -2760,13 +2760,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Big Data Analytics · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-big-data-unit-2-notes-pdf-hadoop-and-mapreduce-or-by-eiov-btech-6th-sem-8657061",
-    "summary": "AKTU Big Data Unit 2 Notes PDF Hadoop And Mapreduce Or By Eiov Btech 6th Sem 8657061 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Big Data Unit 2 Notes PDF Hadoop And Mapreduce Or By Eiov Btech 6th Sem 8657061 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0174",
@@ -2776,13 +2776,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Big Data Analytics · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-big-data-unit-3-notes-pdf-hdfs-architecture-flume-and-sqoop-or-by-eiov-7387636",
-    "summary": "AKTU Big Data Unit 3 Notes PDF Hdfs Architecture Flume And Sqoop Or By Eiov 7387636 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Big Data Unit 3 Notes PDF Hdfs Architecture Flume And Sqoop Or By Eiov 7387636 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0175",
@@ -2792,13 +2792,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Big Data Analytics · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-big-data-unit-4-notes-pdf-yarn-mongodb-spark-and-scala-or-by-eiov-4323264",
-    "summary": "AKTU Big Data Unit 4 Notes PDF Yarn Mongodb Spark And Scala Or By Eiov 4323264 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Big Data Unit 4 Notes PDF Yarn Mongodb Spark And Scala Or By Eiov 4323264 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0176",
@@ -2808,13 +2808,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Big Data Analytics · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-big-data-unit-5-notes-pdf-pig-hive-hbase-and-zookeeper-or-by-eiov-6278773",
-    "summary": "AKTU Big Data Unit 5 Notes PDF Pig Hive Hbase And Zookeeper Or By Eiov 6278773 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Big Data Unit 5 Notes PDF Pig Hive Hbase And Zookeeper Or By Eiov 6278773 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0177",
@@ -2824,13 +2824,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Big Data Analytics · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-big-data-complete-notes-pdf-all-units-1-5-master-guide-or-btech-6th-sem-4110101",
-    "summary": "AKTU Big Data Complete Notes PDF All Units 1 5 Master Guide Or Btech 6th Sem 4110101 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Big Data Complete Notes PDF All Units 1 5 Master Guide Or Btech 6th Sem 4110101 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0178",
@@ -2840,13 +2840,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-coi-complete-notes-pdf-constitution-of-india-all-units-knc501-or-by-edushine-classes-7342822",
-    "summary": "AKTU Coi Complete Notes PDF Constitution Of India All Units Knc501 Or By Edushine Classes 7342822 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Coi Complete Notes PDF Constitution Of India All Units Knc501 Or By Edushine Classes 7342822 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0179",
@@ -2856,13 +2856,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-coi-complete-notes-pdf-constitution-of-india-and-law-knc501knc601-or-3rd-year-7397808",
-    "summary": "AKTU Coi Complete Notes PDF Constitution Of India And Law Knc501knc601 Or 3rd Year 7397808 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Coi Complete Notes PDF Constitution Of India And Law Knc501knc601 Or 3rd Year 7397808 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0180",
@@ -2872,13 +2872,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-dwdm-complete-notes-pdf-data-warehousing-and-mining-bcs058-all-units-3475724",
-    "summary": "AKTU Dwdm Complete Notes PDF Data Warehousing And Mining Bcs058 All Units 3475724 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Dwdm Complete Notes PDF Data Warehousing And Mining Bcs058 All Units 3475724 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0181",
@@ -2888,13 +2888,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Operating Systems · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-os-complete-notes-pdf-operating-system-all-units-1-5-or-btech-2nd-year-7293683",
-    "summary": "AKTU OS Complete Notes PDF Operating System All Units 1 5 Or Btech 2nd Year 7293683 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU OS Complete Notes PDF Operating System All Units 1 5 Or Btech 2nd Year 7293683 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0182",
@@ -2904,13 +2904,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-os-unit-1-notes-pdf-intro-os-types-and-kernel-structures-or-btech-2nd-year-6480614",
-    "summary": "AKTU OS Unit 1 Notes PDF Intro OS Types And Kernel Structures Or Btech 2nd Year 6480614 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU OS Unit 1 Notes PDF Intro OS Types And Kernel Structures Or Btech 2nd Year 6480614 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0183",
@@ -2920,13 +2920,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-os-unit-2-notes-pdf-concurrency-semaphores-and-dining-philosophers-or-btech-2nd-year-4811493",
-    "summary": "AKTU OS Unit 2 Notes PDF Concurrency Semaphores And Dining Philosophers Or Btech 2nd Year 4811493 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU OS Unit 2 Notes PDF Concurrency Semaphores And Dining Philosophers Or Btech 2nd Year 4811493 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0184",
@@ -2936,13 +2936,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-os-unit-3-notes-pdf-cpu-scheduling-and-bankers-algorithm-or-btech-2nd-year-2360327",
-    "summary": "AKTU OS Unit 3 Notes PDF Cpu Scheduling And Bankers Algorithm Or Btech 2nd Year 2360327 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU OS Unit 3 Notes PDF Cpu Scheduling And Bankers Algorithm Or Btech 2nd Year 2360327 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0185",
@@ -2952,13 +2952,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-os-unit-4-notes-pdf-memory-management-and-page-replacement-or-btech-2nd-year-5108712",
-    "summary": "AKTU OS Unit 4 Notes PDF Memory Management And Page Replacement Or Btech 2nd Year 5108712 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU OS Unit 4 Notes PDF Memory Management And Page Replacement Or Btech 2nd Year 5108712 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0186",
@@ -2968,13 +2968,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-os-unit-5-notes-pdf-disk-scheduling-raid-and-file-systems-or-btech-2nd-year-3718891",
-    "summary": "AKTU OS Unit 5 Notes PDF Disk Scheduling Raid And File Systems Or Btech 2nd Year 3718891 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU OS Unit 5 Notes PDF Disk Scheduling Raid And File Systems Or Btech 2nd Year 3718891 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0187",
@@ -2984,13 +2984,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Important Questions",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-os-all-important-numericals-solved-pdf-cpu-scheduling-bankers-and-paging-or-btech-2nd-year-1112142",
-    "summary": "AKTU OS All Important Numericals Solved PDF Cpu Scheduling Bankers And Paging Or Btech 2nd Year 1112142 — curated important questions resource from StuHive Academic Network."
+    "summary": "AKTU OS All Important Numericals Solved PDF Cpu Scheduling Bankers And Paging Or Btech 2nd Year 1112142 — curated important questions resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0188",
@@ -3000,13 +3000,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-os-unit-1-best-notes-pdf-os-types-and-kernel-structures-or-by-engineering-express-2605851",
-    "summary": "AKTU OS Unit 1 Best Notes PDF OS Types And Kernel Structures Or By Engineering Express 2605851 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU OS Unit 1 Best Notes PDF OS Types And Kernel Structures Or By Engineering Express 2605851 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0189",
@@ -3016,13 +3016,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-os-unit-2-best-notes-pdf-concurrency-and-semaphores-or-by-engineering-express-7617790",
-    "summary": "AKTU OS Unit 2 Best Notes PDF Concurrency And Semaphores Or By Engineering Express 7617790 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU OS Unit 2 Best Notes PDF Concurrency And Semaphores Or By Engineering Express 7617790 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0190",
@@ -3032,13 +3032,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-os-unit-3-best-notes-pdf-cpu-scheduling-and-bankers-algorithm-or-by-engineering-express-9362817",
-    "summary": "AKTU OS Unit 3 Best Notes PDF Cpu Scheduling And Bankers Algorithm Or By Engineering Express 9362817 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU OS Unit 3 Best Notes PDF Cpu Scheduling And Bankers Algorithm Or By Engineering Express 9362817 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0191",
@@ -3048,13 +3048,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-os-unit-4-best-notes-pdf-memory-management-and-paging-or-by-engineering-express-9231511",
-    "summary": "AKTU OS Unit 4 Best Notes PDF Memory Management And Paging Or By Engineering Express 9231511 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU OS Unit 4 Best Notes PDF Memory Management And Paging Or By Engineering Express 9231511 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0192",
@@ -3064,13 +3064,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-os-unit-5-best-notes-pdf-disk-scheduling-raid-and-file-systems-or-by-engineering-express-7015423",
-    "summary": "AKTU OS Unit 5 Best Notes PDF Disk Scheduling Raid And File Systems Or By Engineering Express 7015423 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU OS Unit 5 Best Notes PDF Disk Scheduling Raid And File Systems Or By Engineering Express 7015423 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0193",
@@ -3080,13 +3080,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/technical-communication-notes-aktu-or-btech-2nd3rd-year-or-complete-unit-1-5-pdf-6662925",
-    "summary": "Technical Communication Notes AKTU Or Btech 2nd3rd Year Or Complete Unit 1 5 PDF 6662925 — curated notes resource from StuHive Academic Network."
+    "summary": "Technical Communication Notes AKTU Or Btech 2nd3rd Year Or Complete Unit 1 5 PDF 6662925 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0194",
@@ -3096,13 +3096,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Organization & Architecture · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/computer-organization-and-architecture-coa-notes-aktu-or-btech-2nd-year-or-complete-units-1-5-3633031",
-    "summary": "Computer Organization And Architecture COA Notes AKTU Or Btech 2nd Year Or Complete Units 1 5 3633031 — curated notes resource from StuHive Academic Network."
+    "summary": "Computer Organization And Architecture COA Notes AKTU Or Btech 2nd Year Or Complete Units 1 5 3633031 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0195",
@@ -3112,13 +3112,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cloud Computing · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/cloud-computing-notes-aktu-or-btech-4th-year-or-complete-unit-1-5-or-multi-atoms-1044230",
-    "summary": "Cloud Computing Notes AKTU Or Btech 4th Year Or Complete Unit 1 5 Or Multi Atoms 1044230 — curated notes resource from StuHive Academic Network."
+    "summary": "Cloud Computing Notes AKTU Or Btech 4th Year Or Complete Unit 1 5 Or Multi Atoms 1044230 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0196",
@@ -3128,13 +3128,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Organization & Architecture · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/computer-organization-and-architecture-coa-notes-aktu-or-btech-2nd-year-or-multi-atoms-3236276",
-    "summary": "Computer Organization And Architecture COA Notes AKTU Or Btech 2nd Year Or Multi Atoms 3236276 — curated notes resource from StuHive Academic Network."
+    "summary": "Computer Organization And Architecture COA Notes AKTU Or Btech 2nd Year Or Multi Atoms 3236276 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0197",
@@ -3144,13 +3144,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cyber Security · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/cyber-security-notes-aktu-or-btech-2nd-year-or-units-1-5-one-shot-or-intelligence-learning-6622947",
-    "summary": "Cyber Security Notes AKTU Or Btech 2nd Year Or Units 1 5 One Shot Or Intelligence Learning 6622947 — curated notes resource from StuHive Academic Network."
+    "summary": "Cyber Security Notes AKTU Or Btech 2nd Year Or Units 1 5 One Shot Or Intelligence Learning 6622947 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0198",
@@ -3160,13 +3160,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cyber Security · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/cyber-security-notes-aktu-unit-1-or-btech-2nd-year-or-theory-and-it-act-2000-4523803",
-    "summary": "Cyber Security Notes AKTU Unit 1 Or Btech 2nd Year Or Theory And It Act 2000 4523803 — curated notes resource from StuHive Academic Network."
+    "summary": "Cyber Security Notes AKTU Unit 1 Or Btech 2nd Year Or Theory And It Act 2000 4523803 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0199",
@@ -3176,13 +3176,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cyber Security · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/cyber-security-notes-aktu-unit-2-or-btech-2nd-year-or-mobile-and-wireless-security-4114156",
-    "summary": "Cyber Security Notes AKTU Unit 2 Or Btech 2nd Year Or Mobile And Wireless Security 4114156 — curated notes resource from StuHive Academic Network."
+    "summary": "Cyber Security Notes AKTU Unit 2 Or Btech 2nd Year Or Mobile And Wireless Security 4114156 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0200",
@@ -3192,13 +3192,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cyber Security · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/cyber-security-notes-aktu-unit-3-or-btech-2nd-year-or-tools-and-methods-in-cybercrime-7888405",
-    "summary": "Cyber Security Notes AKTU Unit 3 Or Btech 2nd Year Or Tools And Methods In Cybercrime 7888405 — curated notes resource from StuHive Academic Network."
+    "summary": "Cyber Security Notes AKTU Unit 3 Or Btech 2nd Year Or Tools And Methods In Cybercrime 7888405 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0201",
@@ -3208,13 +3208,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cyber Security · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/cyber-security-notes-aktu-unit-4-or-btech-2nd-year-or-computer-forensics-and-investigation-9982459",
-    "summary": "Cyber Security Notes AKTU Unit 4 Or Btech 2nd Year Or Computer Forensics And Investigation 9982459 — curated notes resource from StuHive Academic Network."
+    "summary": "Cyber Security Notes AKTU Unit 4 Or Btech 2nd Year Or Computer Forensics And Investigation 9982459 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0202",
@@ -3224,13 +3224,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cyber Security · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/cyber-security-notes-aktu-unit-5-or-btech-2nd-year-or-security-policies-and-cyber-laws-7047543",
-    "summary": "Cyber Security Notes AKTU Unit 5 Or Btech 2nd Year Or Security Policies And Cyber Laws 7047543 — curated notes resource from StuHive Academic Network."
+    "summary": "Cyber Security Notes AKTU Unit 5 Or Btech 2nd Year Or Security Policies And Cyber Laws 7047543 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0203",
@@ -3240,13 +3240,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/quality-management-notes-aktu-or-btech-4th-year-or-complete-unit-1-5-or-multi-atoms-2106538",
-    "summary": "Quality Management Notes AKTU Or Btech 4th Year Or Complete Unit 1 5 Or Multi Atoms 2106538 — curated notes resource from StuHive Academic Network."
+    "summary": "Quality Management Notes AKTU Or Btech 4th Year Or Complete Unit 1 5 Or Multi Atoms 2106538 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0204",
@@ -3256,13 +3256,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/universal-human-values-uhv-notes-aktu-or-btech-2nd-year-or-complete-unit-1-5-pdf-6540614",
-    "summary": "Universal Human Values Uhv Notes AKTU Or Btech 2nd Year Or Complete Unit 1 5 PDF 6540614 — curated notes resource from StuHive Academic Network."
+    "summary": "Universal Human Values Uhv Notes AKTU Or Btech 2nd Year Or Complete Unit 1 5 PDF 6540614 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0205",
@@ -3272,13 +3272,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/universal-human-values-uhv-notes-aktu-or-btech-2nd-year-or-multi-atoms-or-full-pdf-9843547",
-    "summary": "Universal Human Values Uhv Notes AKTU Or Btech 2nd Year Or Multi Atoms Or Full PDF 9843547 — curated notes resource from StuHive Academic Network."
+    "summary": "Universal Human Values Uhv Notes AKTU Or Btech 2nd Year Or Multi Atoms Or Full PDF 9843547 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0206",
@@ -3288,13 +3288,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/universal-human-values-uhv-notes-aktu-or-btech-2nd-year-or-engineering-express-3923288",
-    "summary": "Universal Human Values Uhv Notes AKTU Or Btech 2nd Year Or Engineering Express 3923288 — curated notes resource from StuHive Academic Network."
+    "summary": "Universal Human Values Uhv Notes AKTU Or Btech 2nd Year Or Engineering Express 3923288 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0207",
@@ -3304,13 +3304,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/basic-electrical-engineering-bee-notes-aktu-or-btech-1st-year-or-kee101201-solved-numericals-1571121",
-    "summary": "Basic Electrical Engineering Bee Notes AKTU Or Btech 1st Year Or Kee101201 Solved Numericals 1571121 — curated notes resource from StuHive Academic Network."
+    "summary": "Basic Electrical Engineering Bee Notes AKTU Or Btech 1st Year Or Kee101201 Solved Numericals 1571121 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0208",
@@ -3320,13 +3320,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/handwritten-basic-electrical-engineering-notes-aktu-or-btech-1st-year-or-solved-numericals-2369489",
-    "summary": "Handwritten Basic Electrical Engineering Notes AKTU Or Btech 1st Year Or Solved Numericals 2369489 — curated notes resource from StuHive Academic Network."
+    "summary": "Handwritten Basic Electrical Engineering Notes AKTU Or Btech 1st Year Or Solved Numericals 2369489 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0209",
@@ -3336,13 +3336,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/data-analytics-da-notes-aktu-or-bcs052-or-itechworldaktu-or-complete-units-1-5-2368204",
-    "summary": "Data Analytics Da Notes AKTU Or Bcs052 Or Itechworldaktu Or Complete Units 1 5 2368204 — curated notes resource from StuHive Academic Network."
+    "summary": "Data Analytics Da Notes AKTU Or Bcs052 Or Itechworldaktu Or Complete Units 1 5 2368204 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0210",
@@ -3352,13 +3352,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/handwritten-data-analytics-notes-aktu-or-btech-3rd-year-or-brevi-learning-or-bcs052-1576199",
-    "summary": "Handwritten Data Analytics Notes AKTU Or Btech 3rd Year Or Brevi Learning Or Bcs052 1576199 — curated notes resource from StuHive Academic Network."
+    "summary": "Handwritten Data Analytics Notes AKTU Or Btech 3rd Year Or Brevi Learning Or Bcs052 1576199 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0211",
@@ -3368,13 +3368,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/data-analytics-notes-aktu-unit-1-or-btech-3rd-year-or-coreconceptsengineering-1511963",
-    "summary": "Data Analytics Notes AKTU Unit 1 Or Btech 3rd Year Or Coreconceptsengineering 1511963 — curated notes resource from StuHive Academic Network."
+    "summary": "Data Analytics Notes AKTU Unit 1 Or Btech 3rd Year Or Coreconceptsengineering 1511963 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0212",
@@ -3384,13 +3384,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/data-analytics-unit-2-notes-aktu-or-btech-3rd-year-or-coreconceptsengineering-3869718",
-    "summary": "Data Analytics Unit 2 Notes AKTU Or Btech 3rd Year Or Coreconceptsengineering 3869718 — curated notes resource from StuHive Academic Network."
+    "summary": "Data Analytics Unit 2 Notes AKTU Or Btech 3rd Year Or Coreconceptsengineering 3869718 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0213",
@@ -3400,13 +3400,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/data-analytics-unit-3-notes-aktu-or-btech-3rd-year-or-coreconceptsengineering-8143038",
-    "summary": "Data Analytics Unit 3 Notes AKTU Or Btech 3rd Year Or Coreconceptsengineering 8143038 — curated notes resource from StuHive Academic Network."
+    "summary": "Data Analytics Unit 3 Notes AKTU Or Btech 3rd Year Or Coreconceptsengineering 8143038 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0214",
@@ -3416,13 +3416,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/data-analytics-unit-4-notes-aktu-or-btech-3rd-year-or-coreconceptsengineering-7234608",
-    "summary": "Data Analytics Unit 4 Notes AKTU Or Btech 3rd Year Or Coreconceptsengineering 7234608 — curated notes resource from StuHive Academic Network."
+    "summary": "Data Analytics Unit 4 Notes AKTU Or Btech 3rd Year Or Coreconceptsengineering 7234608 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0215",
@@ -3432,13 +3432,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/data-analytics-unit-5-notes-aktu-or-btech-3rd-year-or-coreconceptsengineering-3573742",
-    "summary": "Data Analytics Unit 5 Notes AKTU Or Btech 3rd Year Or Coreconceptsengineering 3573742 — curated notes resource from StuHive Academic Network."
+    "summary": "Data Analytics Unit 5 Notes AKTU Or Btech 3rd Year Or Coreconceptsengineering 3573742 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0216",
@@ -3448,13 +3448,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/data-compression-dc-notes-aktu-or-all-units-1-5-or-btech-4th-year-or-multi-atoms-1562451",
-    "summary": "Data Compression Dc Notes AKTU Or All Units 1 5 Or Btech 4th Year Or Multi Atoms 1562451 — curated notes resource from StuHive Academic Network."
+    "summary": "Data Compression Dc Notes AKTU Or All Units 1 5 Or Btech 4th Year Or Multi Atoms 1562451 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0217",
@@ -3464,13 +3464,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/natural-language-processing-nlp-complete-notes-aktu-or-btech-4th-year-or-unit-1-5-pdf-1822472",
-    "summary": "Natural Language Processing Nlp Complete Notes AKTU Or Btech 4th Year Or Unit 1 5 PDF 1822472 — curated notes resource from StuHive Academic Network."
+    "summary": "Natural Language Processing Nlp Complete Notes AKTU Or Btech 4th Year Or Unit 1 5 PDF 1822472 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0218",
@@ -3480,13 +3480,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Networks · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/computer-networks-cn-complete-notes-aktu-or-btech-3rd-year-or-edushine-classes-8029478",
-    "summary": "Computer Networks CN Complete Notes AKTU Or Btech 3rd Year Or Edushine Classes 8029478 — curated notes resource from StuHive Academic Network."
+    "summary": "Computer Networks CN Complete Notes AKTU Or Btech 3rd Year Or Edushine Classes 8029478 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0219",
@@ -3496,13 +3496,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Networks · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/computer-networks-cn-notes-aktu-or-btech-3rd-year-or-engineering-being-or-all-units-1-5-9629983",
-    "summary": "Computer Networks CN Notes AKTU Or Btech 3rd Year Or Engineering Being Or All Units 1 5 9629983 — curated notes resource from StuHive Academic Network."
+    "summary": "Computer Networks CN Notes AKTU Or Btech 3rd Year Or Engineering Being Or All Units 1 5 9629983 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0220",
@@ -3512,13 +3512,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Networks · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/computer-networks-cn-notes-aktu-or-btech-3rd-year-or-lepic-fast-revision-or-units-1-5-2358616",
-    "summary": "Computer Networks CN Notes AKTU Or Btech 3rd Year Or Lepic Fast Revision Or Units 1 5 2358616 — curated notes resource from StuHive Academic Network."
+    "summary": "Computer Networks CN Notes AKTU Or Btech 3rd Year Or Lepic Fast Revision Or Units 1 5 2358616 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0221",
@@ -3528,13 +3528,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Networks · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/computer-networks-cn-all-solved-numericals-aktu-or-btech-3rd-year-or-multi-atoms-8565170",
-    "summary": "Computer Networks CN All Solved Numericals AKTU Or Btech 3rd Year Or Multi Atoms 8565170 — curated notes resource from StuHive Academic Network."
+    "summary": "Computer Networks CN All Solved Numericals AKTU Or Btech 3rd Year Or Multi Atoms 8565170 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0222",
@@ -3544,13 +3544,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/blockchain-notes-aktu-or-btech-3rd-year-or-multi-atoms-or-all-units-1-5-pdf-3754876",
-    "summary": "Blockchain Notes AKTU Or Btech 3rd Year Or Multi Atoms Or All Units 1 5 PDF 3754876 — curated notes resource from StuHive Academic Network."
+    "summary": "Blockchain Notes AKTU Or Btech 3rd Year Or Multi Atoms Or All Units 1 5 PDF 3754876 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0223",
@@ -3560,13 +3560,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Engineering Physics · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/engineering-physics-unit-2-electromagnetic-field-theory-7355411",
-    "summary": "Engineering Physics Unit 2 Electromagnetic Field Theory 7355411 — curated notes resource from StuHive Academic Network."
+    "summary": "Engineering Physics Unit 2 Electromagnetic Field Theory 7355411 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0224",
@@ -3576,13 +3576,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Engineering Physics · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-engineering-physics-unit-3-wave-optics-5922473",
-    "summary": "AKTU Engineering Physics Unit 3 Wave Optics 5922473 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Engineering Physics Unit 3 Wave Optics 5922473 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0225",
@@ -3592,13 +3592,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Engineering Physics · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-engineering-physics-unit-5-superconductors-and-nanomaterials-7782662",
-    "summary": "AKTU Engineering Physics Unit 5 Superconductors And Nanomaterials 7782662 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Engineering Physics Unit 5 Superconductors And Nanomaterials 7782662 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0226",
@@ -3608,13 +3608,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Engineering Chemistry · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/aktu-engineering-chemistry-unit-1-atomic-and-molecular-structure-and-chemistry-of-advanced-materials-7088628",
-    "summary": "AKTU Engineering Chemistry Unit 1 Atomic And Molecular Structure And Chemistry Of Advanced Materials 7088628 — curated notes resource from StuHive Academic Network."
+    "summary": "AKTU Engineering Chemistry Unit 1 Atomic And Molecular Structure And Chemistry Of Advanced Materials 7088628 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0227",
@@ -3624,13 +3624,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/superconductivity-chapter-9527164",
-    "summary": "Superconductivity Chapter 9527164 — curated notes resource from StuHive Academic Network."
+    "summary": "Superconductivity Chapter 9527164 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0228",
@@ -3640,13 +3640,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Data Structures · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/dsa-unit-1-8933832",
-    "summary": "DSA Unit 1 8933832 — curated notes resource from StuHive Academic Network."
+    "summary": "DSA Unit 1 8933832 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0229",
@@ -3656,13 +3656,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Data Structures · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/dsa-unit-2-7353857",
-    "summary": "DSA Unit 2 7353857 — curated notes resource from StuHive Academic Network."
+    "summary": "DSA Unit 2 7353857 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0230",
@@ -3672,13 +3672,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Data Structures · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/dsa-unit3-5469547",
-    "summary": "DSA Unit3 5469547 — curated notes resource from StuHive Academic Network."
+    "summary": "DSA Unit3 5469547 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0231",
@@ -3688,13 +3688,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Data Structures · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/dsa-unit4-3069333",
-    "summary": "DSA Unit4 3069333 — curated notes resource from StuHive Academic Network."
+    "summary": "DSA Unit4 3069333 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0232",
@@ -3704,13 +3704,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/research-paper-on-flood-prediction-using-using-gnn-and-gru-model-9247576",
-    "summary": "Research Paper On Flood Prediction Using Using Gnn And Gru Model 9247576 — curated notes resource from StuHive Academic Network."
+    "summary": "Research Paper On Flood Prediction Using Using Gnn And Gru Model 9247576 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0233",
@@ -3720,13 +3720,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Cloud Computing · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/cloud-computing-6870053",
-    "summary": "Cloud Computing 6870053 — curated notes resource from StuHive Academic Network."
+    "summary": "Cloud Computing 6870053 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0234",
@@ -3736,13 +3736,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/full-stack-development-interview-questions-and-notes-or-complete-placement-and-university-preparation-3775185",
-    "summary": "Full Stack Development Interview Questions And Notes Or Complete Placement And University Preparation 3775185 — curated notes resource from StuHive Academic Network."
+    "summary": "Full Stack Development Interview Questions And Notes Or Complete Placement And University Preparation 3775185 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0235",
@@ -3752,13 +3752,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Important Questions",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/software-project-management-spm-notes-or-quantum-series-or-aktu-complete-unit-wise-notes-and-important-topics-9463342",
-    "summary": "Software Project Management Spm Notes Or Quantum Series Or AKTU Complete Unit Wise Notes And Important Topics 9463342 — curated important questions resource from StuHive Academic Network."
+    "summary": "Software Project Management Spm Notes Or Quantum Series Or AKTU Complete Unit Wise Notes And Important Topics 9463342 — curated important questions resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0236",
@@ -3768,13 +3768,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/mysql-1549888",
-    "summary": "Mysql 1549888 — curated notes resource from StuHive Academic Network."
+    "summary": "Mysql 1549888 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0237",
@@ -3784,13 +3784,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Data Structures · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/data-structure-1275179",
-    "summary": "Data Structure 1275179 — curated notes resource from StuHive Academic Network."
+    "summary": "Data Structure 1275179 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0238",
@@ -3800,13 +3800,13 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Sc · Mathematics · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/linear-algebra-complete-handwritten-notes-or-bsc-and-msc-mathematics-9143006",
-    "summary": "Linear Algebra Complete Handwritten Notes Or Bsc And Msc Mathematics 9143006 — curated notes resource from StuHive Academic Network."
+    "summary": "Linear Algebra Complete Handwritten Notes Or Bsc And Msc Mathematics 9143006 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0239",
@@ -3816,45 +3816,45 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Computer Science & Engineering · All Universities",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "All Universities",
     "driveUrl": "https://www.stuhive.in/notes/imp-question-bank-5119460",
-    "summary": "Imp Question Bank 5119460 — curated notes resource from StuHive Academic Network."
+    "summary": "Imp Question Bank 5119460 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0240",
-    "title": "Fundamentals Of Electrical Engineering Notes AKTU Or Btech 1st Year Or Best Digital Notes Or All Units 7980424",
-    "subject": "Computer Science & Engineering",
+    "title": "Fundamentals of Electrical Engineering Notes AKTU | B.Tech 1st Year | Best Digital Notes | All Units",
+    "subject": "Fundamentals of Electrical Engineering (BEE)",
     "degree": "B.Tech",
-    "branch": "CSE / IT",
+    "branch": "All Branches",
     "semester": "All Semesters",
-    "meta": "B.Tech · Computer Science & Engineering · AKTU",
-    "size": "StuHive Note",
-    "access": "Free",
-    "price": 0,
+    "meta": "B.Tech · Fundamentals of Electrical Engineering (BEE) · AKTU",
+    "size": "Premium PDF · ₹49",
+    "access": "Premium",
+    "price": 49,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/fundamentals-of-electrical-engineering-notes-aktu-or-btech-1st-year-or-best-digital-notes-or-all-units-7980424",
-    "summary": "Fundamentals Of Electrical Engineering Notes AKTU Or Btech 1st Year Or Best Digital Notes Or All Units 7980424 — curated notes resource from StuHive Academic Network."
+    "summary": "Fundamentals of Electrical Engineering Notes AKTU | B.Tech 1st Year | Best Digital Notes | All Units — Premium Study Material (₹49)."
   },
   {
     "id": "SH0241",
-    "title": "Machine Learning Techniques Mlt Complete Notes AKTU Or All Units Or Engineering Express Or ML 7638440",
-    "subject": "Machine Learning",
+    "title": "Machine Learning Techniques (MLT) Complete Notes AKTU | All Units | Engineering Express | ML",
+    "subject": "Machine Learning (ML)",
     "degree": "B.Tech",
-    "branch": "CSE / IT",
+    "branch": "CSE",
     "semester": "All Semesters",
-    "meta": "B.Tech · Machine Learning · AKTU",
-    "size": "StuHive Note",
-    "access": "Free",
-    "price": 0,
+    "meta": "B.Tech · Machine Learning (ML) · AKTU",
+    "size": "Premium PDF · ₹39",
+    "access": "Premium",
+    "price": 39,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/machine-learning-techniques-mlt-complete-notes-aktu-or-all-units-or-engineering-express-or-ml-7638440",
-    "summary": "Machine Learning Techniques Mlt Complete Notes AKTU Or All Units Or Engineering Express Or ML 7638440 — curated notes resource from StuHive Academic Network."
+    "summary": "Machine Learning Techniques (MLT) Complete Notes AKTU | All Units | Engineering Express | ML — Premium Study Material (₹39)."
   },
   {
     "id": "SH0242",
@@ -3864,77 +3864,77 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Machine Learning · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/machine-learning-ml-complete-question-wise-notes-aktu-or-btech-or-all-units-1-5-2428268",
-    "summary": "Machine Learning ML Complete Question Wise Notes AKTU Or Btech Or All Units 1 5 2428268 — curated notes resource from StuHive Academic Network."
+    "summary": "Machine Learning ML Complete Question Wise Notes AKTU Or Btech Or All Units 1 5 2428268 — curated notes resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0243",
-    "title": "Handwritten Machine Learning ML Notes AKTU Or Btech Or All Unit 6834132",
-    "subject": "Machine Learning",
+    "title": "Handwritten Machine Learning (ML) Notes AKTU | B.Tech | All Unit",
+    "subject": "Machine Learning (ML)",
     "degree": "B.Tech",
-    "branch": "CSE / IT",
+    "branch": "CSE",
     "semester": "All Semesters",
-    "meta": "B.Tech · Machine Learning · AKTU",
-    "size": "StuHive Note",
-    "access": "Free",
-    "price": 0,
+    "meta": "B.Tech · Machine Learning (ML) · AKTU",
+    "size": "Premium PDF · ₹19",
+    "access": "Premium",
+    "price": 19,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/handwritten-machine-learning-ml-notes-aktu-or-btech-or-all-unit-6834132",
-    "summary": "Handwritten Machine Learning ML Notes AKTU Or Btech Or All Unit 6834132 — curated notes resource from StuHive Academic Network."
+    "summary": "Handwritten Machine Learning (ML) Notes AKTU | B.Tech | All Unit — Premium Study Material (₹19)."
   },
   {
     "id": "SH0244",
-    "title": "Machine Learning ML Notes AKTU Or Btech Or Coreconcepts Engineering Or All Units 6866508",
-    "subject": "Machine Learning",
+    "title": "Machine Learning (ML) Notes AKTU | B.Tech | Coreconcepts engineering | All Units",
+    "subject": "Machine Learning (ML)",
     "degree": "B.Tech",
-    "branch": "CSE / IT",
+    "branch": "CSE",
     "semester": "All Semesters",
-    "meta": "B.Tech · Machine Learning · AKTU",
-    "size": "StuHive Note",
-    "access": "Free",
-    "price": 0,
+    "meta": "B.Tech · Machine Learning (ML) · AKTU",
+    "size": "Premium PDF · ₹19",
+    "access": "Premium",
+    "price": 19,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/machine-learning-ml-notes-aktu-or-btech-or-coreconcepts-engineering-or-all-units-6866508",
-    "summary": "Machine Learning ML Notes AKTU Or Btech Or Coreconcepts Engineering Or All Units 6866508 — curated notes resource from StuHive Academic Network."
+    "summary": "Machine Learning (ML) Notes AKTU | B.Tech | Coreconcepts engineering | All Units — Premium Study Material (₹19)."
   },
   {
     "id": "SH0245",
-    "title": "Machine Learning ML Unit 1 Notes AKTU Or Btech Or Handwritten 7229965",
-    "subject": "Machine Learning",
+    "title": "Machine Learning (ML) Unit 1 Notes AKTU | B.Tech | Handwritten",
+    "subject": "Machine Learning (ML)",
     "degree": "B.Tech",
-    "branch": "CSE / IT",
+    "branch": "CSE",
     "semester": "All Semesters",
-    "meta": "B.Tech · Machine Learning · AKTU",
-    "size": "StuHive Note",
-    "access": "Free",
-    "price": 0,
+    "meta": "B.Tech · Machine Learning (ML) · AKTU",
+    "size": "Premium PDF · ₹19",
+    "access": "Premium",
+    "price": 19,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/machine-learning-ml-unit-1-notes-aktu-or-btech-or-handwritten-7229965",
-    "summary": "Machine Learning ML Unit 1 Notes AKTU Or Btech Or Handwritten 7229965 — curated notes resource from StuHive Academic Network."
+    "summary": "Machine Learning (ML) Unit 1 Notes AKTU | B.Tech | Handwritten — Premium Study Material (₹19)."
   },
   {
     "id": "SH0246",
-    "title": "Machine Learning ML Unit 2 Notes AKTU Or Btech Or Handwritten 9908012",
-    "subject": "Machine Learning",
+    "title": "Machine Learning (ML) Unit 2 Notes AKTU | B.Tech | Handwritten",
+    "subject": "Machine Learning (ML)",
     "degree": "B.Tech",
-    "branch": "CSE / IT",
+    "branch": "CSE",
     "semester": "All Semesters",
-    "meta": "B.Tech · Machine Learning · AKTU",
-    "size": "StuHive Note",
-    "access": "Free",
-    "price": 0,
+    "meta": "B.Tech · Machine Learning (ML) · AKTU",
+    "size": "Premium PDF · ₹19",
+    "access": "Premium",
+    "price": 19,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/machine-learning-ml-unit-2-notes-aktu-or-btech-or-handwritten-9908012",
-    "summary": "Machine Learning ML Unit 2 Notes AKTU Or Btech Or Handwritten 9908012 — curated notes resource from StuHive Academic Network."
+    "summary": "Machine Learning (ML) Unit 2 Notes AKTU | B.Tech | Handwritten — Premium Study Material (₹19)."
   },
   {
     "id": "SH0247",
@@ -3944,76 +3944,76 @@ window.CC_STUHIVE_NOTES = [
     "branch": "CSE / IT",
     "semester": "All Semesters",
     "meta": "B.Tech · Machine Learning · AKTU",
-    "size": "StuHive Note",
+    "size": "PDF Note",
     "access": "Free",
     "price": 0,
     "type": "PYQ",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/machine-learning-ml-original-aktu-question-papers-or-pyq-2021-to-2024-or-unsolved-or-ml-pyq-6567314",
-    "summary": "Machine Learning ML Original AKTU Question Papers Or PYQ 2021 To 2024 Or Unsolved Or ML PYQ 6567314 — curated pyq resource from StuHive Academic Network."
+    "summary": "Machine Learning ML Original AKTU Question Papers Or PYQ 2021 To 2024 Or Unsolved Or ML PYQ 6567314 — curated pyq resource on CrazyCoding Study Hub."
   },
   {
     "id": "SH0248",
-    "title": "Machine Learning ML Complete Notes AKTU Or Btech Or Tech Master Edu Or Visuals And Real Life Examples 6798542",
-    "subject": "Machine Learning",
+    "title": "Machine Learning (ML) Complete Notes AKTU | B.Tech | Tech Master Edu | Visuals & Real-Life Examples",
+    "subject": "Machine Learning (ML)",
     "degree": "B.Tech",
-    "branch": "CSE / IT",
+    "branch": "CSE",
     "semester": "All Semesters",
-    "meta": "B.Tech · Machine Learning · AKTU",
-    "size": "StuHive Note",
-    "access": "Free",
-    "price": 0,
+    "meta": "B.Tech · Machine Learning (ML) · AKTU",
+    "size": "Premium PDF · ₹39",
+    "access": "Premium",
+    "price": 39,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/machine-learning-ml-complete-notes-aktu-or-btech-or-tech-master-edu-or-visuals-and-real-life-examples-6798542",
-    "summary": "Machine Learning ML Complete Notes AKTU Or Btech Or Tech Master Edu Or Visuals And Real Life Examples 6798542 — curated notes resource from StuHive Academic Network."
+    "summary": "Machine Learning (ML) Complete Notes AKTU | B.Tech | Tech Master Edu | Visuals & Real-Life Examples — Premium Study Material (₹39)."
   },
   {
     "id": "SH0249",
-    "title": "Artificial Intelligence AI Complete Notes AKTU Or Btech Or All Units 1 5 PDF Download 7631415",
+    "title": "Artificial Intelligence (AI) Complete Notes AKTU | B.Tech | All Units 1-5 PDF Download",
     "subject": "Artificial Intelligence",
     "degree": "B.Tech",
-    "branch": "CSE / IT",
+    "branch": "CSE",
     "semester": "All Semesters",
     "meta": "B.Tech · Artificial Intelligence · AKTU",
-    "size": "StuHive Note",
-    "access": "Free",
-    "price": 0,
+    "size": "Premium PDF · ₹49",
+    "access": "Premium",
+    "price": 49,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/artificial-intelligence-ai-complete-notes-aktu-or-btech-or-all-units-1-5-pdf-download-7631415",
-    "summary": "Artificial Intelligence AI Complete Notes AKTU Or Btech Or All Units 1 5 PDF Download 7631415 — curated notes resource from StuHive Academic Network."
+    "summary": "Artificial Intelligence (AI) Complete Notes AKTU | B.Tech | All Units 1-5 PDF Download — Premium Study Material (₹49)."
   },
   {
     "id": "SH0250",
-    "title": "Engineering Chemistry Notes AKTU Or Btech 1st Year Or All Units 1 5 PDF 1563757",
-    "subject": "Engineering Chemistry",
+    "title": "Engineering Chemistry Notes AKTU | B.Tech 1st Year | All Units 1-5 PDF",
+    "subject": "Engineering Chemistry (EChem)",
     "degree": "B.Tech",
-    "branch": "CSE / IT",
+    "branch": "All Branches",
     "semester": "All Semesters",
-    "meta": "B.Tech · Engineering Chemistry · AKTU",
-    "size": "StuHive Note",
-    "access": "Free",
-    "price": 0,
+    "meta": "B.Tech · Engineering Chemistry (EChem) · AKTU",
+    "size": "Premium PDF · ₹49",
+    "access": "Premium",
+    "price": 49,
     "type": "Notes",
     "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/engineering-chemistry-notes-aktu-or-btech-1st-year-or-all-units-1-5-pdf-1563757",
-    "summary": "Engineering Chemistry Notes AKTU Or Btech 1st Year Or All Units 1 5 PDF 1563757 — curated notes resource from StuHive Academic Network."
+    "summary": "Engineering Chemistry Notes AKTU | B.Tech 1st Year | All Units 1-5 PDF — Premium Study Material (₹49)."
   },
   {
     "id": "SH0251",
-    "title": "Blockchain Unit 1 Notes 1822767",
-    "subject": "Computer Science & Engineering",
+    "title": "Blockchain Unit -1 notes",
+    "subject": "Blockchain",
     "degree": "B.Tech",
-    "branch": "CSE / IT",
+    "branch": "CSE",
     "semester": "All Semesters",
-    "meta": "B.Tech · Computer Science & Engineering · All Universities",
-    "size": "StuHive Note",
-    "access": "Free",
-    "price": 0,
+    "meta": "B.Tech · Blockchain · AKTU",
+    "size": "Premium PDF · ₹55",
+    "access": "Premium",
+    "price": 55,
     "type": "Notes",
-    "university": "All Universities",
+    "university": "AKTU",
     "driveUrl": "https://www.stuhive.in/notes/blockchain-unit-1-notes-1822767",
-    "summary": "Blockchain Unit 1 Notes 1822767 — curated notes resource from StuHive Academic Network."
+    "summary": "Blockchain Unit -1 notes — Premium Study Material (₹55)."
   }
 ];
