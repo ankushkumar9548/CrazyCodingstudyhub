@@ -4,24 +4,15 @@
  * through the authenticated Google Apps Script backend (Code.gs).
  */
 window.CC_SHEETS_API = (function () {
-  async function callBackend(action, payload = {}) {
+  async function postToAppsScript(bodyObj) {
     const cfg = window.CC_BACKEND_CONFIG;
     if (!cfg || !cfg.isSheetsConfigured()) {
       return { ok: false, unconfigured: true, error: 'Google Apps Script URL not configured in js/backend-config.js' };
     }
-    if (!window.CC_FIREBASE_AUTH || typeof window.CC_FIREBASE_AUTH.getIdToken !== 'function') {
-      return { ok: false, unconfigured: true, error: 'Firebase Auth module not loaded' };
-    }
-
-    const idToken = await window.CC_FIREBASE_AUTH.getIdToken();
-    if (!idToken) {
-      return { ok: false, unauthenticated: true, error: 'User is not signed in with Firebase Auth' };
-    }
-
     const res = await fetch(cfg.appsScriptUrl.trim(), {
       method: 'POST',
       headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-      body: JSON.stringify({ action, idToken, payload })
+      body: JSON.stringify(bodyObj)
     });
     if (!res.ok) {
       throw new Error(`Apps Script HTTP ${res.status}`);
@@ -29,11 +20,25 @@ window.CC_SHEETS_API = (function () {
     return await res.json();
   }
 
+  async function callPublic(action, payload = {}) {
+    return await postToAppsScript({ action, payload });
+  }
+
+  async function callBackend(action, payload = {}) {
+    const sessionToken = window.CC_AUTH && typeof window.CC_AUTH.getSessionToken === 'function'
+      ? window.CC_AUTH.getSessionToken()
+      : '';
+    if (!sessionToken) {
+      return { ok: false, unauthenticated: true, error: 'Please sign in first.' };
+    }
+    return await postToAppsScript({ action, sessionToken, payload });
+  }
+
   return {
+    callPublic,
     callBackend,
     getStudentState: () => callBackend('getStudentState', {}),
     syncStudentProfile: (profile) => callBackend('syncStudentProfile', profile),
-    recordLoginActivity: (info) => callBackend('recordLoginActivity', info),
     recordPayment: (payment) => callBackend('recordPayment', payment),
     recordSubscription: (sub) => callBackend('recordSubscription', sub),
     recordDownload: (dl) => callBackend('recordDownload', dl),
@@ -44,6 +49,12 @@ window.CC_SHEETS_API = (function () {
     verifyPayment: (data) => callBackend('verifyPayment', data),
     getAdminLogs: () => callBackend('getAdminLogs', {}),
     listAllRequests: () => callBackend('listAllRequests', {}),
-    listAllPayments: () => callBackend('listAllPayments', {})
+    listAllPayments: () => callBackend('listAllPayments', {}),
+    getPaymentScreenshot: (paymentId) => callBackend('getPaymentScreenshot', { paymentId }),
+    getAuthorizedPdf: (noteId) => callBackend('getAuthorizedPdf', { noteId }),
+    grantPaidAccess: (data) => callBackend('grantPaidAccess', data),
+    revokePaidAccess: (data) => callBackend('revokePaidAccess', data),
+    listPaidAccess: () => callBackend('listPaidAccess', {}),
+    verifyBackendHealth: () => callBackend('verifyBackendHealth', {})
   };
 })();

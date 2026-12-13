@@ -2237,8 +2237,9 @@ window.CC_STUHIVE_NOTES = [
     "price": 10,
     "type": "Notes",
     "university": "AKTU",
-    "driveUrl": "https://www.stuhive.in/notes/artificial-intelligence-notes-unit-3-ai-notes-aktu-btech-cse-6079",
-    "summary": "Artificial Intelligence notes | Unit 3 | Ai notes aktu | Btech Cse — Premium Study Material (₹10)."
+    "driveUrl": "",
+    "summary": "Artificial Intelligence notes | Unit 3 | Ai notes aktu | Btech Cse — Premium Study Material (₹10).",
+    "protected": true
   },
   {
     "id": "SH0141",
@@ -3837,8 +3838,9 @@ window.CC_STUHIVE_NOTES = [
     "price": 49,
     "type": "Notes",
     "university": "AKTU",
-    "driveUrl": "https://www.stuhive.in/notes/fundamentals-of-electrical-engineering-notes-aktu-or-btech-1st-year-or-best-digital-notes-or-all-units-7980424",
-    "summary": "Fundamentals of Electrical Engineering Notes AKTU | B.Tech 1st Year | Best Digital Notes | All Units — Premium Study Material (₹49)."
+    "driveUrl": "",
+    "summary": "Fundamentals of Electrical Engineering Notes AKTU | B.Tech 1st Year | Best Digital Notes | All Units — Premium Study Material (₹49).",
+    "protected": true
   },
   {
     "id": "SH0241",
@@ -3853,8 +3855,9 @@ window.CC_STUHIVE_NOTES = [
     "price": 39,
     "type": "Notes",
     "university": "AKTU",
-    "driveUrl": "https://www.stuhive.in/notes/machine-learning-techniques-mlt-complete-notes-aktu-or-all-units-or-engineering-express-or-ml-7638440",
-    "summary": "Machine Learning Techniques (MLT) Complete Notes AKTU | All Units | Engineering Express | ML — Premium Study Material (₹39)."
+    "driveUrl": "",
+    "summary": "Machine Learning Techniques (MLT) Complete Notes AKTU | All Units | Engineering Express | ML — Premium Study Material (₹39).",
+    "protected": true
   },
   {
     "id": "SH0242",
@@ -3885,8 +3888,9 @@ window.CC_STUHIVE_NOTES = [
     "price": 19,
     "type": "Notes",
     "university": "AKTU",
-    "driveUrl": "https://www.stuhive.in/notes/handwritten-machine-learning-ml-notes-aktu-or-btech-or-all-unit-6834132",
-    "summary": "Handwritten Machine Learning (ML) Notes AKTU | B.Tech | All Unit — Premium Study Material (₹19)."
+    "driveUrl": "",
+    "summary": "Handwritten Machine Learning (ML) Notes AKTU | B.Tech | All Unit — Premium Study Material (₹19).",
+    "protected": true
   },
   {
     "id": "SH0244",
@@ -3901,8 +3905,9 @@ window.CC_STUHIVE_NOTES = [
     "price": 19,
     "type": "Notes",
     "university": "AKTU",
-    "driveUrl": "https://www.stuhive.in/notes/machine-learning-ml-notes-aktu-or-btech-or-coreconcepts-engineering-or-all-units-6866508",
-    "summary": "Machine Learning (ML) Notes AKTU | B.Tech | Coreconcepts engineering | All Units — Premium Study Material (₹19)."
+    "driveUrl": "",
+    "summary": "Machine Learning (ML) Notes AKTU | B.Tech | Coreconcepts engineering | All Units — Premium Study Material (₹19).",
+    "protected": true
   },
   {
     "id": "SH0245",
@@ -3917,8 +3922,9 @@ window.CC_STUHIVE_NOTES = [
     "price": 19,
     "type": "Notes",
     "university": "AKTU",
-    "driveUrl": "https://www.stuhive.in/notes/machine-learning-ml-unit-1-notes-aktu-or-btech-or-handwritten-7229965",
-    "summary": "Machine Learning (ML) Unit 1 Notes AKTU | B.Tech | Handwritten — Premium Study Material (₹19)."
+    "driveUrl": "",
+    "summary": "Machine Learning (ML) Unit 1 Notes AKTU | B.Tech | Handwritten — Premium Study Material (₹19).",
+    "protected": true
   },
   {
     "id": "SH0246",
@@ -3933,8 +3939,9 @@ window.CC_STUHIVE_NOTES = [
     "price": 19,
     "type": "Notes",
     "university": "AKTU",
-    "driveUrl": "https://www.stuhive.in/notes/machine-learning-ml-unit-2-notes-aktu-or-btech-or-handwritten-9908012",
-    "summary": "Machine Learning (ML) Unit 2 Notes AKTU | B.Tech | Handwritten — Premium Study Material (₹19)."
+    "driveUrl": "",
+    "summary": "Machine Learning (ML) Unit 2 Notes AKTU | B.Tech | Handwritten — Premium Study Material (₹19).",
+    "protected": true
   },
   {
     "id": "SH0247",
@@ -3965,8 +3972,9 @@ window.CC_STUHIVE_NOTES = [
     "price": 39,
     "type": "Notes",
     "university": "AKTU",
-    "driveUrl": "https://www.stuhive.in/notes/machine-learning-ml-complete-notes-aktu-or-btech-or-tech-master-edu-or-visuals-and-real-life-examples-6798542",
-    "summary": "Machine Learning (ML) Complete Notes AKTU | B.Tech | Tech Master Edu | Visuals & Real-Life Examples — Premium Study Material (₹39)."
+    "driveUrl": "",
+    "summary": "Machine Learning (ML) Complete Notes AKTU | B.Tech | Tech Master Edu | Visuals & Real-Life Examples — Premium Study Material (₹39).",
+    "protected": true
   },
   {
     "id": "SH0249",
@@ -3981,8 +3989,9 @@ window.CC_STUHIVE_NOTES = [
     "price": 49,
     "type": "Notes",
     "university": "AKTU",
-    "driveUrl": "https://www.stuhive.in/notes/artificial-intelligence-ai-complete-notes-aktu-or-btech-or-all-units-1-5-pdf-download-7631415",
-    "summary": "Artificial Intelligence (AI) Complete Notes AKTU | B.Tech | All Units 1-5 PDF Download — Premium Study Material (₹49)."
+    "driveUrl": "",
+    "summary": "Artificial Intelligence (AI) Complete Notes AKTU | B.Tech | All Units 1-5 PDF Download — Premium Study Material (₹49).",
+    "protected": true
   },
   {
     "id": "SH0250",
@@ -3997,8 +4006,9 @@ window.CC_STUHIVE_NOTES = [
     "price": 49,
     "type": "Notes",
     "university": "AKTU",
-    "driveUrl": "https://www.stuhive.in/notes/engineering-chemistry-notes-aktu-or-btech-1st-year-or-all-units-1-5-pdf-1563757",
-    "summary": "Engineering Chemistry Notes AKTU | B.Tech 1st Year | All Units 1-5 PDF — Premium Study Material (₹49)."
+    "driveUrl": "",
+    "summary": "Engineering Chemistry Notes AKTU | B.Tech 1st Year | All Units 1-5 PDF — Premium Study Material (₹49).",
+    "protected": true
   },
   {
     "id": "SH0251",
@@ -4013,7 +4023,8 @@ window.CC_STUHIVE_NOTES = [
     "price": 55,
     "type": "Notes",
     "university": "AKTU",
-    "driveUrl": "https://www.stuhive.in/notes/blockchain-unit-1-notes-1822767",
-    "summary": "Blockchain Unit -1 notes — Premium Study Material (₹55)."
+    "driveUrl": "",
+    "summary": "Blockchain Unit -1 notes — Premium Study Material (₹55).",
+    "protected": true
   }
 ];

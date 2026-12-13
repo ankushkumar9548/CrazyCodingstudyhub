@@ -150,18 +150,65 @@ window.CC_UTILS = (function () {
     return url;
   }
 
-  function downloadNote(noteId) {
+  async function downloadNote(noteId) {
     const state = getState();
     const note = getAllResources().find(n => n.id === noteId);
     if (!note) return;
 
+    const isPaid = note.access === 'Premium' && Number(note.price) > 0;
+
     if (!isNoteUnlocked(note)) {
       if (!state.cartItems.some(c => c.id === note.id)) {
-        state.cartItems.push({ id: note.id, title: note.title, meta: note.meta, price: note.price || 10, type: note.type || 'Note', driveUrl: note.driveUrl || '' });
+        state.cartItems.push({ id: note.id, title: note.title, meta: note.meta, price: note.price || 10, type: note.type || 'Note', driveUrl: '' });
         saveState(state);
         updateHeaderBadges();
       }
       window.location.href = resolveUrl(`pages/cart.html?pay=${encodeURIComponent(note.id)}`);
+      return;
+    }
+
+    if (isPaid) {
+      if (!window.CC_SHEETS_API || !window.CC_BACKEND_CONFIG?.isSheetsConfigured()) {
+        showToast('Backend not configured: Paid PDF downloads require Google Apps Script authorization.', 'warning');
+        return;
+      }
+      try {
+        showToast(`Authorizing "${note.title}"...`, 'info');
+        const res = await window.CC_SHEETS_API.getAuthorizedPdf(note.id);
+        if (!res || !res.ok || !res.data?.base64Data) {
+          const errMsg = String((res && res.error) || 'Access denied: Active verified payment required.');
+          const friendly = errMsg.includes('PDF_TOO_LARGE')
+            ? 'This PDF exceeds the 25 MB secure delivery limit. Please contact admin for split files.'
+            : errMsg;
+          showToast(friendly, 'warning');
+          return;
+        }
+        const byteChars = atob(res.data.base64Data);
+        if (byteChars.length > 25 * 1024 * 1024) {
+          showToast('PDF exceeds the 25 MB maximum download size.', 'warning');
+          return;
+        }
+        const bytes = new Uint8Array(byteChars.length);
+        for (let i = 0; i < byteChars.length; i++) bytes[i] = byteChars.charCodeAt(i);
+        const blob = new Blob([bytes], { type: res.data.mimeType || 'application/pdf' });
+        const blobUrl = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = blobUrl;
+        a.download = res.data.fileName || `${note.id}.pdf`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(blobUrl), 5000);
+        if (!state.downloadedNoteIds.includes(noteId)) {
+          state.downloadedNoteIds.push(noteId);
+          state.stats.downloads += 1;
+          saveState(state);
+        }
+        showToast(`Downloading "${note.title}"...`, 'success');
+        updateHeaderBadges();
+      } catch (err) {
+        showToast(err.message || 'Could not authorize PDF download.', 'warning');
+      }
       return;
     }
 

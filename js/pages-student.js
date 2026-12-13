@@ -44,6 +44,44 @@ function initDashboardPage() {
       </div>
     `).join('');
   }
+
+  const paidWrap = el('dashPaidNotesWrap');
+  if (paidWrap) {
+    const esc = CC_UTILS.escapeHtml;
+    const unlockedIds = state.unlockedNoteIds || [];
+    const allRes = CC_UTILS.getAllResources();
+    const approvedNotes = unlockedIds.map(id => allRes.find(r => r.id === id)).filter(Boolean);
+    const payments = state.myPayments || [];
+
+    const approvedHtml = approvedNotes.map(n => `
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 p-3 rounded-3 border border-success mb-2">
+        <div>
+          <span class="badge bg-success me-2">Approved</span>
+          <span class="fw-bold small">${esc(n.title)}</span>
+          <div class="text-secondary" style="font-size:0.75rem;">${esc(n.meta || '')}</div>
+        </div>
+        <div class="d-flex gap-2">
+          <a href="pdf-viewer.html?id=${encodeURIComponent(n.id)}" class="btn btn-sm btn-cc-outline">View PDF</a>
+          <button type="button" class="btn btn-sm btn-cc-primary" onclick="CC_UTILS.downloadNote('${esc(n.id)}')"><i class="bi bi-download me-1"></i>Download PDF</button>
+        </div>
+      </div>
+    `).join('');
+
+    const pendingOrRejectedHtml = payments
+      .filter(p => p.status !== 'verified')
+      .map(p => `
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 p-3 rounded-3 border mb-2" style="border-color: var(--cc-border) !important;">
+          <div>
+            <span class="badge ${p.status === 'rejected' ? 'bg-danger' : 'bg-warning text-dark'} me-2">${esc(p.status)}</span>
+            <span class="fw-bold small">${esc(p.noteTitle || p.paymentId)}</span>
+            <div class="text-secondary" style="font-size:0.75rem;">UTR: ${esc(p.utr)} · ₹${Number(p.amount) || 0}${p.rejectionReason ? ` · Reason: ${esc(p.rejectionReason)}` : ''}</div>
+          </div>
+          <span class="badge bg-secondary-subtle text-secondary"><i class="bi bi-lock-fill me-1"></i>Locked</span>
+        </div>
+      `).join('');
+
+    paidWrap.innerHTML = (approvedHtml + pendingOrRejectedHtml) || '<div class="text-secondary small py-2">No paid note purchases yet. All 1,602 free notes are unlocked for you!</div>';
+  }
 }
 
 function initMyCoursesPage() {
@@ -197,10 +235,59 @@ function initCartPage() {
   const upiLinkEl = document.getElementById('cartUpiDeepLink');
   const waBtn = document.getElementById('cartWhatsappPayBtn');
   const utrInput = document.getElementById('cartUtrInput');
+  const screenshotInput = document.getElementById('cartScreenshotInput');
+  const screenshotPreview = document.getElementById('cartScreenshotPreview');
+  const confirmBox = document.getElementById('cartSubmissionConfirm');
   const checkoutBtn = document.getElementById('cartCheckoutBtn');
   const unlockedWrap = document.getElementById('unlockedDownloadsWrap');
   const unlockedList = document.getElementById('unlockedDownloadsList');
   if (!listEl) return;
+
+  const ALLOWED_SCREENSHOT_TYPES = ['image/jpeg', 'image/png', 'image/webp'];
+  const MAX_SCREENSHOT_BYTES = 5 * 1024 * 1024;
+  let isSubmittingPayment = false;
+
+  const validateScreenshotFile = (file) => {
+    if (!file) return 'Please upload your payment screenshot (JPG, JPEG, PNG, or WEBP).';
+    const extOk = /\.(jpe?g|png|webp)$/i.test(file.name || '');
+    const mimeOk = ALLOWED_SCREENSHOT_TYPES.includes(file.type);
+    if (!extOk || !mimeOk) {
+      return 'Invalid file type. Only JPG, JPEG, PNG, and WEBP images are allowed.';
+    }
+    if (file.size > MAX_SCREENSHOT_BYTES) {
+      return 'Screenshot exceeds 5 MB maximum file size.';
+    }
+    return '';
+  };
+
+  const readFileAsBase64 = (file) => new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => {
+      const result = String(reader.result || '');
+      const commaIdx = result.indexOf(',');
+      resolve(commaIdx !== -1 ? result.slice(commaIdx + 1) : result);
+    };
+    reader.onerror = () => reject(new Error('Failed to read screenshot file.'));
+    reader.readAsDataURL(file);
+  });
+
+  screenshotInput?.addEventListener('change', () => {
+    const file = screenshotInput.files && screenshotInput.files[0];
+    if (!file) {
+      if (screenshotPreview) screenshotPreview.textContent = 'Accepted: JPG, JPEG, PNG, WEBP · Max 5 MB';
+      return;
+    }
+    const err = validateScreenshotFile(file);
+    if (err) {
+      CC_UTILS.showToast(err, 'warning');
+      screenshotInput.value = '';
+      if (screenshotPreview) screenshotPreview.textContent = 'Accepted: JPG, JPEG, PNG, WEBP · Max 5 MB';
+      return;
+    }
+    if (screenshotPreview) {
+      screenshotPreview.textContent = `Selected: ${file.name} (${(file.size / (1024 * 1024)).toFixed(2)} MB)`;
+    }
+  });
 
   initQrUploader('cartQrImg', 'qrUploadInput');
 
@@ -278,6 +365,7 @@ function initCartPage() {
   };
 
   checkoutBtn?.addEventListener('click', async () => {
+    if (isSubmittingPayment) return;
     const state = CC_UTILS.getState();
     if (!state.cartItems.length) {
       CC_UTILS.showToast('Your cart is empty.', 'warning');
@@ -290,33 +378,58 @@ function initCartPage() {
       return;
     }
 
-    if (!window.CC_BACKEND_CONFIG?.isFirebaseConfigured() || !window.CC_BACKEND_CONFIG?.isSheetsConfigured()) {
-      CC_UTILS.showToast('Backend not configured: Configure Firebase Auth & Google Apps Script in js/backend-config.js to verify payments.', 'warning');
+    const file = screenshotInput?.files && screenshotInput.files[0];
+    const fileErr = validateScreenshotFile(file);
+    if (fileErr) {
+      CC_UTILS.showToast(fileErr, 'warning');
+      screenshotInput?.focus();
+      return;
+    }
+
+    if (!window.CC_BACKEND_CONFIG?.isSheetsConfigured()) {
+      CC_UTILS.showToast('Backend not configured: Configure Google Apps Script URL in js/backend-config.js to submit payment proofs.', 'warning');
       return;
     }
 
     const totalAmount = state.cartItems.reduce((sum, i) => sum + (Number(i.price) || 10), 0);
+    isSubmittingPayment = true;
     try {
       checkoutBtn.disabled = true;
+      const base64Data = await readFileAsBase64(file);
       const res = await window.CC_SHEETS_API.recordPayment({
         type: 'note_purchase',
         utr,
         amount: totalAmount,
-        items: state.cartItems.map(i => ({ id: i.id, title: i.title, price: i.price || 10 }))
+        items: state.cartItems.map(i => ({ id: i.id, title: i.title, price: i.price || 10 })),
+        screenshot: {
+          fileName: file.name,
+          mimeType: file.type,
+          fileSize: file.size,
+          base64Data
+        }
       });
       if (!res || !res.ok) {
         CC_UTILS.showToast((res && res.error) || 'Please sign in first to submit payment for verification.', 'warning');
         return;
       }
+
+      const paymentId = res.data?.paymentId || 'SUBMITTED';
       state.cartItems = [];
       CC_UTILS.saveState(state);
       CC_UTILS.updateHeaderBadges();
       if (utrInput) utrInput.value = '';
-      CC_UTILS.showToast('Payment submitted (pending verification). Access unlocks automatically once verified by admin.', 'info');
+      if (screenshotInput) screenshotInput.value = '';
+      if (screenshotPreview) screenshotPreview.textContent = 'Accepted: JPG, JPEG, PNG, WEBP · Max 5 MB';
+      if (confirmBox) {
+        confirmBox.classList.remove('d-none');
+        confirmBox.innerHTML = `<strong>Payment Submitted (${CC_UTILS.escapeHtml(paymentId)})</strong><br>Status: <span class="badge bg-warning text-dark">pending_verification</span><br>UTR: <code>${CC_UTILS.escapeHtml(utr)}</code>. Access unlocks once an admin verifies your UPI transaction. You may also forward the screenshot via the WhatsApp button above.`;
+      }
+      CC_UTILS.showToast('Payment proof submitted (pending_verification).', 'success');
       render();
     } catch (err) {
       CC_UTILS.showToast(err.message || 'Payment submission failed.', 'warning');
     } finally {
+      isSubmittingPayment = false;
       checkoutBtn.disabled = false;
     }
   });
@@ -353,8 +466,8 @@ function initPremiumPage() {
 
   grid.querySelectorAll('[data-plan]').forEach(btn => {
     btn.addEventListener('click', async () => {
-      if (!window.CC_BACKEND_CONFIG?.isFirebaseConfigured() || !window.CC_BACKEND_CONFIG?.isSheetsConfigured()) {
-        CC_UTILS.showToast('Backend not configured: Configure Firebase Auth & Google Apps Script in js/backend-config.js to request Premium.', 'warning');
+      if (!window.CC_BACKEND_CONFIG?.isSheetsConfigured()) {
+        CC_UTILS.showToast('Backend not configured: Configure Google Apps Script URL in js/backend-config.js to request Premium.', 'warning');
         return;
       }
       const planId = btn.dataset.plan;
@@ -379,63 +492,34 @@ function initPremiumPage() {
 
 function initLoginPage() {
   const form = document.getElementById('loginForm');
-  const googleBtn = document.getElementById('googleSignInBtn');
-  const sendOtpForm = document.getElementById('phoneOtpSendForm');
-  const verifyOtpForm = document.getElementById('phoneOtpVerifyForm');
 
   form?.addEventListener('submit', async (e) => {
     e.preventDefault();
     const email = form.email.value.trim();
     const password = form.password.value;
     try {
-      await CC_FIREBASE_AUTH.signInWithEmail(email, password);
-      CC_UTILS.showToast('Signed in via Firebase Auth!', 'success');
+      await CC_AUTH.signInWithEmail(email, password);
+      CC_UTILS.showToast('Signed in successfully!', 'success');
       setTimeout(() => { window.location.href = '../index.html'; }, 500);
     } catch (err) {
       CC_UTILS.showToast(err.message || 'Sign-in failed.', 'warning');
     }
   });
 
-  googleBtn?.addEventListener('click', async () => {
-    try {
-      await CC_FIREBASE_AUTH.signInWithGoogle();
+  CC_AUTH.initGoogleButton(
+    'googleSignInBtnContainer',
+    () => {
       CC_UTILS.showToast('Signed in with Google!', 'success');
       setTimeout(() => { window.location.href = '../index.html'; }, 500);
-    } catch (err) {
+    },
+    (err) => {
       CC_UTILS.showToast(err.message || 'Google sign-in failed.', 'warning');
     }
-  });
-
-  sendOtpForm?.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const phone = document.getElementById('loginPhoneInput')?.value.trim();
-    if (!phone) return;
-    try {
-      await CC_FIREBASE_AUTH.sendPhoneOtp(phone, 'ccRecaptchaContainer');
-      verifyOtpForm?.classList.remove('d-none');
-      CC_UTILS.showToast('OTP sent to ' + phone, 'success');
-    } catch (err) {
-      CC_UTILS.showToast(err.message || 'Failed to send OTP.', 'warning');
-    }
-  });
-
-  verifyOtpForm?.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const code = document.getElementById('loginOtpCodeInput')?.value.trim();
-    if (!code) return;
-    try {
-      await CC_FIREBASE_AUTH.verifyPhoneOtp(code);
-      CC_UTILS.showToast('Mobile OTP verified! Signed in.', 'success');
-      setTimeout(() => { window.location.href = '../index.html'; }, 500);
-    } catch (err) {
-      CC_UTILS.showToast(err.message || 'Invalid OTP.', 'warning');
-    }
-  });
+  );
 }
 
 function initRegisterPage() {
   const form = document.getElementById('registerForm');
-  const googleBtn = document.getElementById('googleSignInBtn');
 
   form?.addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -444,35 +528,54 @@ function initRegisterPage() {
     const degree = form.degree.value;
     const password = form.password.value;
     try {
-      await CC_FIREBASE_AUTH.registerWithEmail({ name, email, password, degree });
-      CC_UTILS.showToast('Account created & synced to Google Sheets!', 'success');
+      await CC_AUTH.registerWithEmail({ name, email, password, degree });
+      CC_UTILS.showToast('Account created & saved to Google Sheets!', 'success');
       setTimeout(() => { window.location.href = '../index.html'; }, 700);
     } catch (err) {
       CC_UTILS.showToast(err.message || 'Registration failed.', 'warning');
     }
   });
 
-  googleBtn?.addEventListener('click', async () => {
-    try {
-      await CC_FIREBASE_AUTH.signInWithGoogle();
+  CC_AUTH.initGoogleButton(
+    'googleSignInBtnContainer',
+    () => {
       CC_UTILS.showToast('Signed in with Google!', 'success');
       setTimeout(() => { window.location.href = '../index.html'; }, 500);
-    } catch (err) {
+    },
+    (err) => {
       CC_UTILS.showToast(err.message || 'Google sign-in failed.', 'warning');
     }
-  });
+  );
 }
 
 function initForgotPage() {
   const form = document.getElementById('forgotForm');
+  const confirmForm = document.getElementById('forgotConfirmForm');
+  let targetEmail = '';
+
   form?.addEventListener('submit', async (e) => {
     e.preventDefault();
-    const email = form.email.value.trim();
+    targetEmail = form.email.value.trim();
     try {
-      await CC_FIREBASE_AUTH.sendPasswordReset(email);
-      CC_UTILS.showToast('Password reset email sent to ' + email, 'success');
+      const res = await CC_AUTH.requestPasswordReset(targetEmail);
+      CC_UTILS.showToast(res.message || 'Reset code sent to ' + targetEmail, 'success');
+      confirmForm?.classList.remove('d-none');
     } catch (err) {
-      CC_UTILS.showToast(err.message || 'Could not send reset email.', 'warning');
+      CC_UTILS.showToast(err.message || 'Could not send reset code.', 'warning');
+    }
+  });
+
+  confirmForm?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const code = document.getElementById('resetCodeInput')?.value.trim();
+    const newPassword = document.getElementById('resetNewPasswordInput')?.value || '';
+    const email = targetEmail || form?.email?.value.trim();
+    try {
+      await CC_AUTH.confirmPasswordReset(email, code, newPassword);
+      CC_UTILS.showToast('Password updated! Please sign in with your new password.', 'success');
+      setTimeout(() => { window.location.href = 'login.html'; }, 800);
+    } catch (err) {
+      CC_UTILS.showToast(err.message || 'Could not reset password.', 'warning');
     }
   });
 }

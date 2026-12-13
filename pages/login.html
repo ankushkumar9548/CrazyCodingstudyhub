@@ -14,62 +14,35 @@
 <body data-page="more" data-subpage="login">
   <div id="ccNavbarMount"></div>
   <main class="py-5">
-    <div class="cc-container" style="max-width:480px;">
+    <div class="cc-container" style="max-width:460px;">
       <div class="cc-card p-4 p-md-5">
         <div class="text-center mb-4">
           <div class="cc-brand-logo mx-auto mb-2" style="width:48px;height:48px;">&lt;/&gt;</div>
           <h1 class="h4 fw-bold mb-1">Welcome Back</h1>
-          <p class="text-secondary small mb-0">Sign in with Email, Google, or Mobile OTP</p>
+          <p class="text-secondary small mb-0">Sign in with your Google Account or Email</p>
         </div>
 
-        <ul class="nav nav-pills nav-fill mb-3 gap-2" id="authMethodTabs" role="tablist">
-          <li class="nav-item" role="presentation">
-            <button class="nav-link active btn-sm fw-semibold" data-bs-toggle="pill" data-bs-target="#tabEmailLogin" type="button">Email &amp; Password</button>
-          </li>
-          <li class="nav-item" role="presentation">
-            <button class="nav-link btn-sm fw-semibold" data-bs-toggle="pill" data-bs-target="#tabPhoneOtp" type="button">Mobile OTP</button>
-          </li>
-        </ul>
-
-        <div class="tab-content">
-          <div class="tab-pane fade show active" id="tabEmailLogin">
-            <form id="loginForm" class="d-flex flex-column gap-3">
-              <div><label class="form-label small fw-semibold">Email Address</label><input type="email" name="email" class="form-control" placeholder="student@university.edu" required></div>
-              <div><label class="form-label small fw-semibold">Password</label><input type="password" name="password" class="form-control" placeholder="Enter password" required></div>
-              <div class="d-flex justify-content-between align-items-center small">
-                <label class="form-check-label"><input type="checkbox" class="form-check-input me-1" checked>Remember me</label>
-                <a href="forgot-password.html" class="text-primary fw-semibold">Forgot Password?</a>
-              </div>
-              <button type="submit" class="btn btn-cc-primary w-100 py-2">Sign In</button>
-            </form>
-          </div>
-
-          <div class="tab-pane fade" id="tabPhoneOtp">
-            <form id="phoneOtpSendForm" class="d-flex flex-column gap-3">
-              <div>
-                <label class="form-label small fw-semibold">Mobile Number (with Country Code)</label>
-                <input type="tel" id="loginPhoneInput" class="form-control" placeholder="+919568326772" required>
-              </div>
-              <div id="ccRecaptchaContainer"></div>
-              <button type="submit" class="btn btn-cc-primary w-100 py-2">Send OTP</button>
-            </form>
-            <form id="phoneOtpVerifyForm" class="d-flex flex-column gap-3 mt-3 d-none">
-              <div>
-                <label class="form-label small fw-semibold">Enter 6-Digit OTP</label>
-                <input type="text" id="loginOtpCodeInput" class="form-control" placeholder="123456" maxlength="6" required>
-              </div>
-              <button type="submit" class="btn btn-success w-100 py-2 fw-semibold">Verify OTP &amp; Sign In</button>
-            </form>
-          </div>
-        </div>
+        <div id="googleSignInBtnContainer" class="mb-3"></div>
 
         <div class="d-flex align-items-center gap-2 my-3">
-          <hr class="flex-grow-1 m-0"><span class="small text-secondary">OR</span><hr class="flex-grow-1 m-0">
+          <hr class="flex-grow-1 m-0"><span class="small text-secondary">OR SIGN IN WITH EMAIL</span><hr class="flex-grow-1 m-0">
         </div>
 
-        <button type="button" id="googleSignInBtn" class="btn btn-outline-light border w-100 py-2 fw-semibold d-flex align-items-center justify-content-center gap-2">
-          <i class="bi bi-google text-danger"></i> Continue with Google
-        </button>
+        <form id="loginForm" class="d-flex flex-column gap-3">
+          <div>
+            <label class="form-label small fw-semibold">Google / Email Address</label>
+            <input type="email" name="email" class="form-control" placeholder="yourname@gmail.com" required>
+          </div>
+          <div>
+            <label class="form-label small fw-semibold">Password</label>
+            <input type="password" name="password" class="form-control" placeholder="Enter password" required>
+          </div>
+          <div class="d-flex justify-content-between align-items-center small">
+            <label class="form-check-label"><input type="checkbox" class="form-check-input me-1" checked>Remember me</label>
+            <a href="forgot-password.html" class="text-primary fw-semibold">Forgot Password?</a>
+          </div>
+          <button type="submit" class="btn btn-cc-primary w-100 py-2 fw-semibold">Sign In with Email</button>
+        </form>
 
         <div class="text-center small text-secondary mt-3">
           Don't have an account? <a href="register.html" class="text-primary fw-semibold">Register Now</a>
@@ -79,14 +52,13 @@
   </main>
   <div id="ccFooterMount"></div>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <!-- Firebase Authentication SDK ONLY (No Firestore / No Realtime Database) -->
-  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+  <!-- Google Identity Services OAuth (NO Firebase) -->
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
   <script src="../js/data.js"></script>
   <script src="../js/backend-config.js"></script>
   <script src="../js/utilities.js"></script>
   <script src="../js/sheets-api.js"></script>
-  <script src="../js/firebase-auth.js"></script>
+  <script src="../js/sheets-auth.js"></script>
   <script src="../js/search.js"></script>
   <script src="../js/components.js"></script>
   <script src="../js/app.js"></script>

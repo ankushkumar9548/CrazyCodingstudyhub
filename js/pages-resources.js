@@ -105,17 +105,18 @@ function initNoteDetailsPage() {
   if (el('noteMeta')) el('noteMeta').textContent = `${note.meta} · ${note.university || 'University'} · ${note.pages ? note.pages + ' Pages · ' : ''}${note.size || 'PDF'}`;
   if (el('noteAuthor')) el('noteAuthor').textContent = `By ${note.author || 'CrazyCoding Study Hub'}${note.updated ? ' · Updated ' + note.updated : ''}${note.rating ? ' · ★ ' + note.rating : ''}${note.downloads ? ' (' + note.downloads + ' downloads)' : ''}`;
   if (el('noteSummary')) el('noteSummary').textContent = note.summary || '';
+  const isPaid = note.access === 'Premium' && Number(note.price) > 0;
   if (el('noteBadge')) {
-    el('noteBadge').className = 'badge-free';
-    el('noteBadge').textContent = 'Free';
+    el('noteBadge').className = isPaid && !isUnlocked ? 'badge-premium' : 'badge-free';
+    el('noteBadge').textContent = isPaid ? (isUnlocked ? 'Unlocked' : `₹${note.price} · Paid`) : 'Free';
   }
 
   const actionsEl = el('noteActions');
   if (actionsEl) {
     actionsEl.innerHTML = `
-      <a href="pdf-viewer.html?id=${note.id}" class="btn btn-cc-primary"><i class="bi bi-eye-fill"></i> Open HD Preview</a>
-      ${note.driveUrl ? `<a href="${CC_UTILS.escapeHtml(note.driveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-cc-outline"><i class="bi bi-box-arrow-up-right"></i> Open Google Drive / PDF</a>` : ''}
-      <button id="noteDownloadBtn" class="btn btn-cc-outline"><i class="bi bi-download"></i> Download PDF (Free)</button>
+      <a href="pdf-viewer.html?id=${note.id}" class="btn btn-cc-primary"><i class="bi bi-eye-fill"></i> ${isPaid && !isUnlocked ? 'Preview / Unlock PDF' : 'Open HD Preview'}</a>
+      ${!isPaid && note.driveUrl ? `<a href="${CC_UTILS.escapeHtml(note.driveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-cc-outline"><i class="bi bi-box-arrow-up-right"></i> Open Google Drive / PDF</a>` : ''}
+      <button id="noteDownloadBtn" class="btn ${isPaid && !isUnlocked ? 'btn-warning fw-bold text-dark' : 'btn-cc-outline'}"><i class="bi ${isPaid && !isUnlocked ? 'bi-lock-fill' : 'bi-download'}"></i> ${isPaid && !isUnlocked ? `Pay ₹${note.price} to Unlock` : 'Download PDF'}</button>
       <button id="noteSaveBtn" class="btn btn-light border"><i class="bi ${isSaved ? 'bi-bookmark-fill text-primary' : 'bi-bookmark'}"></i> ${isSaved ? 'Saved' : 'Save Note'}</button>
     `;
 
@@ -152,7 +153,33 @@ function initPdfViewerPage() {
   const pageNumEl = document.getElementById('pdfPageNum');
   let zoom = 1;
   let currentPage = 1;
+  let activePdfBlobUrl = '';
   const totalPages = Math.max(2, (note.sections || []).length + 1);
+
+  const revokeActiveBlobUrl = () => {
+    if (activePdfBlobUrl) {
+      URL.revokeObjectURL(activePdfBlobUrl);
+      activePdfBlobUrl = '';
+    }
+  };
+  window.addEventListener('pagehide', revokeActiveBlobUrl);
+  window.addEventListener('beforeunload', revokeActiveBlobUrl);
+
+  const createPdfBlobUrl = (base64Data, mimeType) => {
+    if (!base64Data || typeof base64Data !== 'string') {
+      throw new Error('Malformed PDF response from server.');
+    }
+    const byteChars = atob(base64Data);
+    if (byteChars.length > 25 * 1024 * 1024) {
+      throw new Error('PDF exceeds the 25 MB viewer limit.');
+    }
+    const bytes = new Uint8Array(byteChars.length);
+    for (let i = 0; i < byteChars.length; i++) bytes[i] = byteChars.charCodeAt(i);
+    const blob = new Blob([bytes], { type: mimeType === 'application/pdf' ? 'application/pdf' : 'application/pdf' });
+    revokeActiveBlobUrl();
+    activePdfBlobUrl = URL.createObjectURL(blob);
+    return activePdfBlobUrl;
+  };
 
   if (titleEl) titleEl.textContent = note.title;
 
@@ -162,6 +189,52 @@ function initPdfViewerPage() {
 
     pageWrap.style.transform = `scale(${zoom})`;
     pageWrap.style.transformOrigin = 'top center';
+
+    const isPaid = note.access === 'Premium' && Number(note.price) > 0;
+    if (isPaid) {
+      if (!window.CC_SHEETS_API || !window.CC_BACKEND_CONFIG?.isSheetsConfigured()) {
+        pageWrap.innerHTML = `
+          <div class="text-center py-5">
+            <i class="bi bi-lock-fill display-3 text-warning mb-3 d-block"></i>
+            <h2 class="h4 fw-bold text-white mb-2">${CC_UTILS.escapeHtml(note.title)}</h2>
+            <p class="mb-4 mx-auto" style="max-width:460px;color:#94a3b8;">This is a Paid PDF (₹${note.price}). Sign in and complete manual UPI verification to unlock backend-authorized access.</p>
+            <button type="button" class="btn btn-warning fw-bold text-dark px-4" onclick="CC_UTILS.downloadNote('${CC_UTILS.escapeHtml(note.id)}')"><i class="bi bi-lock-fill me-1"></i>Unlock for ₹${note.price}</button>
+          </div>
+        `;
+        return;
+      }
+      pageWrap.innerHTML = '<div class="text-center py-5 text-secondary">Authorizing paid PDF access with Google Sheets backend...</div>';
+      window.CC_SHEETS_API.getAuthorizedPdf(note.id).then(res => {
+        if (!res || !res.ok || !res.data?.base64Data) {
+          const errMsg = String((res && res.error) || 'Active verified purchase required to view this PDF.');
+          const friendlyMsg = errMsg.includes('PDF_TOO_LARGE')
+            ? 'This PDF exceeds the 25 MB secure delivery limit. Please contact support for split chapter PDFs.'
+            : errMsg;
+          pageWrap.innerHTML = `
+            <div class="text-center py-5">
+              <i class="bi bi-lock-fill display-3 text-warning mb-3 d-block"></i>
+              <h2 class="h4 fw-bold text-white mb-2">${CC_UTILS.escapeHtml(note.title)}</h2>
+              <p class="mb-4 mx-auto" style="max-width:460px;color:#94a3b8;">${CC_UTILS.escapeHtml(friendlyMsg)}</p>
+              <button type="button" class="btn btn-warning fw-bold text-dark px-4" onclick="CC_UTILS.downloadNote('${CC_UTILS.escapeHtml(note.id)}')"><i class="bi bi-lock-fill me-1"></i>Unlock for ₹${note.price}</button>
+            </div>
+          `;
+          return;
+        }
+        const blobUrl = createPdfBlobUrl(res.data.base64Data, res.data.mimeType);
+        pageWrap.innerHTML = `
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pb-3 mb-3" style="border-bottom:1px solid rgba(148,163,184,0.18);">
+            <span class="cc-hd-pill">Authorized Paid PDF</span>
+            <button type="button" class="btn btn-sm cc-hd-btn-primary" onclick="CC_UTILS.downloadNote('${CC_UTILS.escapeHtml(note.id)}')"><i class="bi bi-download"></i> Download Authorized PDF</button>
+          </div>
+          <iframe src="${blobUrl}" title="${CC_UTILS.escapeHtml(note.title)}" class="cc-hd-iframe"></iframe>
+        `;
+      }).catch(err => {
+        revokeActiveBlobUrl();
+        const msg = String(err && err.message ? err.message : 'Authorization or PDF decoding error');
+        pageWrap.innerHTML = `<div class="alert alert-danger">${CC_UTILS.escapeHtml(msg)}</div>`;
+      });
+      return;
+    }
 
     if (note.driveUrl && isUnlocked) {
       const fileMatch = note.driveUrl.match(/drive\.google\.com\/file\/d\/([^/]+)/);
