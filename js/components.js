@@ -62,6 +62,7 @@ window.CC_COMPONENTS = (function () {
                 <a href="#" class="cc-nav-link dropdown-toggle ${activeKey === 'more' ? 'active' : ''}" data-bs-toggle="dropdown" aria-expanded="false">More</a>
                 <ul class="dropdown-menu cc-dropdown-menu">
                   <li><a class="dropdown-item" href="${u.resolveUrl('pages/study-tools.html')}"><i class="bi bi-tools text-info"></i> Study Tools &amp; Planner</a></li>
+                  <li><button type="button" class="dropdown-item" data-open-donate="true"><i class="bi bi-heart-fill text-danger"></i> Support / Donate (UPI)</button></li>
                   <li><a class="dropdown-item" href="${u.resolveUrl('pages/videos.html')}"><i class="bi bi-play-btn-fill text-danger"></i> Video Lectures</a></li>
                   <li><a class="dropdown-item" href="${u.resolveUrl('pages/dashboard.html')}"><i class="bi bi-speedometer2 text-primary"></i> Student Dashboard</a></li>
                   <li><a class="dropdown-item" href="${u.resolveUrl('pages/my-courses.html')}"><i class="bi bi-collection-play-fill text-primary"></i> My Courses</a></li>
@@ -142,6 +143,7 @@ window.CC_COMPONENTS = (function () {
           <a href="${u.resolveUrl('pages/videos.html')}" class="btn btn-light text-start fw-semibold"><i class="bi bi-play-circle me-2 text-danger"></i>Video Lectures</a>
           <a href="${u.resolveUrl('pages/tests.html')}" class="btn btn-light text-start fw-semibold"><i class="bi bi-ui-checks-grid me-2 text-purple"></i>MCQ Tests</a>
           <a href="${u.resolveUrl('pages/study-tools.html')}" class="btn btn-light text-start fw-semibold"><i class="bi bi-tools me-2 text-info"></i>Study Tools &amp; Planner</a>
+          <button type="button" class="btn btn-light text-start fw-semibold" data-open-donate="true" data-bs-dismiss="offcanvas"><i class="bi bi-heart-fill me-2 text-danger"></i>Support / Donate (UPI)</button>
           <hr class="my-1">
           <a href="${u.resolveUrl('pages/dashboard.html')}" class="btn btn-light text-start fw-semibold"><i class="bi bi-speedometer2 me-2 text-primary"></i>Dashboard</a>
           <a href="${u.resolveUrl('pages/premium.html')}" class="btn btn-cc-purple mt-2"><i class="bi bi-crown-fill"></i> Upgrade to Premium</a>
@@ -228,6 +230,9 @@ window.CC_COMPONENTS = (function () {
                   </button>
                   <button type="button" class="btn-cc-follow" data-social-action="follow">
                     <i class="bi bi-person-plus-fill"></i> Follow CrazyCoding
+                  </button>
+                  <button type="button" class="btn btn-warning fw-bold rounded-pill px-3 py-2 d-inline-flex align-items-center gap-2" data-open-donate="true">
+                    <i class="bi bi-heart-fill text-danger"></i> Support / Donate
                   </button>
                 </div>
               </div>
@@ -329,6 +334,7 @@ window.CC_COMPONENTS = (function () {
                 <li><a href="${s.instagramAlternateUrl}" target="_blank" rel="noopener noreferrer" data-social-action="instagram-alt"><i class="bi bi-instagram me-1 text-purple"></i> Alternate: @${u.escapeHtml(s.instagramAlternate)}</a></li>
                 <li><a href="${s.whatsappUrl}" target="_blank" rel="noopener noreferrer" data-social-action="whatsapp"><i class="bi bi-whatsapp me-1 text-success"></i> WhatsApp: ${u.escapeHtml(s.contactInternational)}</a></li>
                 <li><button type="button" class="btn btn-link p-0 text-secondary text-decoration-none small" data-social-action="copy-phone"><i class="bi bi-telephone-fill me-1 text-primary"></i> Call / Copy: ${u.escapeHtml(s.contactInternational)}</button></li>
+                <li><button type="button" class="btn btn-link p-0 text-warning text-decoration-none small fw-semibold" data-open-donate="true"><i class="bi bi-heart-fill me-1 text-danger"></i> Voluntary Donation (UPI)</button></li>
               </ul>
             </div>
           </div>
@@ -341,6 +347,177 @@ window.CC_COMPONENTS = (function () {
       ${renderMobileBottomNav()}
     `;
     bindSocialHandlers();
+    ensureDonateModal();
+  }
+
+  function ensureDonateModal() {
+    if (document.getElementById('ccDonateModal')) return;
+    const u = CC_UTILS;
+    const upiId = '9548457683@ptsbi';
+    const qrSrc = u.resolveUrl('assets/images/upi-qr.png');
+    const modalWrap = document.createElement('div');
+    modalWrap.innerHTML = `
+      <div class="modal fade" id="ccDonateModal" tabindex="-1" aria-labelledby="ccDonateModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content border-0 shadow-lg" style="background: var(--cc-surface, #111827); color: var(--cc-text, #f8fafc); border: 1px solid var(--cc-border, rgba(255,255,255,0.12)) !important;">
+            <div class="modal-header border-bottom" style="border-color: var(--cc-border, rgba(255,255,255,0.1)) !important;">
+              <div>
+                <h5 class="modal-title fw-bold mb-0" id="ccDonateModalLabel">
+                  <i class="bi bi-heart-fill text-danger me-2"></i>Support CrazyCoding Study Hub
+                </h5>
+                <div class="small text-secondary">100% Voluntary Contribution · All Notes Stay Free Forever</div>
+              </div>
+              <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body text-center p-4">
+              <p class="small text-secondary mb-3">
+                Agar humare free notes, PYQs aur lectures ne aapki help ki hai, toh aap apni marzi se chhota sa support kar sakte hain.
+              </p>
+
+              <div class="d-flex flex-wrap justify-content-center gap-2 mb-3" id="ccDonateAmountChips">
+                <button type="button" class="btn btn-sm btn-outline-primary rounded-pill px-3 cc-donate-chip" data-amount="10">₹10</button>
+                <button type="button" class="btn btn-sm btn-primary rounded-pill px-3 cc-donate-chip active" data-amount="20">₹20</button>
+                <button type="button" class="btn btn-sm btn-outline-primary rounded-pill px-3 cc-donate-chip" data-amount="50">₹50</button>
+                <button type="button" class="btn btn-sm btn-outline-primary rounded-pill px-3 cc-donate-chip" data-amount="100">₹100</button>
+                <input type="number" min="1" max="50000" id="ccDonateCustomAmount" class="form-control form-control-sm text-center" style="width: 95px;" value="20" aria-label="Custom donation amount in INR">
+              </div>
+
+              <div class="bg-white p-3 rounded-4 d-inline-block shadow-sm mb-3">
+                <img src="${qrSrc}" alt="Paytm UPI QR Code for 9548457683@ptsbi" style="width: 200px; height: auto; max-width: 100%; border-radius: 10px;">
+              </div>
+
+              <div class="d-flex align-items-center justify-content-center gap-2 mb-3">
+                <code class="px-3 py-1 rounded-pill bg-dark text-info border border-secondary-subtle">${upiId}</code>
+                <button type="button" class="btn btn-sm btn-outline-info rounded-pill" id="ccCopyUpiBtn">
+                  <i class="bi bi-copy me-1"></i>Copy UPI ID
+                </button>
+              </div>
+
+              <div class="d-grid gap-2 mb-3">
+                <a id="ccUpiPayLink" href="upi://pay?pa=${encodeURIComponent(upiId)}&pn=CrazyCoding%20Study%20Hub&am=20&cu=INR&tn=Voluntary%20Support" class="btn btn-cc-primary fw-bold">
+                  <i class="bi bi-phone me-1"></i>Pay ₹20 via UPI App (Paytm / GPay / PhonePe)
+                </a>
+              </div>
+
+              <form id="ccDonateThanksForm" class="text-start p-3 rounded-3 border" style="border-color: var(--cc-border, rgba(255,255,255,0.1)) !important; background: rgba(255,255,255,0.03);">
+                <div class="small fw-semibold mb-2">Already donated? Add your name to our Supporters Wall (optional):</div>
+                <div class="row g-2">
+                  <div class="col-7">
+                    <input type="text" id="ccDonorNameInput" class="form-control form-control-sm" placeholder="Your Name (e.g. Rahul)" required>
+                  </div>
+                  <div class="col-5 d-grid">
+                    <button type="submit" class="btn btn-sm btn-success fw-semibold">I Supported ❤️</button>
+                  </div>
+                </div>
+                <div id="ccSupportersWall" class="mt-2 small text-secondary"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+    document.body.appendChild(modalWrap.firstElementChild);
+    bindDonateHandlers(upiId);
+  }
+
+  function bindDonateHandlers(upiId) {
+    if (window.__ccDonateBound) return;
+    window.__ccDonateBound = true;
+
+    const SUPPORTERS_KEY = 'cc_voluntary_supporters_v1';
+
+    function updateUpiAmount(amt) {
+      const val = Math.max(1, parseInt(amt, 10) || 20);
+      const input = document.getElementById('ccDonateCustomAmount');
+      const link = document.getElementById('ccUpiPayLink');
+      if (input) input.value = val;
+      if (link) {
+        link.href = `upi://pay?pa=${encodeURIComponent(upiId)}&pn=CrazyCoding%20Study%20Hub&am=${val}&cu=INR&tn=Voluntary%20Support`;
+        link.innerHTML = `<i class="bi bi-phone me-1"></i>Pay ₹${val} via UPI App (Paytm / GPay / PhonePe)`;
+      }
+      document.querySelectorAll('.cc-donate-chip').forEach(ch => {
+        const isMatch = Number(ch.dataset.amount) === val;
+        ch.classList.toggle('btn-primary', isMatch);
+        ch.classList.toggle('active', isMatch);
+        ch.classList.toggle('btn-outline-primary', !isMatch);
+      });
+    }
+
+    function renderSupporters() {
+      const wall = document.getElementById('ccSupportersWall');
+      if (!wall) return;
+      let items = [];
+      try {
+        items = JSON.parse(localStorage.getItem(SUPPORTERS_KEY) || '[]');
+      } catch { items = []; }
+      if (!items.length) {
+        wall.innerHTML = '';
+        return;
+      }
+      const esc = CC_UTILS.escapeHtml;
+      wall.innerHTML = '<div class="mt-2 pt-2 border-top" style="border-color: var(--cc-border) !important;">Recent Supporters: ' +
+        items.slice(0, 5).map(s => `<span class="badge bg-success-subtle text-success me-1">${esc(s.name)} (₹${Number(s.amount) || 20})</span>`).join('') +
+        '</div>';
+    }
+
+    document.addEventListener('click', (e) => {
+      const openBtn = e.target.closest('[data-open-donate]');
+      if (openBtn) {
+        e.preventDefault();
+        renderSupporters();
+        const modalEl = document.getElementById('ccDonateModal');
+        if (modalEl && window.bootstrap) {
+          bootstrap.Modal.getOrCreateInstance(modalEl).show();
+        }
+        return;
+      }
+
+      const chip = e.target.closest('.cc-donate-chip');
+      if (chip) {
+        updateUpiAmount(chip.dataset.amount);
+        return;
+      }
+
+      if (e.target.closest('#ccCopyUpiBtn')) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(upiId).then(() => {
+            CC_UTILS.showToast(`UPI ID copied: ${upiId}`, 'success');
+          }).catch(() => {
+            CC_UTILS.showToast(`UPI ID: ${upiId}`, 'info');
+          });
+        } else {
+          CC_UTILS.showToast(`UPI ID: ${upiId}`, 'info');
+        }
+      }
+    });
+
+    document.addEventListener('input', (e) => {
+      if (e.target && e.target.id === 'ccDonateCustomAmount') {
+        updateUpiAmount(e.target.value);
+      }
+    });
+
+    document.addEventListener('submit', (e) => {
+      if (e.target && e.target.id === 'ccDonateThanksForm') {
+        e.preventDefault();
+        const nameInput = document.getElementById('ccDonorNameInput');
+        const amtInput = document.getElementById('ccDonateCustomAmount');
+        const name = nameInput ? nameInput.value.trim() : '';
+        const amount = Math.max(1, parseInt(amtInput ? amtInput.value : '20', 10) || 20);
+        if (!name) return;
+        let items = [];
+        try {
+          items = JSON.parse(localStorage.getItem(SUPPORTERS_KEY) || '[]');
+        } catch { items = []; }
+        items.unshift({ name, amount, date: new Date().toISOString() });
+        try {
+          localStorage.setItem(SUPPORTERS_KEY, JSON.stringify(items.slice(0, 20)));
+        } catch { /* ignore */ }
+        if (nameInput) nameInput.value = '';
+        renderSupporters();
+        CC_UTILS.showToast(`Thank you ${name} for supporting CrazyCoding Study Hub! ❤️`, 'success');
+      }
+    });
   }
 
   function renderMobileBottomNav() {
